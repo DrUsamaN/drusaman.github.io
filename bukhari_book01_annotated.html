@@ -1,0 +1,743 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<meta name="permalink" content="/bukhari/1">
+<html xmlns="http://www.w3.org/1999/xhtml" translate="no">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta http-equiv="Content-Language" content="EN"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revelation - Sunnah.com - Sayings and Teachings of Prophet Muhammad (صلى الله عليه و سلم)</title>
+  <style>
+    :root {
+      --sunnah-green: #2e7d5b;
+      --sunnah-green-dark: #1f5c43;
+      --sunnah-accent: #38b287;
+      --bg-page: #f4f6f5;
+      --bg-card: #ffffff;
+      --text-main: #1f2933;
+      --text-muted: #52606d;
+      --border-soft: #d9e2ec;
+      --note-underline-en: #2563eb;
+      --note-underline-ar: #059669;
+      --note-hover-bg-en: rgba(37, 99, 235, 0.09);
+      --note-hover-bg-ar: rgba(5, 150, 105, 0.11);
+      --warn-bg: rgba(217, 119, 6, 0.14);
+      --warn-text: #b45309;
+      --warn-border: rgba(217, 119, 6, 0.45);
+    }
+    [data-theme="dark"] {
+      --sunnah-green: #38b287;
+      --sunnah-green-dark: #52d69a;
+      --bg-page: #121619;
+      --bg-card: #1b2126;
+      --text-main: #e6eaee;
+      --text-muted: #9aa5b1;
+      --border-soft: #2f3842;
+      --note-underline-en: #60a5fa;
+      --note-underline-ar: #34d399;
+      --note-hover-bg-en: rgba(96, 165, 250, 0.16);
+      --note-hover-bg-ar: rgba(52, 211, 153, 0.16);
+      --warn-bg: rgba(251, 191, 36, 0.16);
+      --warn-text: #fcd34d;
+      --warn-border: rgba(251, 191, 36, 0.45);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+    .clear { clear: both; }
+    a { color: var(--sunnah-green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    #header {
+      background: linear-gradient(135deg, #21684b, #38a179);
+      color: #ffffff;
+      padding: 14px 24px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+    }
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand-title {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: #ffffff;
+    }
+    .top-links {
+      display: flex;
+      align-items: center;
+    }
+    .top-links a {
+      color: #f0fdf7;
+      margin-left: 16px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .crumbs {
+      max-width: 1160px;
+      margin: 12px auto 0;
+      padding: 0 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .page-shell {
+      max-width: 1160px;
+      margin: 16px auto 48px;
+      padding: 0 24px;
+    }
+    .book_info {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 18px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .book_page_arabic_name {
+      font-size: 28px;
+      font-weight: 700;
+      font-family: "Traditional Arabic", "Noto Naskh Arabic", "Scheherazade New", serif;
+      color: var(--sunnah-green-dark);
+    }
+    .book_page_english_name {
+      font-size: 22px;
+      font-weight: 700;
+    }
+    .legend-bar {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    .sample-en {
+      border-bottom: 2px solid var(--note-underline-en);
+      padding-bottom: 1px;
+      font-weight: 600;
+    }
+    .sample-ar {
+      border-bottom: 2px solid var(--note-underline-ar);
+      padding-bottom: 1px;
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 16px;
+    }
+    .theme-btn {
+      background: var(--bg-page);
+      color: var(--text-main);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 6px 12px;
+      margin-left: 16px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .book-intro-card, .discussion-row {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 16px 22px;
+      margin-bottom: 18px;
+    }
+    .book-intro-ar, .discussion-ar {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 20px;
+      line-height: 2.1;
+      margin-bottom: 10px;
+    }
+    .chapter {
+      background: #e6f3ed;
+      border-left: 5px solid var(--sunnah-green);
+      padding: 12px 18px;
+      margin: 24px 0 12px;
+      border-radius: 0 8px 8px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    [data-theme="dark"] .chapter {
+      background: #22382f;
+      border-left-color: #52d69a;
+    }
+    .echapno, .achapno { font-weight: 700; color: var(--sunnah-green-dark); }
+    .englishchapter { font-weight: 700; font-size: 16px; flex: 1; }
+    .arabicchapter {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 21px;
+      font-weight: 700;
+      flex: 1;
+      text-align: right;
+    }
+    .echapintro, .achapintro {
+      background: var(--bg-card);
+      border: 1px dashed var(--border-soft);
+      border-radius: 6px;
+      padding: 10px 16px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    .achapintro {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 19px;
+      line-height: 2;
+    }
+
+    .actualHadithContainer {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      margin-bottom: 18px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+    .hadith_reference_sticky {
+      background: rgba(56, 178, 135, 0.12);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 6px 18px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sunnah-green-dark);
+    }
+    .hadithTextContainers {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+    @media (max-width: 860px) {
+      .hadithTextContainers { grid-template-columns: 1fr; }
+    }
+    .englishcontainer {
+      padding: 18px 22px;
+      border-right: 1px solid var(--border-soft);
+      font-size: 15px;
+    }
+    @media (max-width: 860px) {
+      .englishcontainer {
+        border-right: none;
+        border-bottom: 1px solid var(--border-soft);
+      }
+    }
+    .hadith_narrated {
+      font-weight: 700;
+      color: var(--sunnah-green-dark);
+      margin-bottom: 8px;
+    }
+    .arabic_hadith_full {
+      padding: 18px 22px;
+      font-family: "Noto Naskh Arabic", "Scheherazade New", "Traditional Arabic", serif;
+      font-size: 22px;
+      line-height: 2.15;
+      text-align: right;
+    }
+
+    .noted-span {
+      cursor: help;
+      border-radius: 3px;
+      padding: 0 2px;
+      transition: background-color 0.15s ease;
+    }
+    .noted-span[data-lang="en"] {
+      border-bottom: 2px solid var(--note-underline-en);
+    }
+    .noted-span[data-lang="en"]:hover {
+      background-color: var(--note-hover-bg-en);
+    }
+    .noted-span[data-lang="ar"] {
+      border-bottom: 2px solid var(--note-underline-ar);
+    }
+    .noted-span[data-lang="ar"]:hover {
+      background-color: var(--note-hover-bg-ar);
+    }
+
+    .bottomItems {
+      background: rgba(255, 255, 255, 0.02);
+      border-top: 1px solid var(--border-soft);
+      padding: 10px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .hadith_reference td { padding: 2px 6px 2px 0; }
+    .note_count_badge {
+      background: rgba(56, 178, 135, 0.18);
+      color: var(--sunnah-green-dark);
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-weight: 600;
+      border: 1px solid rgba(56, 178, 135, 0.35);
+    }
+    .note_count_badge.note_count_warn {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-color: var(--warn-border);
+    }
+
+    #noteTooltip {
+      position: fixed;
+      z-index: 9999;
+      max-width: 440px;
+      min-width: 240px;
+      background: #102a43;
+      color: #f0f4f8;
+      border: 1px solid #486581;
+      border-radius: 8px;
+      padding: 12px 15px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+      font-size: 13.5px;
+      line-height: 1.55;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.14s ease, transform 0.14s ease;
+      display: none;
+    }
+    #noteTooltip.visible {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #noteTooltip.tooltip-ar {
+      direction: rtl;
+      text-align: right;
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 17px;
+      line-height: 1.85;
+      background: #0f3d30;
+      border-color: #34d399;
+    }
+    .tooltip-meta {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      opacity: 0.85;
+      margin-bottom: 5px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      direction: ltr;
+      text-align: left;
+    }
+  </style>
+</head>
+<body data-theme="dark">
+  <div id="header">
+    <div class="header-inner">
+      <div class="brand-title">Sunnah.com — Ṣaḥīḥ al-Bukhārī (Annotated with Itḥāf al-Qārī)</div>
+      <div class="top-links">
+        <a href="https://quran.com">Qur'an</a>
+        <a href="https://sunnah.com">Sunnah.com</a>
+        <button type="button" class="theme-btn" id="themeToggle">Toggle Light/Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="crumbs">
+    <a href="#top">Home</a> &raquo; Ṣaḥīḥ al-Bukhārī &raquo; Book 1: Revelation
+  </div>
+
+  <div class="page-shell" id="top">
+    <div class="book_info">
+      <div>
+        <div class="book_page_english_name">Book 1: Revelation</div>
+        <div style="font-size: 13px; color: var(--text-muted);">Hover over underlined phrases to read commentary from <em>Itḥāf al-Qārī</em></div>
+      </div>
+      <div class="legend-bar">
+        <span class="legend-item"><span class="sample-en">English note</span> (hover English)</span>
+        <span class="legend-item"><span class="sample-ar">تعليق عربي</span> (hover Arabic)</span>
+      </div>
+      <div class="book_page_arabic_name arabic" dir="rtl">كتاب بَدْءِ الْوَحْيِ</div>
+    </div>
+
+    <div class="AllHadith">
+      
+            <div class="book-intro-card">
+                <div class="arabic book-intro-ar" dir="rtl"><span class="noted-span" data-note="N01_01" data-lang="ar">بَدْءِ الْوَحْيِ</span>. قَالَ الشَّيْخُ الْإِمَامُ الْحَافِظُ أَبُو عَبْدِ اللَّهِ مُحَمَّدُ بْنُ إِسْمَاعِيلَ بْنِ إِبْرَاهِيمَ بْنِ الْمُغِيرَةِ الْبُخَارِيُّ رَحِمَهُ اللَّهُ تَعَالَى آمِينَ.بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ. ١ - كِتَابُ </div>
+                <div class="book-intro-en"><span class="noted-span" data-note="N01_01" data-lang="en">Start of Revelation</span>. Shaykh, Imam, al-Ḥāfiẓ Abū ʿAbd Allāh Muḥammad ibn Ismāʿīl ibn Ibrāhīm ibn al-Mughīrah al-Bukhārī (may Allah have mercy on him, Āmīn) said:In the name of Allah, the Entirely Merciful, the Especially Merciful. 1 - Book of the </div>
+            </div>
+            
+
+            <a name="C1.00"></a>
+            <div class="chapter">
+                <div class="echapno">(1)</div>
+                <div class="englishchapter">How Revelation first started coming to Allah&#x27;s Messenger (ﷺ). And the saying of Allah: &quot;Indeed, We have revealed to you, [O Muḥammad], as We revealed to Noah and the prophets after him.&quot; (4:163)</div>
+                <div class="achapno">(1)</div>
+                <div class="arabicchapter arabic" dir="rtl">باب كَيْفَ كَانَ بَدْءُ الْوَحْيِ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم،</div>
+                <div class="clear"></div>
+            </div>
+            
+            <div class="arabic achapintro" dir="rtl">وَقَوْلُ اللَّهِ جَلَّ ذِكْرُهُ: {إِنَّا أَوْحَيْنَا إِلَيْكَ كَمَا أَوْحَيْنَا إِلَى نُوحٍ وَالنَّبِيِّينَ مِنْ بَعْدِهِ}</div>
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100010" data-record-id="B01_C01_H0001">
+                <a name="1"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 1</div>
+                <div class="hadithTextContainers" id="htc100010">
+                    <div class="englishcontainer" id="t100010">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <span class="noted-span" data-note="N01_02" data-lang="en"><a href="/narrator/4698" class="narrator-link">al-Ḥumaydī</a></div>
+                            <div class="text_details"><p>with his chain going to <a href="/narrator/5719" class="narrator-link">ʿAlqamah ibn Waqqāṣ al-Laythī</a>, who said: I heard <a href="/narrator/5913" class="narrator-link">ʿUmar ibn al-Khaṭṭāb</a> standing <span class="noted-span" data-note="N01_03" data-lang="en">on the pulpit</span> say, &quot;I heard Allah&#x27;s Messenger (ﷺ) say: &#x27;</span><span class="matn"><span class="noted-span" data-note="N01_04" data-lang="en">Actions are only judged by their intentions</span>, and every person will get only what they meant to do. So whoever <span class="noted-span" data-note="N01_05" data-lang="en">moves away (migrates)</span> <span class="noted-span" data-note="N01_06" data-lang="en">to get worldly things</span> or to marry a woman, <span class="noted-span" data-note="N01_07" data-lang="en">their move is only for what they left for</span>.&#x27;&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <span class="noted-span" data-note="N01_02" data-lang="ar"><a href="/narrator/4698" title="الحميدي عبد الله بن الزبير" class="narrator-link">الْحُمَيْدِيُّ عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ</a></span>، قَالَ حَدَّثَنَا <a href="/narrator/3443" title="سفيان بن عيينة الهلالي" class="narrator-link">سُفْيَانُ</a>، قَالَ حَدَّثَنَا <a href="/narrator/8272" title="يحيى بن سعيد الأنصاري" class="narrator-link">يَحْيَى بْنُ سَعِيدٍ الأَنْصَارِيُّ</a>، قَالَ أَخْبَرَنِي <a href="/narrator/6796" title="محمد بن إبراهيم القرشي" class="narrator-link">مُحَمَّدُ بْنُ إِبْرَاهِيمَ التَّيْمِيُّ</a>، أَنَّهُ سَمِعَ <a href="/narrator/5719" title="علقمة بن وقاص العتواري" class="narrator-link">عَلْقَمَةَ بْنَ وَقَّاصٍ اللَّيْثِيَّ</a>، يَقُولُ سَمِعْتُ <a href="/narrator/5913" title="عمر بن الخطاب العدوي" class="narrator-link">عُمَرَ بْنَ الْخَطَّابِ</a> ـ رضى الله عنه ـ <span class="noted-span" data-note="N01_03" data-lang="ar">عَلَى الْمِنْبَرِ</span> قَالَ سَمِعْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم يَقُولُ ‏&quot;‏ </span><span class="matn"><span class="noted-span" data-note="N01_04" data-lang="ar">إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ</span>، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى، فَمَنْ كَانَتْ <span class="noted-span" data-note="N01_05" data-lang="ar">هِجْرَتُهُ</span> إِلَى دُنْيَا <span class="noted-span" data-note="N01_06" data-lang="ar">يُصِيبُهَا</span> أَوْ إِلَى امْرَأَةٍ يَنْكِحُهَا <span class="noted-span" data-note="N01_07" data-lang="ar">فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ</span> ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:1">Sahih al-Bukhari 1</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 1, Hadith 1</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;54; 2529; 3898; 5070; 6689; 6953</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;19–21</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 6 Arabic, 6 English">AR: 6 · EN: 6</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C2.00"></a>
+            <div class="chapter">
+                <div class="echapno">(2)</div>
+                <div class="englishchapter">Chapter 2</div>
+                <div class="achapno">(2)</div>
+                <div class="arabicchapter arabic" dir="rtl">باب</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100020" data-record-id="B01_C02_H0002">
+                <a name="2"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 2</div>
+                <div class="hadithTextContainers" id="htc100020">
+                    <div class="englishcontainer" id="t100020">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4049" class="narrator-link">ʿĀʾishah</a> (<span class="noted-span" data-note="N02_01" data-lang="en">the Mother of the Believers</div>
+                            <div class="text_details"><p>): Al-Ḥārith ibn Hishām asked Allah&#x27;s Messenger (ﷺ), &quot;O Allah&#x27;s Messenger! How does Revelation come to you?&quot; Allah&#x27;s Messenger (ﷺ) replied, &quot;</span><span class="matn"><span class="noted-span" data-note="N02_02" data-lang="en">Sometimes</span> it comes to me like the ringing of a bell, and <span class="noted-span" data-note="N02_03" data-lang="en">that is the hardest on me</span>; then it <span class="noted-span" data-note="N02_04" data-lang="en">goes away</span> after I have remembered what was said. Other times <span class="noted-span" data-note="N02_05" data-lang="en">the angel looks like a man</span> and talks to me, and I remember whatever he says.&quot; </span><span class="extra">ʿĀʾishah added: &quot;I really saw Revelation coming down to him on a very cold day, and when it ended, sweat was <span class="noted-span" data-note="N02_06" data-lang="en">pouring</span> off his forehead.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/5175" title="عبد الله بن يوسف الكلاعي" class="narrator-link">عَبْدُ اللَّهِ بْنُ يُوسُفَ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/6659" title="مالك بن أنس الأصبحي" class="narrator-link">مَالِكٌ</a>، عَنْ <a href="/narrator/8055" title="هشام بن عروة الأسدي" class="narrator-link">هِشَامِ بْنِ عُرْوَةَ</a>، عَنْ <a href="/narrator/5594" title="عروة بن الزبير الأسدي" class="narrator-link">أَبِيهِ</a>، عَنْ <a href="/narrator/4049" title="عائشة بنت أبي بكر الصديق" class="narrator-link">عَائِشَةَ</a> <span class="noted-span" data-note="N02_01" data-lang="ar">أُمِّ الْمُؤْمِنِينَ</span> ـ رضى الله عنها ـ أَنَّ الْحَارِثَ بْنَ هِشَامٍ ـ رضى الله عنه ـ سَأَلَ رَسُولَ اللَّهِ صلى الله عليه وسلم فَقَالَ يَا رَسُولَ اللَّهِ كَيْفَ يَأْتِيكَ الْوَحْىُ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏&quot;‏ </span><span class="matn"><span class="noted-span" data-note="N02_02" data-lang="ar">أَحْيَانًا</span> يَأْتِينِي مِثْلَ صَلْصَلَةِ الْجَرَسِ ـ <span class="noted-span" data-note="N02_03" data-lang="ar">وَهُوَ أَشَدُّهُ عَلَىَّ</span> ـ <span class="noted-span" data-note="N02_04" data-lang="ar">فَيُفْصَمُ</span> عَنِّي وَقَدْ وَعَيْتُ عَنْهُ مَا قَالَ، وَأَحْيَانًا <span class="noted-span" data-note="N02_05" data-lang="ar">يَتَمَثَّلُ لِيَ الْمَلَكُ رَجُلاً</span> فَيُكَلِّمُنِي فَأَعِي مَا يَقُولُ ‏&quot;</span><span class="extra">‏‏.‏ قَالَتْ عَائِشَةُ رضى الله عنها وَلَقَدْ رَأَيْتُهُ يَنْزِلُ عَلَيْهِ الْوَحْىُ فِي الْيَوْمِ الشَّدِيدِ الْبَرْدِ، فَيَفْصِمُ عَنْهُ وَإِنَّ جَبِينَهُ <span class="noted-span" data-note="N02_06" data-lang="ar">لَيَتَفَصَّدُ</span> عَرَقًا‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:2">Sahih al-Bukhari 2</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 1, Hadith 2</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;3215</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;21–23</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 6 Arabic, 6 English">AR: 6 · EN: 6</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C3.00"></a>
+            <div class="chapter">
+                <div class="echapno">(3)</div>
+                <div class="englishchapter">Chapter 3</div>
+                <div class="achapno">(3)</div>
+                <div class="arabicchapter arabic" dir="rtl">باب</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100030" data-record-id="B01_C03_H0003">
+                <a name="3"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 3</div>
+                <div class="hadithTextContainers" id="htc100030">
+                    <div class="englishcontainer" id="t100030">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4049" class="narrator-link">ʿĀʾishah</a> (the Mother of the Believers): </div>
+                            <div class="text_details"><p><span class="matn">Revelation first started coming to Allah&#x27;s Messenger (ﷺ) through good dreams in his sleep. Every dream he had came true like the bright morning light. Then <span class="noted-span" data-note="N03_01" data-lang="en">he began to love being alone</span>. He used to stay alone in the cave of Ḥirāʾ <span class="noted-span" data-note="N03_02" data-lang="en">to worship Allah</span> for many nights before wanting to go back to his family. He would take food with him for the stay, then go back to Khadījah to get food for <span class="noted-span" data-note="N03_03" data-lang="en">the same number of days</span> again. This went on <span class="noted-span" data-note="N03_04" data-lang="en">until the Truth came to him</span> while he was in the cave of Ḥirāʾ. The angel came to him and said, &quot;Read!&quot; The Prophet (ﷺ) replied, &quot;<span class="noted-span" data-note="N03_05" data-lang="en">I cannot read</span>.&quot; The Prophet (ﷺ) said: &quot;The angel grabbed me and <span class="noted-span" data-note="N03_06" data-lang="en">squeezed me</span> so hard that <span class="noted-span" data-note="N03_07" data-lang="en">I got very tired</span>. Then he let me go and said, &#x27;Read!&#x27; I said, &#x27;I cannot read.&#x27; He grabbed me and squeezed me a second time until I got very tired. Then he let me go and said, &#x27;Read!&#x27; I said, &#x27;I cannot read.&#x27; He grabbed me and squeezed me a third time, then let me go and said: &#x27;Recite in the name of your Lord who created - Created man from a clinging substance. Recite, and your Lord is the most Generous.&#x27; (96:1–3)&quot; Allah&#x27;s Messenger (ﷺ) <span class="noted-span" data-note="N03_08" data-lang="en">went back home with these verses</span> while his heart was beating fast. He went in to Khadījah bint Khuwaylid and said, &quot;Cover me up! Cover me up!&quot; <span class="noted-span" data-note="N03_09" data-lang="en">They covered him with blankets</span> until his fear went away. Then he told Khadījah everything that had happened and said, &quot;<span class="noted-span" data-note="N03_10" data-lang="en">I was afraid something bad would happen to me</span>.&quot; Khadījah said, &quot;<span class="noted-span" data-note="N03_11" data-lang="en">No!</span> By Allah, Allah will never let you down! You are kind to your family, you help the weak, you give to the poor, you treat guests warmly, and you help people when true hardship hits.&quot; Khadījah then <span class="noted-span" data-note="N03_12" data-lang="en">took him</span> to her cousin Waraqah ibn Nawfal ibn Asad ibn ʿAbd al-ʿUzzā. He <span class="noted-span" data-note="N03_13" data-lang="en">had become a Christian</span> in the days before Islam, and he used to write the Gospel in Hebrew as much as Allah wished. He was a very old man who had gone blind. Khadījah said to him, &quot;O my cousin! Listen to your nephew&#x27;s story.&quot; Waraqah asked, &quot;O my nephew! What did you see?&quot; Allah&#x27;s Messenger (ﷺ) told him what he had seen. Waraqah said, &quot;<span class="noted-span" data-note="N03_14" data-lang="en">This is the angel Gabriel, the keeper of secrets, whom Allah sent down to Moses!</span> <span class="noted-span" data-note="N03_15" data-lang="en">I wish I were young again</span> and alive when your people kick you out.&quot; Allah&#x27;s Messenger (ﷺ) asked, &quot;<span class="noted-span" data-note="N03_16" data-lang="en">Will they really kick me out?</span>&quot; Waraqah said, &quot;Yes. No man has ever brought what you brought without people becoming his enemies. If I live to see your day, I will help you <span class="noted-span" data-note="N03_17" data-lang="en">with all my strength</span>.&quot; <span class="noted-span" data-note="N03_18" data-lang="en">A short time later</span>, Waraqah passed away, and Revelation paused for a while.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/8297" title="يحيى بن بكير القرشي" class="narrator-link">يَحْيَى بْنُ بُكَيْرٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/6641" title="الليث بن سعد الفهمي" class="narrator-link">اللَّيْثُ</a>، عَنْ <a href="/narrator/5688" title="عقيل بن خالد الأيلي" class="narrator-link">عُقَيْلٍ</a>، عَنِ <a href="/narrator/7272" title="محمد بن شهاب الزهري" class="narrator-link">ابْنِ شِهَابٍ</a>، عَنْ <a href="/narrator/5594" title="عروة بن الزبير الأسدي" class="narrator-link">عُرْوَةَ بْنِ الزُّبَيْرِ</a>، عَنْ <a href="/narrator/4049" title="عائشة بنت أبي بكر الصديق" class="narrator-link">عَائِشَةَ</a> أُمِّ الْمُؤْمِنِينَ، أَنَّهَا قَالَتْ </span><span class="matn">أَوَّلُ مَا بُدِئَ بِهِ رَسُولُ اللَّهِ صلى الله عليه وسلم مِنَ الْوَحْىِ الرُّؤْيَا الصَّالِحَةُ فِي النَّوْمِ، فَكَانَ لاَ يَرَى رُؤْيَا إِلاَّ جَاءَتْ مِثْلَ فَلَقِ الصُّبْحِ، ثُمَّ <span class="noted-span" data-note="N03_01" data-lang="ar">حُبِّبَ إِلَيْهِ الْخَلاَءُ</span>، وَكَانَ يَخْلُو بِغَارِ حِرَاءٍ <span class="noted-span" data-note="N03_02" data-lang="ar">فَيَتَحَنَّثُ</span> فِيهِ ـ وَهُوَ التَّعَبُّدُ ـ اللَّيَالِيَ ذَوَاتِ الْعَدَدِ قَبْلَ أَنْ يَنْزِعَ إِلَى أَهْلِهِ، وَيَتَزَوَّدُ لِذَلِكَ، ثُمَّ يَرْجِعُ إِلَى خَدِيجَةَ، فَيَتَزَوَّدُ <span class="noted-span" data-note="N03_03" data-lang="ar">لِمِثْلِهَا</span>، <span class="noted-span" data-note="N03_04" data-lang="ar">حَتَّى جَاءَهُ الْحَقُّ</span> وَهُوَ فِي غَارِ حِرَاءٍ، فَجَاءَهُ الْمَلَكُ فَقَالَ اقْرَأْ‏.‏ قَالَ ‏&quot;‏ <span class="noted-span" data-note="N03_05" data-lang="ar">مَا أَنَا بِقَارِئٍ</span> ‏&quot;‏‏.‏ قَالَ ‏&quot;‏ فَأَخَذَنِي <span class="noted-span" data-note="N03_06" data-lang="ar">فَغَطَّنِي</span> حَتَّى <span class="noted-span" data-note="N03_07" data-lang="ar">بَلَغَ مِنِّي الْجَهْدَ</span>، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ‏.‏ قُلْتُ مَا أَنَا بِقَارِئٍ‏.‏ فَأَخَذَنِي فَغَطَّنِي الثَّانِيَةَ حَتَّى بَلَغَ مِنِّي الْجَهْدَ، ثُمَّ أَرْسَلَنِي فَقَالَ اقْرَأْ‏.‏ فَقُلْتُ مَا أَنَا بِقَارِئٍ‏.‏ فَأَخَذَنِي فَغَطَّنِي الثَّالِثَةَ، ثُمَّ أَرْسَلَنِي فَقَالَ ‏{‏اقْرَأْ بِاسْمِ رَبِّكَ الَّذِي خَلَقَ * خَلَقَ الإِنْسَانَ مِنْ عَلَقٍ * اقْرَأْ وَرَبُّكَ الأَكْرَمُ‏}‏ ‏&quot;‏‏.‏ <span class="noted-span" data-note="N03_08" data-lang="ar">فَرَجَعَ بِهَا</span> رَسُولُ اللَّهِ صلى الله عليه وسلم يَرْجُفُ فُؤَادُهُ، فَدَخَلَ عَلَى خَدِيجَةَ بِنْتِ خُوَيْلِدٍ رضى الله عنها فَقَالَ ‏&quot;‏ زَمِّلُونِي زَمِّلُونِي ‏&quot;‏‏.‏ <span class="noted-span" data-note="N03_09" data-lang="ar">فَزَمَّلُوهُ</span> حَتَّى ذَهَبَ عَنْهُ الرَّوْعُ، فَقَالَ لِخَدِيجَةَ وَأَخْبَرَهَا الْخَبَرَ ‏&quot;‏ <span class="noted-span" data-note="N03_10" data-lang="ar">لَقَدْ خَشِيتُ عَلَى نَفْسِي</span> ‏&quot;‏‏.‏ فَقَالَتْ خَدِيجَةُ <span class="noted-span" data-note="N03_11" data-lang="ar">كَلاَّ</span> وَاللَّهِ مَا يُخْزِيكَ اللَّهُ أَبَدًا، إِنَّكَ لَتَصِلُ الرَّحِمَ، وَتَحْمِلُ الْكَلَّ، وَتَكْسِبُ الْمَعْدُومَ، وَتَقْرِي الضَّيْفَ، وَتُعِينُ عَلَى نَوَائِبِ الْحَقِّ‏.‏ <span class="noted-span" data-note="N03_12" data-lang="ar">فَانْطَلَقَتْ بِهِ</span> خَدِيجَةُ حَتَّى أَتَتْ بِهِ وَرَقَةَ بْنَ نَوْفَلِ بْنِ أَسَدِ بْنِ عَبْدِ الْعُزَّى ابْنَ عَمِّ خَدِيجَةَ ـ وَكَانَ امْرَأً <span class="noted-span" data-note="N03_13" data-lang="ar">تَنَصَّرَ</span> فِي الْجَاهِلِيَّةِ، وَكَانَ يَكْتُبُ الْكِتَابَ الْعِبْرَانِيَّ، فَيَكْتُبُ مِنَ الإِنْجِيلِ بِالْعِبْرَانِيَّةِ مَا شَاءَ اللَّهُ أَنْ يَكْتُبَ، وَكَانَ شَيْخًا كَبِيرًا قَدْ عَمِيَ ـ فَقَالَتْ لَهُ خَدِيجَةُ يَا ابْنَ عَمِّ اسْمَعْ مِنَ ابْنِ أَخِيكَ‏.‏ فَقَالَ لَهُ وَرَقَةُ يَا ابْنَ أَخِي مَاذَا تَرَى فَأَخْبَرَهُ رَسُولُ اللَّهِ صلى الله عليه وسلم خَبَرَ مَا رَأَى‏.‏ فَقَالَ لَهُ وَرَقَةُ <span class="noted-span" data-note="N03_14" data-lang="ar">هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى</span> صلى الله عليه وسلم <span class="noted-span" data-note="N03_15" data-lang="ar">يَا لَيْتَنِي فِيهَا جَذَعًا</span>، لَيْتَنِي أَكُونُ حَيًّا إِذْ يُخْرِجُكَ قَوْمُكَ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏&quot;‏ <span class="noted-span" data-note="N03_16" data-lang="ar">أَوَمُخْرِجِيَّ هُمْ</span> ‏&quot;‏‏.‏ قَالَ نَعَمْ، لَمْ يَأْتِ رَجُلٌ قَطُّ بِمِثْلِ مَا جِئْتَ بِهِ إِلاَّ عُودِيَ، وَإِنْ يُدْرِكْنِي يَوْمُكَ أَنْصُرْكَ نَصْرًا <span class="noted-span" data-note="N03_17" data-lang="ar">مُؤَزَّرًا</span>‏.‏ ثُمَّ <span class="noted-span" data-note="N03_18" data-lang="ar">لَمْ يَنْشَبْ</span> وَرَقَةُ أَنْ تُوُفِّيَ وَفَتَرَ الْوَحْىُ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:3">Sahih al-Bukhari 3</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 1, Hadith 3</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;3392; 4953; 4955; 4956; 4957; 6982</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;23–25</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 18 Arabic, 18 English">AR: 18 · EN: 18</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100040" data-record-id="B01_C03_H0004">
+                <a name="4"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 4</div>
+                <div class="hadithTextContainers" id="htc100040">
+                    <div class="englishcontainer" id="t100040">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/2069" class="narrator-link">Jābir ibn ʿAbd Allāh al-Anṣārī</a> (talking about the pause in Revelation), reporting what the Prophet (ﷺ) said: &quot;</div>
+                            <div class="text_details"><p><span class="matn">While I was walking, I suddenly heard a voice from the sky. I looked up and saw the same angel who came to me at Ḥirāʾ sitting on a chair between the sky and the earth. I got scared of him, went back home, and said, &#x27;<span class="noted-span" data-note="N03_19" data-lang="en">Wrap me up!</span>&#x27; Then Allah sent down: &#x27;O you who covers himself [with a garment], Arise and warn&#x27; (74:1–2) up to &#x27;And uncleanliness avoid&#x27; (74:5). After that, Revelation <span class="noted-span" data-note="N03_20" data-lang="en">came strong</span> and <span class="noted-span" data-note="N03_21" data-lang="en">kept coming one after another</span>.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">قَالَ <a href="/narrator/7272" title="محمد بن شهاب الزهري" class="narrator-link">ابْنُ شِهَابٍ</a> وَأَخْبَرَنِي <a href="/narrator/4903" title="أبو سلمة بن عبد الرحمن الزهري" class="narrator-link">أَبُو سَلَمَةَ بْنُ عَبْدِ الرَّحْمَنِ</a>، أَنَّ <a href="/narrator/2069" title="جابر بن عبد الله الأنصاري" class="narrator-link">جَابِرَ بْنَ عَبْدِ اللَّهِ الأَنْصَارِيَّ</a>، قَالَ ـ وَهُوَ يُحَدِّثُ عَنْ فَتْرَةِ الْوَحْىِ، فَقَالَ ـ فِي حَدِيثِهِ ‏&quot;‏ </span><span class="matn">بَيْنَا أَنَا أَمْشِي، إِذْ سَمِعْتُ صَوْتًا، مِنَ السَّمَاءِ، فَرَفَعْتُ بَصَرِي فَإِذَا الْمَلَكُ الَّذِي جَاءَنِي بِحِرَاءٍ جَالِسٌ عَلَى كُرْسِيٍّ بَيْنَ السَّمَاءِ وَالأَرْضِ، فَرُعِبْتُ مِنْهُ، فَرَجَعْتُ فَقُلْتُ <span class="noted-span" data-note="N03_19" data-lang="ar">زَمِّلُونِي</span>‏.‏ فَأَنْزَلَ اللَّهُ تَعَالَى ‏{‏يَا أَيُّهَا الْمُدَّثِّرُ * قُمْ فَأَنْذِرْ‏}‏ إِلَى قَوْلِهِ ‏{‏وَالرُّجْزَ فَاهْجُرْ‏}‏ <span class="noted-span" data-note="N03_20" data-lang="ar">فَحَمِيَ الْوَحْىُ</span> <span class="noted-span" data-note="N03_21" data-lang="ar">وَتَتَابَعَ</span> ‏&quot;</span><span class="extra">‏‏.‏ تَابَعَهُ <a href="/narrator/5175" title="عبد الله بن يوسف الكلاعي" class="narrator-link">عَبْدُ اللَّهِ بْنُ يُوسُفَ</a> <a href="/narrator/4864" title="عبد الله بن صالح الجهني" class="narrator-link">وَأَبُو صَالِحٍ</a>‏.‏ وَتَابَعَهُ <a href="/narrator/8078" title="هلال بن رداد الطائي" class="narrator-link">هِلاَلُ بْنُ رَدَّادٍ</a> عَنِ <a href="/narrator/4903" title="أبو سلمة بن عبد الرحمن الزهري" class="narrator-link">الزُّهْرِيِّ</a>‏.‏ وَقَالَ <a href="/narrator/8621" title="يونس بن يزيد الأيلي" class="narrator-link">يُونُسُ</a> <a href="/narrator/7633" title="معمر بن أبي عمرو الأزدي" class="narrator-link">وَمَعْمَرٌ</a> ‏&quot;‏ بَوَادِرُهُ ‏&quot;‏‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:4">Sahih al-Bukhari 4</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 1, Hadith 4</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;3238; 4922; 4923; 4924; 4925; 4926; 4954; 6214</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;25–26</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 3 Arabic, 3 English">AR: 3 · EN: 3</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C4.00"></a>
+            <div class="chapter">
+                <div class="echapno">(4)</div>
+                <div class="englishchapter">Chapter 4</div>
+                <div class="achapno">(4)</div>
+                <div class="arabicchapter arabic" dir="rtl">باب</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100050" data-record-id="B01_C04_H0005">
+                <a name="5"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 5</div>
+                <div class="hadithTextContainers" id="htc100050">
+                    <div class="englishcontainer" id="t100050">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/3307" class="narrator-link">Saʿīd ibn Jubayr</a>: <a href="/narrator/4883" class="narrator-link">Ibn ʿAbbās</a> explained Allah&#x27;s words: &quot;Move not your tongue with it, [O Muḥammad], to hasten with recitation of the Qurʾān&quot; (75:16). He said: &quot;</div>
+                            <div class="text_details"><p><span class="matn">Allah&#x27;s Messenger (ﷺ) <span class="noted-span" data-note="N05_01" data-lang="en">felt a heavy strain when Revelation came</span>, and he used to move his lips quickly.&quot; <span class="extra">Ibn ʿAbbās said: &quot;I am moving my lips for you just like Allah&#x27;s Messenger (ﷺ) moved his.&quot; Saʿīd said: &quot;I am moving my lips just like I saw Ibn ʿAbbās move his,&quot; and he moved his lips.</span> Then Allah sent down: &quot;Move not your tongue with it, [O Muḥammad], to hasten with recitation of the Qurʾān. Indeed, upon Us is its collection [in your heart] and [to make possible] its recitation.&quot; (75:16–17) That means: putting it together in your heart so you can read it. &quot;So when We have recited it [through Gabriel], then follow its recitation.&quot; (75:18) That means: listen to it and be quiet. &quot;Then upon Us is its clarification [to you].&quot; (75:19) That means: then it is for Us to make you read it. After that, whenever Gabriel came to him, Allah&#x27;s Messenger (ﷺ) would listen, and when Gabriel left, the Prophet (ﷺ) would read it just like Gabriel had read it.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/7721" title="موسى بن إسماعيل التبوذكي" class="narrator-link">مُوسَى بْنُ إِسْمَاعِيلَ</a>، قَالَ حَدَّثَنَا <a href="/narrator/8153" title="الوضاح بن عبد الله اليشكري" class="narrator-link">أَبُو عَوَانَةَ</a>، قَالَ حَدَّثَنَا <a href="/narrator/7710" title="موسى بن أبي عائشة الهمداني" class="narrator-link">مُوسَى بْنُ أَبِي عَائِشَةَ</a>، قَالَ حَدَّثَنَا <a href="/narrator/3307" title="سعيد بن جبير الأسدي" class="narrator-link">سَعِيدُ بْنُ جُبَيْرٍ</a>، عَنِ <a href="/narrator/4883" title="عبد الله بن العباس القرشي" class="narrator-link">ابْنِ عَبَّاسٍ</a>، فِي قَوْلِهِ تَعَالَى ‏{‏لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ‏}‏ قَالَ </span><span class="matn">كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم <span class="noted-span" data-note="N05_01" data-lang="ar">يُعَالِجُ مِنَ التَّنْزِيلِ شِدَّةً</span>، وَكَانَ مِمَّا يُحَرِّكُ شَفَتَيْهِ ـ <span class="extra">فَقَالَ ابْنُ عَبَّاسٍ فَأَنَا أُحَرِّكُهُمَا لَكُمْ كَمَا كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يُحَرِّكُهُمَا‏.‏ وَقَالَ سَعِيدٌ أَنَا أُحَرِّكُهُمَا كَمَا رَأَيْتُ ابْنَ عَبَّاسٍ يُحَرِّكُهُمَا‏.‏ فَحَرَّكَ شَفَتَيْهِ</span> ـ فَأَنْزَلَ اللَّهُ تَعَالَى ‏{‏لاَ تُحَرِّكْ بِهِ لِسَانَكَ لِتَعْجَلَ بِهِ* إِنَّ عَلَيْنَا جَمْعَهُ وَقُرْآنَهُ‏}‏ قَالَ جَمْعُهُ لَهُ فِي صَدْرِكَ، وَتَقْرَأَهُ ‏{‏فَإِذَا قَرَأْنَاهُ فَاتَّبِعْ قُرْآنَهُ‏}‏ قَالَ فَاسْتَمِعْ لَهُ وَأَنْصِتْ ‏{‏ثُمَّ إِنَّ عَلَيْنَا بَيَانَهُ‏}‏ ثُمَّ إِنَّ عَلَيْنَا أَنْ تَقْرَأَهُ‏.‏ فَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم بَعْدَ ذَلِكَ إِذَا أَتَاهُ جِبْرِيلُ اسْتَمَعَ، فَإِذَا انْطَلَقَ جِبْرِيلُ قَرَأَهُ النَّبِيُّ صلى الله عليه وسلم كَمَا قَرَأَهُ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:5">Sahih al-Bukhari 5</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 1, Hadith 5</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;4927; 4928; 4929; 5044; 7524</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;26</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 1 Arabic, 1 English">AR: 1 · EN: 1</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C5.00"></a>
+            <div class="chapter">
+                <div class="echapno">(5)</div>
+                <div class="englishchapter">Chapter 5</div>
+                <div class="achapno">(5)</div>
+                <div class="arabicchapter arabic" dir="rtl">باب</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100060" data-record-id="B01_C05_H0006">
+                <a name="6"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 6</div>
+                <div class="hadithTextContainers" id="htc100060">
+                    <div class="englishcontainer" id="t100060">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4883" class="narrator-link">Ibn ʿAbbās</a>: </div>
+                            <div class="text_details"><p><span class="matn">Allah&#x27;s Messenger (ﷺ) was <span class="noted-span" data-note="N06_01" data-lang="en">the most generous person of all</span>, and he gave even more in Ramaḍān when Gabriel met him. Gabriel used to meet him every night of Ramaḍān <span class="noted-span" data-note="N06_02" data-lang="en">to go over the Qurʾān together with him</span>. So <span class="noted-span" data-note="N06_03" data-lang="en">Allah&#x27;s Messenger (ﷺ) was quicker to do good than a wind blowing freely</span>.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/4943" title="عبد الله بن عثمان العتكي" class="narrator-link">عَبْدَانُ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/4716" title="عبد الله بن المبارك الحنظلي" class="narrator-link">عَبْدُ اللَّهِ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/8621" title="يونس بن يزيد الأيلي" class="narrator-link">يُونُسُ</a>، عَنِ <a href="/narrator/7272" title="محمد بن شهاب الزهري" class="narrator-link">الزُّهْرِيِّ</a>، ح وَحَدَّثَنَا <a href="/narrator/1888" title="بشر بن محمد السختياني" class="narrator-link">بِشْرُ بْنُ مُحَمَّدٍ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/4716" title="عبد الله بن المبارك الحنظلي" class="narrator-link">عَبْدُ اللَّهِ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/8621" title="يونس بن يزيد الأيلي" class="narrator-link">يُونُسُ</a>، <a href="/narrator/7633" title="معمر بن أبي عمرو الأزدي" class="narrator-link">وَمَعْمَرٌ</a>، عَنِ <a href="/narrator/7272" title="محمد بن شهاب الزهري" class="narrator-link">الزُّهْرِيِّ</a>، نَحْوَهُ قَالَ أَخْبَرَنِي <a href="/narrator/5409" title="عبيد الله بن عبد الله الهذلي" class="narrator-link">عُبَيْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ</a>، عَنِ <a href="/narrator/4883" title="عبد الله بن العباس القرشي" class="narrator-link">ابْنِ عَبَّاسٍ</a>، قَالَ </span><span class="matn">كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم <span class="noted-span" data-note="N06_01" data-lang="ar">أَجْوَدَ النَّاسِ</span>، وَكَانَ أَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ حِينَ يَلْقَاهُ جِبْرِيلُ، وَكَانَ يَلْقَاهُ فِي كُلِّ لَيْلَةٍ مِنْ رَمَضَانَ <span class="noted-span" data-note="N06_02" data-lang="ar">فَيُدَارِسُهُ الْقُرْآنَ</span>، <span class="noted-span" data-note="N06_03" data-lang="ar">فَلَرَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدُ بِالْخَيْرِ مِنَ الرِّيحِ الْمُرْسَلَةِ</span>‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:6">Sahih al-Bukhari 6</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 1, Hadith 6</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;1902; 3220; 3554; 4997</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;26–27</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 3 Arabic, 3 English">AR: 3 · EN: 3</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C6.00"></a>
+            <div class="chapter">
+                <div class="echapno">(6)</div>
+                <div class="englishchapter">Chapter 6</div>
+                <div class="achapno">(6)</div>
+                <div class="arabicchapter arabic" dir="rtl">باب</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100070" data-record-id="B01_C06_H0007">
+                <a name="7"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 7</div>
+                <div class="hadithTextContainers" id="htc100070">
+                    <div class="englishcontainer" id="t100070">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4883" class="narrator-link">ʿAbd Allāh ibn ʿAbbās</a>: <a href="/narrator/3913" class="narrator-link">Abū Sufyān ibn Ḥarb</a> told me that <span class="noted-span" data-note="N07_01" data-lang="en">Heraclius</div>
+                            <div class="text_details"><p>sent someone to him while he was <span class="noted-span" data-note="N07_02" data-lang="en">with a trading group</span> from Quraysh in al-Shām (Greater Syria), <span class="noted-span" data-note="N07_03" data-lang="en">during the peace time</span> when Allah&#x27;s Messenger (ﷺ) had made a truce with Abū Sufyān and the disbelievers of Quraysh. So Abū Sufyān and his friends went to Heraclius in Īliyāʾ (Jerusalem). Heraclius called them into his hall with big Roman leaders around him, then called his translator and said: &quot;</span><span class="matn">Which of you is most closely related to this man who says he is a prophet?&quot; Abū Sufyān said: I said, &quot;I am the closest to him in family.&quot; He said, &quot;Bring him close to me and put his friends behind him.&quot; Then he told his translator, &quot;Tell them I am going to ask this man about him, and if he lies to me, tell me he is lying.&quot; <span class="noted-span" data-note="N07_04" data-lang="en">By Allah, if I had not felt shy that they would pass around</span> a lie about me, I would have lied about him. The first thing he asked me about him was, &quot;<span class="noted-span" data-note="N07_05" data-lang="en">How is his family among you?</span>&quot; I said, &quot;He comes from a respected family among us.&quot; He asked, &quot;Did anyone among you ever say this before him?&quot; I said, &quot;No.&quot; He asked, &quot;Was any of his grandfathers or ancestors a king?&quot; I said, &quot;No.&quot; He asked, &quot;Do rich and important people follow him or poor people?&quot; I said, &quot;The poor people.&quot; He asked, &quot;Are they growing or shrinking?&quot; I said, &quot;They are growing.&quot; He asked, &quot;Does anyone leave his religion because they do not like it after joining it?&quot; I said, &quot;No.&quot; He asked, &quot;Did you ever accuse him of lying before he started saying what he says now?&quot; I said, &quot;No.&quot; He asked, &quot;Does he break his promises?&quot; I said, &quot;No, and right now we are in a truce with him, so we do not know what he will do during it&quot;—and I could not slip in a single bad word about him besides that. He asked, &quot;Did you fight him?&quot; I said, &quot;Yes.&quot; He asked, &quot;How did the fighting go between you?&quot; I said, &quot;The war between us <span class="noted-span" data-note="N07_06" data-lang="en">goes back and forth</span>: he hurts us and we hurt him.&quot; He asked, &quot;What does he tell you to do?&quot; I said, &quot;He says: Worship Allah alone and do not share Him with anything, and <span class="noted-span" data-note="N07_07" data-lang="en">leave behind what your parents/forefathers say</span>; and he tells us to pray, be honest, stay pure/modest, and be kind to family.&quot; Then he told the translator, &quot;Tell him: I asked you about his family, and you said he comes from a respected family; all prophets are sent from respected families among their own people. I asked if anyone among you said this before, and you said no; if someone had said it before him, I would have thought he was just copying what was said before. I asked if any of his ancestors was a king, and you said no; if there had been a king among his ancestors, I would have thought he was trying to get back his father&#x27;s throne. I asked if you called him a liar before, and you said no; I know he would not stop lying to people and then lie about Allah. I asked if the rich or the poor follow him, and you said the poor—and they are the ones who follow prophets. I asked if they grow or shrink, and you said they grow—and <span class="noted-span" data-note="N07_08" data-lang="en">that is how true faith grows</span> until it is complete. I asked if anyone leaves out of anger/dislike, and you said no—and that is what faith is like <span class="noted-span" data-note="N07_09" data-lang="en">when its joy mixes deep into people&#x27;s hearts</span>. I asked if he breaks promises, and you said no—and <span class="noted-span" data-note="N07_10" data-lang="en">prophets never break promises</span>. I asked what he tells you to do, and you said he tells you to worship Allah and not share Him with anything, stops you from worshiping idols, and tells you to pray, be honest, and stay pure. If what you say is true, he will soon own the spot right under my two feet. I already knew he was coming out, though I did not think he would be from your group. If I knew I could <span class="noted-span" data-note="N07_11" data-lang="en">get to</span> him, I would <span class="noted-span" data-note="N07_12" data-lang="en">work hard to go</span> meet him, and if I were with him, I would wash his feet.&quot; Then he asked for the letter of Allah&#x27;s Messenger (ﷺ) that <span class="noted-span" data-note="N07_13" data-lang="en">Diḥyah</span> had taken to the ruler of Buṣrā, who gave it to Heraclius, and Heraclius read it: &quot;In the name of Allah, the Entirely Merciful, the Especially Merciful. <span class="noted-span" data-note="N07_14" data-lang="en">From Muḥammad</span>, Allah&#x27;s servant and Messenger, to Heraclius, <span class="noted-span" data-note="N07_15" data-lang="en">great leader of the Byzantines</span>. <span class="noted-span" data-note="N07_16" data-lang="en">Peace be upon whoever follows the guidance</span>. Now then: I invite you to Islam. Accept Islam and be safe; Allah will give you your reward twice. But <span class="noted-span" data-note="N07_17" data-lang="en">if you turn away</span>, then upon you is the sin of <span class="noted-span" data-note="N07_18" data-lang="en">the peasants (Arīsiyyīn)</span>. And: &#x27;O People of the Scripture, come to a word that is equitable between us and you - that we will not worship except Allah and not associate anything with Him and not take one another as lords instead of Allah.&#x27; But if they turn away, then say, &#x27;Bear witness that we are Muslims [submitting to Him].&#x27; (3:64)&quot; Abū Sufyān said: When he said what he said and finished reading the letter, loud shouting and noise broke out around him, and we were put outside. I told my friends when we went outside, &quot;The matter of Ibn Abī Kabshah has <span class="noted-span" data-note="N07_19" data-lang="en">gotten big</span> indeed—even the king of Banū al-Aṣfar is afraid of him!&quot; I stayed sure he would win until Allah put Islam into my heart. Ibn al-Nāṭūr, who <span class="noted-span" data-note="N07_20" data-lang="en">ran Īliyāʾ (Jerusalem)</span> and was Heraclius&#x27;s bishop for the Christians of al-Shām, used to tell that when Heraclius came to Īliyāʾ, he woke up one morning <span class="noted-span" data-note="N07_21" data-lang="en">in a bad, heavy mood</span>. Some of his top leaders said, &quot;We see something unusual in how you look.&quot; Heraclius could <span class="noted-span" data-note="N07_22" data-lang="en">tell things by looking at the stars</span>, so he told them, &quot;Last night when I looked at the stars, I saw that the king who is circumcised has <span class="noted-span" data-note="N07_23" data-lang="en">appeared</span>. Who <span class="noted-span" data-note="N07_24" data-lang="en">in this land</span> is circumcised?&quot; They said, &quot;Only the Jews are circumcised, so do not worry about them; write to the towns in your land to kill every Jew in them.&quot; While they were talking about this, a man sent by the king of Ghassān was brought to Heraclius with news about Allah&#x27;s Messenger (ﷺ). After asking him questions, Heraclius said, &quot;Go check if he is circumcised or not.&quot; They checked and told him he was circumcised, and he asked him about the Arabs, and he said, &quot;The Arabs are circumcised.&quot; Heraclius said, &quot;This is the king of this land who has appeared.&quot; Then Heraclius wrote to a friend of his <span class="noted-span" data-note="N07_25" data-lang="en">in Rome</span> who knew just as much as he did, and went to Homs; he <span class="noted-span" data-note="N07_26" data-lang="en">stayed in</span> Homs until a letter came from his friend agreeing with Heraclius that the Prophet (ﷺ) had come out and <span class="noted-span" data-note="N07_27" data-lang="en">was truly a prophet</span>. Heraclius then invited the big Roman leaders to a place of his in Homs, ordered the doors locked, and looked out saying, &quot;O people of Rome, do you want success and right guidance, and for your kingdom to stay strong, by promising to follow this prophet?&quot; They <span class="noted-span" data-note="N07_28" data-lang="en">ran fast</span> toward the doors like wild donkeys, only to find the doors locked. When Heraclius saw how much they pulled away and <span class="noted-span" data-note="N07_29" data-lang="en">gave up hope of them believing</span>, he said, &quot;Bring them back to me,&quot; and said, &quot;I only said what I said <span class="noted-span" data-note="N07_30" data-lang="en">a moment ago</span> to test how strong you hold onto your religion, and I have seen it.&quot; Then they bowed down to him and were happy with him—and that was the end of Heraclius&#x27;s story.</span><span class="extra"> رَوَاهُ <a href="/narrator/3891" title="صالح بن كيسان الدوسي" class="narrator-link">صَالِحُ بْنُ كَيْسَانَ</a> <a href="/narrator/8621" title="يونس بن يزيد الأيلي" class="narrator-link">وَيُونُسُ</a> <a href="/narrator/7633" title="معمر بن أبي عمرو الأزدي" class="narrator-link">وَمَعْمَرٌ</a> عَنِ <a href="/narrator/7272" title="محمد بن شهاب الزهري" class="narrator-link">الزُّهْرِيِّ</a>‏.‏</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/1382" title="الحكم بن نافع البهراني" class="narrator-link">أَبُو الْيَمَانِ الْحَكَمُ بْنُ نَافِعٍ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/3801" title="شعيب بن أبي حمزة الأموي" class="narrator-link">شُعَيْبٌ</a>، عَنِ <a href="/narrator/7272" title="محمد بن شهاب الزهري" class="narrator-link">الزُّهْرِيِّ</a>، قَالَ أَخْبَرَنِي <a href="/narrator/5409" title="عبيد الله بن عبد الله الهذلي" class="narrator-link">عُبَيْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ عُتْبَةَ بْنِ مَسْعُودٍ</a>، أَنَّ <a href="/narrator/4883" title="عبد الله بن العباس القرشي" class="narrator-link">عَبْدَ اللَّهِ بْنَ عَبَّاسٍ</a>، أَخْبَرَهُ أَنَّ <a href="/narrator/3913" title="أبو سفيان بن حرب القرشي" class="narrator-link">أَبَا سُفْيَانَ بْنَ حَرْبٍ</a> أَخْبَرَهُ أَنَّ <span class="noted-span" data-note="N07_01" data-lang="ar">هِرَقْلَ</span> أَرْسَلَ إِلَيْهِ <span class="noted-span" data-note="N07_02" data-lang="ar">فِي رَكْبٍ</span> مِنْ قُرَيْشٍ ـ وَكَانُوا تُجَّارًا بِالشَّأْمِ ـ <span class="noted-span" data-note="N07_03" data-lang="ar">فِي الْمُدَّةِ</span> الَّتِي كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم مَادَّ فِيهَا أَبَا سُفْيَانَ وَكُفَّارَ قُرَيْشٍ، فَأَتَوْهُ وَهُمْ بِإِيلِيَاءَ فَدَعَاهُمْ فِي مَجْلِسِهِ، وَحَوْلَهُ عُظَمَاءُ الرُّومِ ثُمَّ دَعَاهُمْ وَدَعَا بِتَرْجُمَانِهِ فَقَالَ </span><span class="matn">أَيُّكُمْ أَقْرَبُ نَسَبًا بِهَذَا الرَّجُلِ الَّذِي يَزْعُمُ أَنَّهُ نَبِيٌّ فَقَالَ أَبُو سُفْيَانَ فَقُلْتُ أَنَا أَقْرَبُهُمْ نَسَبًا‏.‏ فَقَالَ أَدْنُوهُ مِنِّي، وَقَرِّبُوا أَصْحَابَهُ، فَاجْعَلُوهُمْ عِنْدَ ظَهْرِهِ‏.‏ ثُمَّ قَالَ لِتَرْجُمَانِهِ قُلْ لَهُمْ إِنِّي سَائِلٌ هَذَا عَنْ هَذَا الرَّجُلِ، فَإِنْ كَذَبَنِي فَكَذِّبُوهُ‏.‏ <span class="noted-span" data-note="N07_04" data-lang="ar">فَوَاللَّهِ لَوْلاَ الْحَيَاءُ مِنْ أَنْ يَأْثِرُوا</span> عَلَىَّ كَذِبًا لَكَذَبْتُ عَنْهُ، ثُمَّ كَانَ أَوَّلَ مَا سَأَلَنِي عَنْهُ أَنْ قَالَ <span class="noted-span" data-note="N07_05" data-lang="ar">كَيْفَ نَسَبُهُ فِيكُمْ</span> قُلْتُ هُوَ فِينَا ذُو نَسَبٍ‏.‏ قَالَ فَهَلْ قَالَ هَذَا الْقَوْلَ مِنْكُمْ أَحَدٌ قَطُّ قَبْلَهُ قُلْتُ لاَ‏.‏ قَالَ فَهَلْ كَانَ مِنْ آبَائِهِ مِنْ مَلِكٍ قُلْتُ لاَ‏.‏ قَالَ فَأَشْرَافُ النَّاسِ يَتَّبِعُونَهُ أَمْ ضُعَفَاؤُهُمْ فَقُلْتُ بَلْ ضُعَفَاؤُهُمْ‏.‏ قَالَ أَيَزِيدُونَ أَمْ يَنْقُصُونَ قُلْتُ بَلْ يَزِيدُونَ‏.‏ قَالَ فَهَلْ يَرْتَدُّ أَحَدٌ مِنْهُمْ سَخْطَةً لِدِينِهِ بَعْدَ أَنْ يَدْخُلَ فِيهِ قُلْتُ لاَ‏.‏ قَالَ فَهَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ قُلْتُ لاَ‏.‏ قَالَ فَهَلْ يَغْدِرُ قُلْتُ لاَ، وَنَحْنُ مِنْهُ فِي مُدَّةٍ لاَ نَدْرِي مَا هُوَ فَاعِلٌ فِيهَا‏.‏ قَالَ وَلَمْ تُمْكِنِّي كَلِمَةٌ أُدْخِلُ فِيهَا شَيْئًا غَيْرُ هَذِهِ الْكَلِمَةِ‏.‏ قَالَ فَهَلْ قَاتَلْتُمُوهُ قُلْتُ نَعَمْ‏.‏ قَالَ فَكَيْفَ كَانَ قِتَالُكُمْ إِيَّاهُ قُلْتُ الْحَرْبُ بَيْنَنَا وَبَيْنَهُ <span class="noted-span" data-note="N07_06" data-lang="ar">سِجَالٌ</span>، يَنَالُ مِنَّا وَنَنَالُ مِنْهُ‏.‏ قَالَ مَاذَا يَأْمُرُكُمْ قُلْتُ يَقُولُ اعْبُدُوا اللَّهَ وَحْدَهُ، وَلاَ تُشْرِكُوا بِهِ شَيْئًا، <span class="noted-span" data-note="N07_07" data-lang="ar">وَاتْرُكُوا مَا يَقُولُ آبَاؤُكُمْ</span>، وَيَأْمُرُنَا بِالصَّلاَةِ وَالصِّدْقِ وَالْعَفَافِ وَالصِّلَةِ‏.‏ فَقَالَ لِلتَّرْجُمَانِ قُلْ لَهُ سَأَلْتُكَ عَنْ نَسَبِهِ، فَذَكَرْتَ أَنَّهُ فِيكُمْ ذُو نَسَبٍ، فَكَذَلِكَ الرُّسُلُ تُبْعَثُ فِي نَسَبِ قَوْمِهَا، وَسَأَلْتُكَ هَلْ قَالَ أَحَدٌ مِنْكُمْ هَذَا الْقَوْلَ فَذَكَرْتَ أَنْ لاَ، فَقُلْتُ لَوْ كَانَ أَحَدٌ قَالَ هَذَا الْقَوْلَ قَبْلَهُ لَقُلْتُ رَجُلٌ يَأْتَسِي بِقَوْلٍ قِيلَ قَبْلَهُ، وَسَأَلْتُكَ هَلْ كَانَ مِنْ آبَائِهِ مِنْ مَلِكٍ فَذَكَرْتَ أَنْ لاَ، فَقُلْتُ فَلَوْ كَانَ مِنْ آبَائِهِ مِنْ مَلِكٍ قُلْتُ رَجُلٌ يَطْلُبُ مُلْكَ أَبِيهِ، وَسَأَلْتُكَ هَلْ كُنْتُمْ تَتَّهِمُونَهُ بِالْكَذِبِ قَبْلَ أَنْ يَقُولَ مَا قَالَ فَذَكَرْتَ أَنْ لاَ، فَقَدْ أَعْرِفُ أَنَّهُ لَمْ يَكُنْ لِيَذَرَ الْكَذِبَ عَلَى النَّاسِ وَيَكْذِبَ عَلَى اللَّهِ، وَسَأَلْتُكَ أَشْرَافُ النَّاسِ اتَّبَعُوهُ أَمْ ضُعَفَاؤُهُمْ فَذَكَرْتَ أَنَّ ضُعَفَاءَهُمُ اتَّبَعُوهُ، وَهُمْ أَتْبَاعُ الرُّسُلِ، وَسَأَلْتُكَ أَيَزِيدُونَ أَمْ يَنْقُصُونَ فَذَكَرْتَ أَنَّهُمْ يَزِيدُونَ، <span class="noted-span" data-note="N07_08" data-lang="ar">وَكَذَلِكَ أَمْرُ الإِيمَانِ</span> حَتَّى يَتِمَّ، وَسَأَلْتُكَ أَيَرْتَدُّ أَحَدٌ سَخْطَةً لِدِينِهِ بَعْدَ أَنْ يَدْخُلَ فِيهِ فَذَكَرْتَ أَنْ لاَ، وَكَذَلِكَ الإِيمَانُ <span class="noted-span" data-note="N07_09" data-lang="ar">حِينَ تُخَالِطُ بَشَاشَتُهُ الْقُلُوبَ</span>، وَسَأَلْتُكَ هَلْ يَغْدِرُ فَذَكَرْتَ أَنْ لاَ، <span class="noted-span" data-note="N07_10" data-lang="ar">وَكَذَلِكَ الرُّسُلُ لاَ تَغْدِرُ</span>، وَسَأَلْتُكَ بِمَا يَأْمُرُكُمْ، فَذَكَرْتَ أَنَّهُ يَأْمُرُكُمْ أَنْ تَعْبُدُوا اللَّهَ، وَلاَ تُشْرِكُوا بِهِ شَيْئًا، وَيَنْهَاكُمْ عَنْ عِبَادَةِ الأَوْثَانِ، وَيَأْمُرُكُمْ بِالصَّلاَةِ وَالصِّدْقِ وَالْعَفَافِ‏.‏ فَإِنْ كَانَ مَا تَقُولُ حَقًّا فَسَيَمْلِكُ مَوْضِعَ قَدَمَىَّ هَاتَيْنِ، وَقَدْ كُنْتُ أَعْلَمُ أَنَّهُ خَارِجٌ، لَمْ أَكُنْ أَظُنُّ أَنَّهُ مِنْكُمْ، فَلَوْ أَنِّي أَعْلَمُ أَنِّي <span class="noted-span" data-note="N07_11" data-lang="ar">أَخْلُصُ</span> إِلَيْهِ <span class="noted-span" data-note="N07_12" data-lang="ar">لَتَجَشَّمْتُ</span> لِقَاءَهُ، وَلَوْ كُنْتُ عِنْدَهُ لَغَسَلْتُ عَنْ قَدَمِهِ‏.‏ ثُمَّ دَعَا بِكِتَابِ رَسُولِ اللَّهِ صلى الله عليه وسلم الَّذِي بَعَثَ بِهِ <span class="noted-span" data-note="N07_13" data-lang="ar">دِحْيَةُ</span> إِلَى عَظِيمِ بُصْرَى، فَدَفَعَهُ إِلَى هِرَقْلَ فَقَرَأَهُ فَإِذَا فِيهِ بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ‏.‏ <span class="noted-span" data-note="N07_14" data-lang="ar">مِنْ مُحَمَّدٍ</span> عَبْدِ اللَّهِ وَرَسُولِهِ إِلَى هِرَقْلَ <span class="noted-span" data-note="N07_15" data-lang="ar">عَظِيمِ الرُّومِ</span>‏.‏ <span class="noted-span" data-note="N07_16" data-lang="ar">سَلاَمٌ عَلَى مَنِ اتَّبَعَ الْهُدَى</span>، أَمَّا بَعْدُ فَإِنِّي أَدْعُوكَ بِدِعَايَةِ الإِسْلاَمِ، أَسْلِمْ تَسْلَمْ، يُؤْتِكَ اللَّهُ أَجْرَكَ مَرَّتَيْنِ، <span class="noted-span" data-note="N07_17" data-lang="ar">فَإِنْ تَوَلَّيْتَ</span> فَإِنَّ عَلَيْكَ إِثْمَ <span class="noted-span" data-note="N07_18" data-lang="ar">الأَرِيسِيِّينَ</span> وَ‏{‏يَا أَهْلَ الْكِتَابِ تَعَالَوْا إِلَى كَلِمَةٍ سَوَاءٍ بَيْنَنَا وَبَيْنَكُمْ أَنْ لاَ نَعْبُدَ إِلاَّ اللَّهَ وَلاَ نُشْرِكَ بِهِ شَيْئًا وَلاَ يَتَّخِذَ بَعْضُنَا بَعْضًا أَرْبَابًا مِنْ دُونِ اللَّهِ فَإِنْ تَوَلَّوْا فَقُولُوا اشْهَدُوا بِأَنَّا مُسْلِمُونَ‏}‏ قَالَ أَبُو سُفْيَانَ فَلَمَّا قَالَ مَا قَالَ، وَفَرَغَ مِنْ قِرَاءَةِ الْكِتَابِ كَثُرَ عِنْدَهُ الصَّخَبُ، وَارْتَفَعَتِ الأَصْوَاتُ وَأُخْرِجْنَا، فَقُلْتُ لأَصْحَابِي حِينَ أُخْرِجْنَا لَقَدْ <span class="noted-span" data-note="N07_19" data-lang="ar">أَمِرَ</span> أَمْرُ ابْنِ أَبِي كَبْشَةَ، إِنَّهُ يَخَافُهُ مَلِكُ بَنِي الأَصْفَرِ‏.‏ فَمَا زِلْتُ مُوقِنًا أَنَّهُ سَيَظْهَرُ حَتَّى أَدْخَلَ اللَّهُ عَلَىَّ الإِسْلاَمَ‏.‏ وَكَانَ ابْنُ النَّاظُورِ <span class="noted-span" data-note="N07_20" data-lang="ar">صَاحِبُ إِيلِيَاءَ</span> وَهِرَقْلَ سُقُفًّا عَلَى نَصَارَى الشَّأْمِ، يُحَدِّثُ أَنَّ هِرَقْلَ حِينَ قَدِمَ إِيلِيَاءَ أَصْبَحَ يَوْمًا <span class="noted-span" data-note="N07_21" data-lang="ar">خَبِيثَ النَّفْسِ</span>، فَقَالَ بَعْضُ بَطَارِقَتِهِ قَدِ اسْتَنْكَرْنَا هَيْئَتَكَ‏.‏ قَالَ ابْنُ النَّاظُورِ وَكَانَ هِرَقْلُ <span class="noted-span" data-note="N07_22" data-lang="ar">حَزَّاءً</span> يَنْظُرُ فِي النُّجُومِ، فَقَالَ لَهُمْ حِينَ سَأَلُوهُ إِنِّي رَأَيْتُ اللَّيْلَةَ حِينَ نَظَرْتُ فِي النُّجُومِ مَلِكَ الْخِتَانِ <span class="noted-span" data-note="N07_23" data-lang="ar">قَدْ ظَهَرَ</span>، فَمَنْ يَخْتَتِنُ <span class="noted-span" data-note="N07_24" data-lang="ar">مِنْ هَذِهِ الأُمَّةِ</span> قَالُوا لَيْسَ يَخْتَتِنُ إِلاَّ الْيَهُودُ فَلاَ يُهِمَّنَّكَ شَأْنُهُمْ وَاكْتُبْ إِلَى مَدَايِنِ مُلْكِكَ، فَيَقْتُلُوا مَنْ فِيهِمْ مِنَ الْيَهُودِ‏.‏ فَبَيْنَمَا هُمْ عَلَى أَمْرِهِمْ أُتِيَ هِرَقْلُ بِرَجُلٍ أَرْسَلَ بِهِ مَلِكُ غَسَّانَ، يُخْبِرُ عَنْ خَبَرِ رَسُولِ اللَّهِ صلى الله عليه وسلم فَلَمَّا اسْتَخْبَرَهُ هِرَقْلُ قَالَ اذْهَبُوا فَانْظُرُوا أَمُخْتَتِنٌ هُوَ أَمْ لاَ‏.‏ فَنَظَرُوا إِلَيْهِ، فَحَدَّثُوهُ أَنَّهُ مُخْتَتِنٌ، وَسَأَلَهُ عَنِ الْعَرَبِ فَقَالَ هُمْ يَخْتَتِنُونَ‏.‏ فَقَالَ هِرَقْلُ هَذَا مَلِكُ هَذِهِ الأُمَّةِ قَدْ ظَهَرَ‏.‏ ثُمَّ كَتَبَ هِرَقْلُ إِلَى صَاحِبٍ لَهُ <span class="noted-span" data-note="N07_25" data-lang="ar">بِرُومِيَةَ</span>، وَكَانَ نَظِيرَهُ فِي الْعِلْمِ، وَسَارَ هِرَقْلُ إِلَى حِمْصَ، <span class="noted-span" data-note="N07_26" data-lang="ar">فَلَمْ يَرِمْ</span> حِمْصَ حَتَّى أَتَاهُ كِتَابٌ مِنْ صَاحِبِهِ يُوَافِقُ رَأْىَ هِرَقْلَ عَلَى خُرُوجِ النَّبِيِّ صلى الله عليه وسلم <span class="noted-span" data-note="N07_27" data-lang="ar">وَأَنَّهُ نَبِيٌّ</span>، فَأَذِنَ هِرَقْلُ لِعُظَمَاءِ الرُّومِ فِي دَسْكَرَةٍ لَهُ بِحِمْصَ ثُمَّ أَمَرَ بِأَبْوَابِهَا فَغُلِّقَتْ، ثُمَّ اطَّلَعَ فَقَالَ يَا مَعْشَرَ الرُّومِ، هَلْ لَكُمْ فِي الْفَلاَحِ وَالرُّشْدِ وَأَنْ يَثْبُتَ مُلْكُكُمْ فَتُبَايِعُوا هَذَا النَّبِيَّ، <span class="noted-span" data-note="N07_28" data-lang="ar">فَحَاصُوا</span> حَيْصَةَ حُمُرِ الْوَحْشِ إِلَى الأَبْوَابِ، فَوَجَدُوهَا قَدْ غُلِّقَتْ، فَلَمَّا رَأَى هِرَقْلُ نَفْرَتَهُمْ، <span class="noted-span" data-note="N07_29" data-lang="ar">وَأَيِسَ مِنَ الإِيمَانِ</span> قَالَ رُدُّوهُمْ عَلَىَّ‏.‏ وَقَالَ إِنِّي قُلْتُ مَقَالَتِي <span class="noted-span" data-note="N07_30" data-lang="ar">آنِفًا</span> أَخْتَبِرُ بِهَا شِدَّتَكُمْ عَلَى دِينِكُمْ، فَقَدْ رَأَيْتُ‏.‏ فَسَجَدُوا لَهُ وَرَضُوا عَنْهُ، فَكَانَ ذَلِكَ آخِرَ شَأْنِ هِرَقْلَ‏.‏</span><span class="extra"> رَوَاهُ <a href="/narrator/3891" title="صالح بن كيسان الدوسي" class="narrator-link">صَالِحُ بْنُ كَيْسَانَ</a> <a href="/narrator/8621" title="يونس بن يزيد الأيلي" class="narrator-link">وَيُونُسُ</a> <a href="/narrator/7633" title="معمر بن أبي عمرو الأزدي" class="narrator-link">وَمَعْمَرٌ</a> عَنِ <a href="/narrator/7272" title="محمد بن شهاب الزهري" class="narrator-link">الزُّهْرِيِّ</a>‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:7">Sahih al-Bukhari 7</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 1, Hadith 7</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;51; 2681; 2804; 2941; 2978; 3174; 4553; 5980; 6260; 7196; 7541</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;27–33</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 30 Arabic, 30 English">AR: 30 · EN: 30</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+    </div>
+  </div>
+
+  <div id="noteTooltip" role="tooltip"></div>
+
+  <script>
+    const NOTES_DATA = {"N01_01": {"comment_id": "N01_01", "hadith_id": "B01_K01", "lemma_ar": "بَدْءِ الْوَحْيِ", "lemma_en": "Start of Revelation", "commentary_ar": "والوحي لغة الإعلام في خفاء، وشرعاً الإعلام بالشرع، وقد يطلق ويراد به اسم المفعول منه أي الموحى وهو كلام الله المنزل على النبي صلى الله عليه وسلم.", "commentary_en": "Linguistically, 'waḥy' means conveying information in secrecy. Technically (in Islamic law), it means conveying the Divine law; it may also be used in the sense of the passive participle (al-mūḥā), meaning what is revealed—namely, the speech of Allah sent down to the Prophet (ﷺ).", "page_num": "19"}, "N01_02": {"comment_id": "N01_02", "hadith_id": "B01_C01_H0001", "lemma_ar": "الْحُمَيْدِيُّ عَبْدُ اللَّهِ بْنُ الزُّبَيْرِ", "lemma_en": "al-Ḥumaydī", "commentary_ar": "هو أبو بكر عبد الله بن الزبير بن عيسى منسوب إلى حميد بن أسامة بطن من بني أسد بن عبد العزى بن قصي رهط خديجة زوج النبي صلى الله عليه وسلم، ويجتمع مع النبي صلى الله عليه وسلم في قصي. وهو إمام كبير مصنف، رافق الشافعي في الطلب عن ابن عيينة وطبقته، وأخذ عنه الفقه ورحل معه إلى مصر، ورجع بعد وفاته إلى مكة إلى أن مات بها سنة تسع عشرة ومائتين.", "commentary_en": "He is Abū Bakr ʿAbd Allāh ibn al-Zubayr ibn ʿĪsā, attributed to Ḥumayd ibn Usāmah, a clan of Banū Asad ibn ʿAbd al-ʿUzzā ibn Quṣayy—the kin of Khadījah, wife of the Prophet (ﷺ)—meeting the Prophet's lineage at Quṣayy. He was a great Imam and author who accompanied al-Shāfiʿī in seeking knowledge from Ibn ʿUyaynah and his generation, studied fiqh under him, traveled with him to Egypt, and returned to Mecca after al-Shāfiʿī's death until he died there in 219 AH. Al-Bukhārī opened his book with him as the foremost Qurashī jurist among his teachers and because he was Meccan, fitting the Meccan beginning of revelation.", "page_num": "19"}, "N01_03": {"comment_id": "N01_03", "hadith_id": "B01_C01_H0001", "lemma_ar": "عَلَى الْمِنْبَرِ", "lemma_en": "on the pulpit", "commentary_ar": "أي منبر المسجد النبوي.", "commentary_en": "That is, the pulpit (minbar) of the Prophet's Mosque in Medina.", "page_num": "20"}, "N01_04": {"comment_id": "N01_04", "hadith_id": "B01_C01_H0001", "lemma_ar": "إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ", "lemma_en": "Actions are only judged by their intentions", "commentary_ar": "قال الحربي: كأنه أشار بذلك إلى أن النية تتنوع بتنوع الأعمال، كمن قصد بعمله وجه الله أو تحصيل موعوده أو الاتقاء لوعيده. (تكميل): الأعمال تقتضي عاملين، والتقدير: الأعمال الصادرة من المكلفين. قال النووي: النية القصد وهي عزيمة القلب. والمرجح أن إيجادها ذكراً في أول العمل ركن، واستصحابها حكماً بمعنى أن لا يأتي بمنافٍ شرعاً شرط. ولا بد من محذوف يتعلق به الجار والمجرور فقيل تصح وقيل تكمل، والحمل على نفي الصحة أولى لأنه أشبه بنفي الشيء نفسه.", "commentary_en": "Al-Ḥarbī said: It is as though he indicated that intention varies according to the type of action—such as intending Allah's countenance, attaining His promise, or avoiding His threat. (Completion): 'Actions' implies doers—namely, actions issued by morally accountable persons (mukallafūn). Al-Nawawī said: Intention (niyyah) is purpose, which is the resolve of the heart. The preferred view is that establishing it at the beginning of an act is a pillar (rukn), and maintaining it constructively is a condition (sharṭ). An omitted verb must be supplied: some say 'are valid' (taṣiḥḥu) and others 'are complete' (takmulu); understanding it as negating validity is stronger.", "page_num": "20–21"}, "N01_05": {"comment_id": "N01_05", "hadith_id": "B01_C01_H0001", "lemma_ar": "هِجْرَتُهُ", "lemma_en": "moves away (migrates)", "commentary_ar": "الهجرة الترك، والهجرة إلى الشيء الانتقال إليه عن غيره، وفي الشرع ترك ما نهى الله عنه. وقد وقعت في الإسلام على وجهين: الأول الانتقال من دار الخوف إلى دار الأمن كما في هجرتي الحبشة وابتداء الهجرة من مكة إلى المدينة؛ الثاني الهجرة من دار الكفر إلى دار الإيمان وذلك بعد أن استقر النبي صلى الله عليه وسلم بالمدينة.", "commentary_en": "Linguistically, hijrah means abandonment; migrating toward something means moving to it from something else. Technically, it means abandoning what Allah has forbidden. In Islam it occurred in two forms: (1) moving from an abode of fear to an abode of safety, as in the two migrations to Abyssinia and the initial migration from Mecca to Medina; (2) migrating from the abode of disbelief to the abode of faith after the Prophet (ﷺ) settled in Medina. This remained specific to Medina until the conquest of Mecca, while the general rule remains for whoever is able.", "page_num": "21"}, "N01_06": {"comment_id": "N01_06", "hadith_id": "B01_C01_H0001", "lemma_ar": "يُصِيبُهَا", "lemma_en": "to get worldly things", "commentary_ar": "أي يحصلها، لأن تحصيلها كإصابة الغرض بالسهم بجامع حصول المقصود.", "commentary_en": "That is, to obtain or acquire them; attaining worldly gain is likened to hitting a target with an arrow, as both share the realization of one's objective.", "page_num": "21"}, "N01_07": {"comment_id": "N01_07", "hadith_id": "B01_C01_H0001", "lemma_ar": "فَهِجْرَتُهُ إِلَى مَا هَاجَرَ إِلَيْهِ", "lemma_en": "their move is only for what they left for", "commentary_ar": "قال الكرماني: يحتمل أن يكون قوله «إلى ما هاجر إليه» متعلقاً بالهجرة فيكون الخبر محذوفاً والتقدير قبيحة أو غير صحيحة مثلاً، ويحتمل أن يكون خبر «فهجرته». وهذا الثاني هو الراجح لأن الأول يقتضي أن تلك الهجرة مذمومة مطلقاً وليس كذلك.", "commentary_en": "Al-Kirmānī said: It is possible that 'for what he emigrated for' connects to 'emigration' with an omitted predicate (e.g., 'is blameworthy' or 'invalid'), or that it serves as the predicate itself. The second view is stronger, because the first would imply such migration is absolutely blameworthy, whereas the context merely censures one who disguises worldly aims as pure hijrah; one who combines marriage with sincere hijrah is still rewarded for the hijrah, though less than one whose intention is purely for Allah.", "page_num": "21"}, "N02_01": {"comment_id": "N02_01", "hadith_id": "B01_C02_H0002", "lemma_ar": "أُمِّ الْمُؤْمِنِينَ", "lemma_en": "the Mother of the Believers", "commentary_ar": "هو مأخوذ من قوله تعالى {وَأَزْوَاجُهُ أُمَّهَاتُهُمْ} أي في الاحترام وتحريم نكاحهن لا في غير ذلك مما اختلف فيه على الراجح، وإنما قيل للواحدة منهن أم المؤمنين للتغليب وإلا فلا مانع من أن يقال لها أم المؤمنات على الراجح.", "commentary_en": "Derived from Allah's statement, 'and his wives are their mothers' (Qurʾān 33:6)—meaning in terms of reverence and the prohibition of marrying them, not in other disputed rulings according to the preferred view. She is called 'Mother of the Believers' (masculine plural) by predominance (taghlīb), though calling her 'Mother of the Female Believers' is also permissible.", "page_num": "22"}, "N02_02": {"comment_id": "N02_02", "hadith_id": "B01_C02_H0002", "lemma_ar": "أَحْيَانًا", "lemma_en": "Sometimes", "commentary_ar": "أورد على ما اقتضاه الحديث وهو أن الوحي منحصر في الحالتين حالات أخرى: كمجيئه كدوي النحل، والنفث في الروع، والإلهام، والرؤيا الصالحة، والتكليم ليلة الإسراء بلا واسطة. والجواب منع الحصر وحملهما على الغالب.", "commentary_en": "An objection was raised that the hadith appears to restrict revelation to these two modes, whereas other modes exist—such as the buzzing of bees, casting into the heart, inspiration, true dreams, and direct speech on the Night of Miʿrāj. The answer is that restriction is not intended; rather, these two represent the most frequent modes.", "page_num": "22"}, "N02_03": {"comment_id": "N02_03", "hadith_id": "B01_C02_H0002", "lemma_ar": "وَهُوَ أَشَدُّهُ عَلَىَّ", "lemma_en": "that is the hardest on me", "commentary_ar": "يفهم منه أن الوحي كله شديد، ولكن هذه الصفة أشدها، وهو واضح.", "commentary_en": "This implies that all revelation carries intensity and weight, yet this particular manner (like the ringing of a bell) is the most severe of all.", "page_num": "22"}, "N02_04": {"comment_id": "N02_04", "hadith_id": "B01_C02_H0002", "lemma_ar": "فَيُفْصَمُ", "lemma_en": "goes away", "commentary_ar": "أي يقلع ويتجلى ما يغشاني.", "commentary_en": "That is, it lifts off, ceases, and clears away from what had enveloped him.", "page_num": "22"}, "N02_05": {"comment_id": "N02_05", "hadith_id": "B01_C02_H0002", "lemma_ar": "يَتَمَثَّلُ لِيَ الْمَلَكُ رَجُلاً", "lemma_en": "the angel looks like a man", "commentary_ar": "التمثل مشتق من المثل أي يتصور، واللام في الملك للعهد وهو جبريل. قال شيخنا شيخ الإسلام البلقيني: ليس معناه أن ذاته انقلبت رجلاً بل معناه أنه ظهر بتلك الصورة تأنيساً لمن يخاطبه.", "commentary_en": "Tamathul derives from mithl (likeness), meaning to take a visual form; 'the angel' refers specifically to Gabriel. Our shaykh, Shaykh al-Islām al-Bulqīnī, explained that this does not mean his essence transformed into a human, but rather that he appeared in that form to put the Prophet (ﷺ) at ease when addressing him.", "page_num": "22"}, "N02_06": {"comment_id": "N02_06", "hadith_id": "B01_C02_H0002", "lemma_ar": "لَيَتَفَصَّدُ", "lemma_en": "pouring", "commentary_ar": "مأخوذ من الفصد وهو قطع العرق لإسالة الدم، شبه جبينه بالعرق المفصود مبالغة في كثرة العرق.", "commentary_en": "Derived from faṣd (venesection/cutting a vein to draw blood); his forehead is likened to a vein that has been bled, hyperbolically emphasizing the abundance of sweat—especially striking on an intensely cold day.", "page_num": "22"}, "N03_01": {"comment_id": "N03_01", "hadith_id": "B01_C03_H0003", "lemma_ar": "حُبِّبَ إِلَيْهِ الْخَلاَءُ", "lemma_en": "he began to love being alone", "commentary_ar": "لم يسم فاعله لعدم تحقق الباعث على ذلك وإن كان الكل من عند الله، أو لينبه على أنه لم يكن من باعث البشر. والخلاء بالمد الخلوة، والسر فيه أن الخلوة فراغ القلب لما يتوجه له.", "commentary_en": "The passive voice ('was made beloved') is used because the exact human catalyst is unspecified—even though all is from Allah—or to highlight that it was not from a worldly motive. Al-khalāʾ means seclusion, whose wisdom is emptying the heart for what it turns toward.", "page_num": "23"}, "N03_02": {"comment_id": "N03_02", "hadith_id": "B01_C03_H0003", "lemma_ar": "فَيَتَحَنَّثُ", "lemma_en": "to worship Allah", "commentary_ar": "هي بمعنى يتحنف، أي يتبع الحنيفية وهي دين إبراهيم عليه السلام.", "commentary_en": "It carries the sense of yataḥannafu—following the Ḥanīfiyyah, the pure monotheistic religion of Abraham (peace be upon him).", "page_num": "23"}, "N03_03": {"comment_id": "N03_03", "hadith_id": "B01_C03_H0003", "lemma_ar": "لِمِثْلِهَا", "lemma_en": "the same number of days", "commentary_ar": "أي الليالي، والتزود استصحاب الزاد.", "commentary_en": "That is, for a similar number of nights; taking provisions (tazawwud) means carrying travel food for the stay.", "page_num": "23"}, "N03_04": {"comment_id": "N03_04", "hadith_id": "B01_C03_H0003", "lemma_ar": "حَتَّى جَاءَهُ الْحَقُّ", "lemma_en": "until the Truth came to him", "commentary_ar": "أي الأمر الحق.", "commentary_en": "That is, the true affair (revelation from Allah).", "page_num": "23"}, "N03_05": {"comment_id": "N03_05", "hadith_id": "B01_C03_H0003", "lemma_ar": "مَا أَنَا بِقَارِئٍ", "lemma_en": "I cannot read", "commentary_ar": "أي ما أحسن القراءة. فلما قال ذلك ثلاثاً قيل له {اقرأ باسم ربك} أي لا تقرؤه بقوتك ولا بمعرفتك، لكن بحول ربك وإعانته فهو يعلمك.", "commentary_en": "That is, 'I am not one who knows how to read.' After saying this three times, he was told: 'Recite in the name of your Lord'—meaning, do not recite by your own strength or prior learning, but by your Lord's power and aid, for He will teach you.", "page_num": "23–24"}, "N03_06": {"comment_id": "N03_06", "hadith_id": "B01_C03_H0003", "lemma_ar": "فَغَطَّنِي", "lemma_en": "squeezed me", "commentary_ar": "والغط حبس النفس، ومنه غطه في الماء، أو أراد غمني ومنه الخنق.", "commentary_en": "Al-ghaṭṭ means restraining the breath (as in plunging someone into water) or squeezing tightly to the point of distress.", "page_num": "24"}, "N03_07": {"comment_id": "N03_07", "hadith_id": "B01_C03_H0003", "lemma_ar": "بَلَغَ مِنِّي الْجَهْدَ", "lemma_en": "I got very tired", "commentary_ar": "أي بلغ الغط مني غاية وسعي، وأرسلني أي أطلقني.", "commentary_en": "That is, the squeezing pushed me to the utmost limit of my endurance; 'released me' (arsalanī) means he let me go.", "page_num": "24"}, "N03_08": {"comment_id": "N03_08", "hadith_id": "B01_C03_H0003", "lemma_ar": "فَرَجَعَ بِهَا", "lemma_en": "went back home with these verses", "commentary_ar": "أي بالآيات أو بالقصة.", "commentary_en": "That is, he returned carrying the revealed verses—or the story of what had occurred.", "page_num": "24"}, "N03_09": {"comment_id": "N03_09", "hadith_id": "B01_C03_H0003", "lemma_ar": "فَزَمَّلُوهُ", "lemma_en": "They covered him with blankets", "commentary_ar": "أي لفوه، والروع بالفتح الفزع.", "commentary_en": "That is, they wrapped him up in garments/blankets. Al-rawʿ (with fatḥah) means fright or terror.", "page_num": "24"}, "N03_10": {"comment_id": "N03_10", "hadith_id": "B01_C03_H0003", "lemma_ar": "لَقَدْ خَشِيتُ عَلَى نَفْسِي", "lemma_en": "I was afraid something bad would happen to me", "commentary_ar": "اختلف العلماء في المراد بها على اثني عشر قولاً، وأولى هذه الأقوال بالصواب الموت من شدة الرعب، أو المرض، أو دوام المرض.", "commentary_en": "Scholars differed on what this fear meant across twelve opinions. The soundest and safest from doubt are: fearing death from the intensity of the awe/terror, falling ill, or prolonged illness.", "page_num": "24"}, "N03_11": {"comment_id": "N03_11", "hadith_id": "B01_C03_H0003", "lemma_ar": "كَلاَّ", "lemma_en": "No!", "commentary_ar": "معناها النفي والإبعاد، ثم استدلت على ما أقسمت عليه من نفي ذلك أبداً بأمر استقرائي وصفته بأصول مكارم الأخلاق.", "commentary_en": "Its meaning is emphatic negation and dismissal; she then proved her sworn statement inductively by citing the foundations of noble character—kindness to relatives, supporting the helpless (al-kall), assisting the destitute, honoring guests, and aiding in calamities of truth.", "page_num": "24"}, "N03_12": {"comment_id": "N03_12", "hadith_id": "B01_C03_H0003", "lemma_ar": "فَانْطَلَقَتْ بِهِ", "lemma_en": "took him", "commentary_ar": "أي مضت معه.", "commentary_en": "That is, she walked/went along with him to Waraqah.", "page_num": "24"}, "N03_13": {"comment_id": "N03_13", "hadith_id": "B01_C03_H0003", "lemma_ar": "تَنَصَّرَ", "lemma_en": "had become a Christian", "commentary_ar": "أي صار نصرانياً، وكان قد خرج هو وزيد بن عمرو بن نفيل لما كرها عبادة الأوثان إلى الشام وغيرها يسألون عن الدين.", "commentary_en": "That is, he embraced Christianity. He and Zayd ibn ʿAmr ibn Nufayl had traveled to Greater Syria and elsewhere inquiring about the true religion after disliking idol worship.", "page_num": "24–25"}, "N03_14": {"comment_id": "N03_14", "hadith_id": "B01_C03_H0003", "lemma_ar": "هَذَا النَّامُوسُ الَّذِي نَزَّلَ اللَّهُ عَلَى مُوسَى", "lemma_en": "This is the angel Gabriel, the keeper of secrets, whom Allah sent down to Moses!", "commentary_ar": "الناموس صاحب السر، والمراد به هنا جبريل عليه السلام. وذكر موسى ولم يذكر عيسى مع كونه نصرانياً لأن كتاب موسى مشتمل على أكثر الأحكام بخلاف عيسى، وكذلك النبي صلى الله عليه وسلم.", "commentary_en": "Al-Nāmūs means the confidant/keeper of secrets—referring here to Gabriel (peace be upon him). He mentioned Moses rather than Jesus (despite being a Christian) because Moses' scripture contained comprehensive laws, unlike Jesus' Gospel, just as the Prophet Muḥammad (ﷺ) came with comprehensive law.", "page_num": "25"}, "N03_15": {"comment_id": "N03_15", "hadith_id": "B01_C03_H0003", "lemma_ar": "يَا لَيْتَنِي فِيهَا جَذَعًا", "lemma_en": "I wish I were young again", "commentary_ar": "الجذع هو الصغير من البهائم، كأنه تمنى أن يكون عند ظهور الدعاء إلى الإسلام شاباً ليكون أمكن لنصره.", "commentary_en": "Al-jadhaʿ literally denotes a young animal; he wished to be a vigorous young man when the call to Islam emerged so he could be better able to support him.", "page_num": "25"}, "N03_16": {"comment_id": "N03_16", "hadith_id": "B01_C03_H0003", "lemma_ar": "أَوَمُخْرِجِيَّ هُمْ", "lemma_en": "Will they really kick me out?", "commentary_ar": "استبعد النبي صلى الله عليه وسلم أن يخرجوه لأنه لم يكن فيه سبب يقتضي الإخراج لما اشتمل عليه من مكارم الأخلاق.", "commentary_en": "The Prophet (ﷺ) found it astonishing that they would expel him, since he had given them no cause for expulsion and possessed the noble traits Khadījah just described.", "page_num": "25"}, "N03_17": {"comment_id": "N03_17", "hadith_id": "B01_C03_H0003", "lemma_ar": "مُؤَزَّرًا", "lemma_en": "with all my strength", "commentary_ar": "أي قوياً.", "commentary_en": "That is, strong and firm support.", "page_num": "25"}, "N03_18": {"comment_id": "N03_18", "hadith_id": "B01_C03_H0003", "lemma_ar": "لَمْ يَنْشَبْ", "lemma_en": "A short time later", "commentary_ar": "أي لم يلبث.", "commentary_en": "That is, he did not linger long before passing away.", "page_num": "25"}, "N03_19": {"comment_id": "N03_19", "hadith_id": "B01_C03_H0004", "lemma_ar": "زَمِّلُونِي", "lemma_en": "Wrap me up!", "commentary_ar": "وفي رواية الباب واليونينية «زملوني» مرة واحدة. وفي رواية يونس في التفسير «فقلت دثروني».", "commentary_en": "In the chapter's wording and al-Yūnīnī's recension, 'zammilūnī' occurs once (not twice). In Yūnus's narration in the Book of Tafsīr, it appears as 'daththirūnī' (cover me).", "page_num": "26"}, "N03_20": {"comment_id": "N03_20", "hadith_id": "B01_C03_H0004", "lemma_ar": "فَحَمِيَ الْوَحْىُ", "lemma_en": "came strong", "commentary_ar": "أي جاء كثيراً.", "commentary_en": "That is, revelation began coming frequently and abundantly.", "page_num": "26"}, "N03_21": {"comment_id": "N03_21", "hadith_id": "B01_C03_H0004", "lemma_ar": "وَتَتَابَعَ", "lemma_en": "kept coming one after another", "commentary_ar": "تأكيد معنوي، ويحتمل أن يراد يحمي قوي وتتابع تكاثر.", "commentary_en": "This serves as a semantic reinforcement (or indicates that ḥamiya means 'became intense/strong' while tatābaʿa means 'multiplied in succession').", "page_num": "26"}, "N05_01": {"comment_id": "N05_01", "hadith_id": "B01_C04_H0005", "lemma_ar": "يُعَالِجُ مِنَ التَّنْزِيلِ شِدَّةً", "lemma_en": "felt a heavy strain when Revelation came", "commentary_ar": "المعالجة محاولة الشيء بمشقة، أي كان العلاج ناشئاً من تحريك الشفتين، أي مبدأ العلاج منه. (وفي رواية الباب واليونينية: كان رسول الله صلى الله عليه وسلم يعالج).", "commentary_en": "Al-muʿālajah means attempting something with hardship—meaning the strain arose from moving his lips rapidly to retain what was being revealed. (Footnote 2 notes the chapter and Yūnīniyyah recension read: 'kāna Rasūl Allāh ﷺ yuʿāliju'.)", "page_num": "26"}, "N06_01": {"comment_id": "N06_01", "hadith_id": "B01_C05_H0006", "lemma_ar": "أَجْوَدَ النَّاسِ", "lemma_en": "the most generous person of all", "commentary_ar": "ومعنى أجود الناس أكثر الناس جوداً، والجود من الصفات المحمودة.", "commentary_en": "This means the most generous of people in giving (jūd), which is among the most praiseworthy moral traits.", "page_num": "26"}, "N06_02": {"comment_id": "N06_02", "hadith_id": "B01_C05_H0006", "lemma_ar": "فَيُدَارِسُهُ الْقُرْآنَ", "lemma_en": "to go over the Qurʾān together with him", "commentary_ar": "قيل الحكمة فيه أن مدارسة القرآن تجدد له العهد بمزيد غنى النفس، والغنى سبب الجود، والجود في الشرع إعطاء ما ينبغي لمن ينبغي، وهو أعم من الصدقة. وأيضاً فرمضان موسم الخيرات لأن نعم الله على عباده فيه زائدة على غيره.", "commentary_en": "It is said that the wisdom in this is that studying the Qurʾān renewed the richness of his soul, and inner richness is a cause of generosity. Legally, jūd means giving what is proper to whom it is proper—broader than charity (ṣadaqah)—and Ramaḍān is the season of abundant blessings.", "page_num": "26"}, "N06_03": {"comment_id": "N06_03", "hadith_id": "B01_C05_H0006", "lemma_ar": "فَلَرَسُولُ اللَّهِ صلى الله عليه وسلم أَجْوَدُ بِالْخَيْرِ مِنَ الرِّيحِ الْمُرْسَلَةِ", "lemma_en": "Allah's Messenger (ﷺ) was quicker to do good than a wind blowing freely", "commentary_ar": "الفاء للسببية، واللام للابتداء، والمرسلة أي المطلقة، يعني أنه في الإسراع بالجود أسرع من الريح، وعبر بالمرسلة إشارة إلى دوام هبوبها بالرحمة وإلى عموم النفع بجوده كما تعم الريح المرسلة جميع ما تهب عليه.", "commentary_en": "The fāʾ denotes causation and the lām is for emphasis (ibtidāʾ). Al-mursalah means 'freely sent/unrestrained'—showing that in hastening to do good he was swifter than the wind, continuously bringing mercy and universal benefit to all whom it reaches.", "page_num": "27"}, "N07_01": {"comment_id": "N07_01", "hadith_id": "B01_C06_H0007", "lemma_ar": "هِرَقْلَ", "lemma_en": "Heraclius", "commentary_ar": "هو ملك الروم، وهرقل اسمه، ولقبه قيصر كما يلقب ملك الفرس كسرى.", "commentary_en": "He was the Emperor of Byzantium (Rome). Heraclius (Hiraql) is his personal name, while his title is Caesar (Qayṣar), just as the Persian king is titled Chosroes (Kisrā).", "page_num": "29"}, "N07_02": {"comment_id": "N07_02", "hadith_id": "B01_C06_H0007", "lemma_ar": "فِي رَكْبٍ", "lemma_en": "with a trading group", "commentary_ar": "جمع راكب كصحب وصاحب، وهم أولو الإبل العشرة فما فوقها. والمعنى أرسل إلى أبي سفيان حال كونه في جملة الركب، وخصه لأنه كان كبيرهم.", "commentary_en": "A plural of rākib (rider), referring to a mounted party of ten or more on camels. He sent for Abū Sufyān while he was part of that caravan, singling him out as their leader.", "page_num": "29"}, "N07_03": {"comment_id": "N07_03", "hadith_id": "B01_C06_H0007", "lemma_ar": "فِي الْمُدَّةِ", "lemma_en": "during the peace time", "commentary_ar": "يعني مدة الصلح بالحديبية سنة ست، وكانت مدتها عشر سنين كما في السيرة.", "commentary_en": "Meaning the period of the Treaty of al-Ḥudaybiyah in 6 AH, which was agreed upon for a duration of ten years as recorded in the Sīrah.", "page_num": "29"}, "N07_04": {"comment_id": "N07_04", "hadith_id": "B01_C06_H0007", "lemma_ar": "فَوَاللَّهِ لَوْلاَ الْحَيَاءُ مِنْ أَنْ يَأْثِرُوا", "lemma_en": "By Allah, if I had not felt shy that they would pass around", "commentary_ar": "أي ينقلوا علي الكذب لكذبت عليه. وفيه دليل على أنهم كانوا يستقبحون الكذب إما بالأخذ عن الشرع السابق أو بالعرف.", "commentary_en": "That is, 'that they would transmit/narrate a lie against me.' This proves that even in pre-Islamic custom they considered lying shameful and disreputable.", "page_num": "29"}, "N07_05": {"comment_id": "N07_05", "hadith_id": "B01_C06_H0007", "lemma_ar": "كَيْفَ نَسَبُهُ فِيكُمْ", "lemma_en": "How is his family among you?", "commentary_ar": "أي ما حال نسبه فيكم، أهو من أشرافكم أم لا؟", "commentary_en": "That is, 'What is the standing of his lineage among you—is he of your noble stock or not?'", "page_num": "29"}, "N07_06": {"comment_id": "N07_06", "hadith_id": "B01_C06_H0007", "lemma_ar": "سِجَالٌ", "lemma_en": "goes back and forth", "commentary_ar": "أي نوب، والسجل الدلو، وينال أي يصيب، فكأنه شبه المحاربين بالمستقيين يستقي هذا دلواً وهذا دلواً، وأشار بذلك إلى بدر وأحد.", "commentary_en": "Meaning alternating turns; al-sajl is a bucket. He likened the warring sides to two water-drawers taking turns drawing a bucket each—alluding to the battles of Badr and Uḥud.", "page_num": "29–30"}, "N07_07": {"comment_id": "N07_07", "hadith_id": "B01_C06_H0007", "lemma_ar": "وَاتْرُكُوا مَا يَقُولُ آبَاؤُكُمْ", "lemma_en": "leave behind what your parents/forefathers say", "commentary_ar": "هي كلمة جامعة لترك ما كانوا عليه في الجاهلية، وإنما ذكر الآباء تنبيهاً على عذرهم في مخالفتهم له لأن الآباء قدوة عند الفريقين.", "commentary_en": "A comprehensive phrase meaning to abandon pre-Islamic practices. Mentioning forefathers highlights why they opposed him, since ancestors were regarded as role models.", "page_num": "30"}, "N07_08": {"comment_id": "N07_08", "hadith_id": "B01_C06_H0007", "lemma_ar": "وَكَذَلِكَ أَمْرُ الإِيمَانِ", "lemma_en": "that is how true faith grows", "commentary_ar": "لأنه يظهر نوراً، ثم لا يزال في زيادة حتى يتم بالأمور المعتبرة فيه من صلاة وزكاة وصيام وغيرها.", "commentary_en": "Faith first appears as a light, then continually increases until it reaches completion through its ordained duties such as prayer, zakāh, and fasting.", "page_num": "30"}, "N07_09": {"comment_id": "N07_09", "hadith_id": "B01_C06_H0007", "lemma_ar": "حِينَ تُخَالِطُ بَشَاشَتُهُ الْقُلُوبَ", "lemma_en": "when its joy mixes deep into people's hearts", "commentary_ar": "أي يخالط الإيمان انشراح الصدور. (وفي رواية الباب واليونينية: تخالط).", "commentary_en": "That is, when faith blends with the gladness and expansion of the hearts. (Footnote 1 notes the Yūnīniyyah reading is 'tukhāliṭu'.)", "page_num": "30"}, "N07_10": {"comment_id": "N07_10", "hadith_id": "B01_C06_H0007", "lemma_ar": "وَكَذَلِكَ الرُّسُلُ لاَ تَغْدِرُ", "lemma_en": "prophets never break promises", "commentary_ar": "لأنها لا تطلب حظ الدنيا الذي لا يبالي طالبه بالغدر، بخلاف من طلب الآخرة.", "commentary_en": "Because messengers do not seek worldly fortune—whose seekers resort to treachery—unlike those who seek the Hereafter.", "page_num": "30"}, "N07_11": {"comment_id": "N07_11", "hadith_id": "B01_C06_H0007", "lemma_ar": "أَخْلُصُ", "lemma_en": "get to", "commentary_ar": "أي أصل.", "commentary_en": "That is, 'that I could safely reach/arrive at him.'", "page_num": "30"}, "N07_12": {"comment_id": "N07_12", "hadith_id": "B01_C06_H0007", "lemma_ar": "لَتَجَشَّمْتُ", "lemma_en": "work hard to go", "commentary_ar": "أي تكلفت الوصول إليه، وهذا يدل على أنه كان يتحقق أنه لا يسلم من القتل إن هاجر إلى النبي صلى الله عليه وسلم.", "commentary_en": "That is, 'I would gladly bear the difficulty of going to him.' This indicates he knew he would likely be killed if he attempted to emigrate to the Prophet (ﷺ).", "page_num": "30"}, "N07_13": {"comment_id": "N07_13", "hadith_id": "B01_C06_H0007", "lemma_ar": "دِحْيَةُ", "lemma_en": "Diḥyah", "commentary_ar": "هو ابن خليفة الكلبي، صحابي جليل كان أحسن الناس وجهاً، وأسلم قديماً، وبعثه النبي صلى الله عليه وسلم في آخر سنة ست بعد أن رجع من الحديبية بكتابه إلى هرقل.", "commentary_en": "Diḥyah ibn Khalīfah al-Kalbī, a noble Companion renowned for his handsome appearance who accepted Islam early. The Prophet (ﷺ) sent him at the end of 6 AH after al-Ḥudaybiyah with his letter to Heraclius.", "page_num": "30"}, "N07_14": {"comment_id": "N07_14", "hadith_id": "B01_C06_H0007", "lemma_ar": "مِنْ مُحَمَّدٍ", "lemma_en": "From Muḥammad", "commentary_ar": "فيه أن السنة أن يبدأ الكتاب بنفسه، وهو قول الجمهور.", "commentary_en": "This demonstrates that the Sunnah in correspondence is to begin the letter by naming oneself first, which is the majority view.", "page_num": "30"}, "N07_15": {"comment_id": "N07_15", "hadith_id": "B01_C06_H0007", "lemma_ar": "عَظِيمِ الرُّومِ", "lemma_en": "great leader of the Byzantines", "commentary_ar": "فيه عدول عن ذكره بالملك أو الإمرة لأنه معزول بحكم الإسلام، لكنه لم يخله من إكرام لمصلحة التألف.", "commentary_en": "He refrained from calling him 'king' or 'ruler' (since Islam supersedes disbelieving rule), yet still showed him courteous respect ('grandee/leader') to incline his heart.", "page_num": "30"}, "N07_16": {"comment_id": "N07_16", "hadith_id": "B01_C06_H0007", "lemma_ar": "سَلاَمٌ عَلَى مَنِ اتَّبَعَ الْهُدَى", "lemma_en": "Peace be upon whoever follows the guidance", "commentary_ar": "قال المفسرون ليس المراد من هذا التحية، إنما معناه سلم من عذاب الله من أسلم، فإنه لم يبدأ الكافر بالسلام قصداً لأنه ليس ممن اتبع الهدى.", "commentary_en": "Exegetes explain this is not the standard Islamic greeting, but rather a statement meaning: 'Whoever embraces Islam is safe from Allah's punishment.' Thus he did not initiate the greeting to a disbeliever directly.", "page_num": "31"}, "N07_17": {"comment_id": "N07_17", "hadith_id": "B01_C06_H0007", "lemma_ar": "فَإِنْ تَوَلَّيْتَ", "lemma_en": "if you turn away", "commentary_ar": "أي أعرضت عن الإجابة إلى الدخول في الإسلام.", "commentary_en": "That is, 'if you turn away from responding to the call to enter Islam.'", "page_num": "31"}, "N07_18": {"comment_id": "N07_18", "hadith_id": "B01_C06_H0007", "lemma_ar": "الأَرِيسِيِّينَ", "lemma_en": "the peasants (Arīsiyyīn)", "commentary_ar": "جمع أريسي، أي الفلاحين عند ثعلب، والمراد بهم أهل مملكته وضعفاء أتباعه إذا لم يسلموا تقليداً له.", "commentary_en": "Plural of arīsī (farmer/peasant). It refers to the subjects and weaker followers of his empire who refrain from accepting Islam out of blind loyalty to him.", "page_num": "31"}, "N07_19": {"comment_id": "N07_19", "hadith_id": "B01_C06_H0007", "lemma_ar": "أَمِرَ", "lemma_en": "gotten big", "commentary_ar": "أي عظم.", "commentary_en": "That is, 'has become momentous and great.'", "page_num": "31"}, "N07_20": {"comment_id": "N07_20", "hadith_id": "B01_C06_H0007", "lemma_ar": "صَاحِبُ إِيلِيَاءَ", "lemma_en": "ran Īliyāʾ (Jerusalem)", "commentary_ar": "أي أميرها.", "commentary_en": "That is, its ruler/governor (in Jerusalem).", "page_num": "31"}, "N07_21": {"comment_id": "N07_21", "hadith_id": "B01_C06_H0007", "lemma_ar": "خَبِيثَ النَّفْسِ", "lemma_en": "in a bad, heavy mood", "commentary_ar": "أي رديء النفس غير طيبها، أي مهموماً.", "commentary_en": "That is, in an unpleasant, gloomy, or worried state of mind.", "page_num": "31"}, "N07_22": {"comment_id": "N07_22", "hadith_id": "B01_C06_H0007", "lemma_ar": "حَزَّاءً", "lemma_en": "tell things by looking at the stars", "commentary_ar": "أي كاهناً، فالكهانة تارة تستند إلى إلقاء الشياطين وتارة تستفاد من أحكام النجوم.", "commentary_en": "A soothsayer/astrologer who practices divination either from demonic whisperings or by interpreting the stars.", "page_num": "32"}, "N07_23": {"comment_id": "N07_23", "hadith_id": "B01_C06_H0007", "lemma_ar": "قَدْ ظَهَرَ", "lemma_en": "appeared", "commentary_ar": "أي غلب، يعني دله نظره في حكم النجوم على أن ملك الختان قد غلب.", "commentary_en": "Meaning 'has prevailed/become dominant'—his astrological observation indicated the rise of the circumcised king.", "page_num": "32"}, "N07_24": {"comment_id": "N07_24", "hadith_id": "B01_C06_H0007", "lemma_ar": "مِنْ هَذِهِ الأُمَّةِ", "lemma_en": "in this land", "commentary_ar": "أي من أهل هذا العصر.", "commentary_en": "That is, among the people of this era/generation.", "page_num": "32"}, "N07_25": {"comment_id": "N07_25", "hadith_id": "B01_C06_H0007", "lemma_ar": "بِرُومِيَةَ", "lemma_en": "in Rome", "commentary_ar": "وهي مدينة معروفة للروم.", "commentary_en": "The well-known capital city of the Romans (Rome).", "page_num": "32"}, "N07_26": {"comment_id": "N07_26", "hadith_id": "B01_C06_H0007", "lemma_ar": "فَلَمْ يَرِمْ", "lemma_en": "stayed in", "commentary_ar": "أي لم يبرح من مكانه.", "commentary_en": "That is, he did not depart from his place (Homs).", "page_num": "32"}, "N07_27": {"comment_id": "N07_27", "hadith_id": "B01_C06_H0007", "lemma_ar": "وَأَنَّهُ نَبِيٌّ", "lemma_en": "was truly a prophet", "commentary_ar": "يدل على أن هرقل وصاحبه أقرا بنبوة نبينا صلى الله عليه وسلم، لكن هرقل لم يستمر على ذلك بخلاف صاحبه.", "commentary_en": "This indicates that both Heraclius and his Roman scholarly counterpart acknowledged the prophethood of Muḥammad (ﷺ), though Heraclius failed to persist upon it unlike his friend.", "page_num": "32"}, "N07_28": {"comment_id": "N07_28", "hadith_id": "B01_C06_H0007", "lemma_ar": "فَحَاصُوا", "lemma_en": "ran fast", "commentary_ar": "أي نفروا، وشبههم بالوحوش لأن نفرتها أشد من نفرة البهائم الإنسية، وبالحمر لمناسبة الجهل وعدم الفطنة.", "commentary_en": "Meaning they fled in panic. They are likened to wild beasts because their aversion is fiercer, and specifically to wild donkeys to convey their lack of discernment.", "page_num": "33"}, "N07_29": {"comment_id": "N07_29", "hadith_id": "B01_C06_H0007", "lemma_ar": "وَأَيِسَ مِنَ الإِيمَانِ", "lemma_en": "gave up hope of them believing", "commentary_ar": "أي من إيمانهم لما أظهروه، ومن إيمانه لأنه شح بملكه.", "commentary_en": "Despairing both of their accepting faith after their reaction, and of his own faith because he clung tightly to his throne.", "page_num": "33"}, "N07_30": {"comment_id": "N07_30", "hadith_id": "B01_C06_H0007", "lemma_ar": "آنِفًا", "lemma_en": "a moment ago", "commentary_ar": "أي قريباً.", "commentary_en": "That is, a short while ago / just moments ago.", "page_num": "33"}};
+
+    (function() {
+      const tooltip = document.getElementById("noteTooltip");
+      const themeBtn = document.getElementById("themeToggle");
+
+      themeBtn.addEventListener("click", () => {
+        const cur = document.body.getAttribute("data-theme");
+        document.body.setAttribute("data-theme", cur === "dark" ? "light" : "dark");
+      });
+
+      function positionTooltip(e) {
+        const pad = 14;
+        const rect = tooltip.getBoundingClientRect();
+        let x = e.clientX + pad;
+        let y = e.clientY + pad;
+
+        if (x + rect.width > window.innerWidth - 12) {
+          x = Math.max(12, e.clientX - rect.width - pad);
+        }
+        if (y + rect.height > window.innerHeight - 12) {
+          y = Math.max(12, e.clientY - rect.height - pad);
+        }
+        tooltip.style.left = x + "px";
+        tooltip.style.top = y + "px";
+      }
+
+      document.addEventListener("mouseover", (e) => {
+        const target = e.target.closest(".noted-span");
+        if (!target) return;
+
+        const noteId = target.getAttribute("data-note");
+        const lang = target.getAttribute("data-lang") || "en";
+        const info = NOTES_DATA[noteId];
+        if (!info) return;
+
+        const isAr = lang === "ar";
+        const text = isAr
+          ? (info.commentary_ar || info.commentary_en)
+          : (info.commentary_en || info.commentary_ar);
+        const lemma = isAr ? info.lemma_ar : info.lemma_en;
+        const pg = info.page_num ? ` • p. ${info.page_num}` : "";
+
+        tooltip.className = isAr ? "visible tooltip-ar" : "visible";
+        tooltip.innerHTML = `
+          <div class="tooltip-meta">${isAr ? "Arabic Commentary" : "English Commentary"} [${noteId}${pg}]${lemma ? " — " + lemma : ""}</div>
+          <div>${text}</div>
+        `;
+        positionTooltip(e);
+      });
+
+      document.addEventListener("mousemove", (e) => {
+        if (tooltip.classList.contains("visible")) {
+          positionTooltip(e);
+        }
+      });
+
+      document.addEventListener("mouseout", (e) => {
+        const target = e.target.closest(".noted-span");
+        if (!target) return;
+        const related = e.relatedTarget && e.relatedTarget.closest ? e.relatedTarget.closest(".noted-span") : null;
+        if (!related) {
+          tooltip.className = "";
+          tooltip.innerHTML = "";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

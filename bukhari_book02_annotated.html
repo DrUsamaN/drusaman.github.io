@@ -1,0 +1,903 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<meta name="permalink" content="/bukhari/2">
+<html xmlns="http://www.w3.org/1999/xhtml" translate="no">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta http-equiv="Content-Language" content="EN"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revelation - Sunnah.com - Sayings and Teachings of Prophet Muhammad (صلى الله عليه و سلم)</title>
+  <style>
+    :root {
+      --sunnah-green: #2e7d5b;
+      --sunnah-green-dark: #1f5c43;
+      --sunnah-accent: #38b287;
+      --bg-page: #f4f6f5;
+      --bg-card: #ffffff;
+      --text-main: #1f2933;
+      --text-muted: #52606d;
+      --border-soft: #d9e2ec;
+      --note-underline-en: #2563eb;
+      --note-underline-ar: #059669;
+      --note-hover-bg-en: rgba(37, 99, 235, 0.09);
+      --note-hover-bg-ar: rgba(5, 150, 105, 0.11);
+      --warn-bg: rgba(217, 119, 6, 0.14);
+      --warn-text: #b45309;
+      --warn-border: rgba(217, 119, 6, 0.45);
+    }
+    [data-theme="dark"] {
+      --sunnah-green: #38b287;
+      --sunnah-green-dark: #52d69a;
+      --bg-page: #121619;
+      --bg-card: #1b2126;
+      --text-main: #e6eaee;
+      --text-muted: #9aa5b1;
+      --border-soft: #2f3842;
+      --note-underline-en: #60a5fa;
+      --note-underline-ar: #34d399;
+      --note-hover-bg-en: rgba(96, 165, 250, 0.16);
+      --note-hover-bg-ar: rgba(52, 211, 153, 0.16);
+      --warn-bg: rgba(251, 191, 36, 0.16);
+      --warn-text: #fcd34d;
+      --warn-border: rgba(251, 191, 36, 0.45);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+    .clear { clear: both; }
+    a { color: var(--sunnah-green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    #header {
+      background: linear-gradient(135deg, #21684b, #38a179);
+      color: #ffffff;
+      padding: 14px 24px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+    }
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand-title {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: #ffffff;
+    }
+    .top-links {
+      display: flex;
+      align-items: center;
+    }
+    .top-links a {
+      color: #f0fdf7;
+      margin-left: 16px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .crumbs {
+      max-width: 1160px;
+      margin: 12px auto 0;
+      padding: 0 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .page-shell {
+      max-width: 1160px;
+      margin: 16px auto 48px;
+      padding: 0 24px;
+    }
+    .book_info {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 18px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .book_page_arabic_name {
+      font-size: 28px;
+      font-weight: 700;
+      font-family: "Traditional Arabic", "Noto Naskh Arabic", "Scheherazade New", serif;
+      color: var(--sunnah-green-dark);
+    }
+    .book_page_english_name {
+      font-size: 22px;
+      font-weight: 700;
+    }
+    .legend-bar {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    .sample-en {
+      border-bottom: 2px solid var(--note-underline-en);
+      padding-bottom: 1px;
+      font-weight: 600;
+    }
+    .sample-ar {
+      border-bottom: 2px solid var(--note-underline-ar);
+      padding-bottom: 1px;
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 16px;
+    }
+    .theme-btn {
+      background: var(--bg-page);
+      color: var(--text-main);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 6px 12px;
+      margin-left: 16px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .book-intro-card, .discussion-row {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 16px 22px;
+      margin-bottom: 18px;
+    }
+    .book-intro-ar, .discussion-ar {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 20px;
+      line-height: 2.1;
+      margin-bottom: 10px;
+    }
+    .chapter {
+      background: #e6f3ed;
+      border-left: 5px solid var(--sunnah-green);
+      padding: 12px 18px;
+      margin: 24px 0 12px;
+      border-radius: 0 8px 8px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    [data-theme="dark"] .chapter {
+      background: #22382f;
+      border-left-color: #52d69a;
+    }
+    .echapno, .achapno { font-weight: 700; color: var(--sunnah-green-dark); }
+    .englishchapter { font-weight: 700; font-size: 16px; flex: 1; }
+    .arabicchapter {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 21px;
+      font-weight: 700;
+      flex: 1;
+      text-align: right;
+    }
+    .echapintro, .achapintro {
+      background: var(--bg-card);
+      border: 1px dashed var(--border-soft);
+      border-radius: 6px;
+      padding: 10px 16px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    .achapintro {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 19px;
+      line-height: 2;
+    }
+
+    .actualHadithContainer {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      margin-bottom: 18px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+    .hadith_reference_sticky {
+      background: rgba(56, 178, 135, 0.12);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 6px 18px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sunnah-green-dark);
+    }
+    .hadithTextContainers {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+    @media (max-width: 860px) {
+      .hadithTextContainers { grid-template-columns: 1fr; }
+    }
+    .englishcontainer {
+      padding: 18px 22px;
+      border-right: 1px solid var(--border-soft);
+      font-size: 15px;
+    }
+    @media (max-width: 860px) {
+      .englishcontainer {
+        border-right: none;
+        border-bottom: 1px solid var(--border-soft);
+      }
+    }
+    .hadith_narrated {
+      font-weight: 700;
+      color: var(--sunnah-green-dark);
+      margin-bottom: 8px;
+    }
+    .arabic_hadith_full {
+      padding: 18px 22px;
+      font-family: "Noto Naskh Arabic", "Scheherazade New", "Traditional Arabic", serif;
+      font-size: 22px;
+      line-height: 2.15;
+      text-align: right;
+    }
+
+    .noted-span {
+      cursor: help;
+      border-radius: 3px;
+      padding: 0 2px;
+      transition: background-color 0.15s ease;
+    }
+    .noted-span[data-lang="en"] {
+      border-bottom: 2px solid var(--note-underline-en);
+    }
+    .noted-span[data-lang="en"]:hover {
+      background-color: var(--note-hover-bg-en);
+    }
+    .noted-span[data-lang="ar"] {
+      border-bottom: 2px solid var(--note-underline-ar);
+    }
+    .noted-span[data-lang="ar"]:hover {
+      background-color: var(--note-hover-bg-ar);
+    }
+
+    .bottomItems {
+      background: rgba(255, 255, 255, 0.02);
+      border-top: 1px solid var(--border-soft);
+      padding: 10px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .hadith_reference td { padding: 2px 6px 2px 0; }
+    .note_count_badge {
+      background: rgba(56, 178, 135, 0.18);
+      color: var(--sunnah-green-dark);
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-weight: 600;
+      border: 1px solid rgba(56, 178, 135, 0.35);
+    }
+    .note_count_badge.note_count_warn {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-color: var(--warn-border);
+    }
+
+    #noteTooltip {
+      position: fixed;
+      z-index: 9999;
+      max-width: 440px;
+      min-width: 240px;
+      background: #102a43;
+      color: #f0f4f8;
+      border: 1px solid #486581;
+      border-radius: 8px;
+      padding: 12px 15px;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+      font-size: 13.5px;
+      line-height: 1.55;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.14s ease, transform 0.14s ease;
+      display: none;
+    }
+    #noteTooltip.visible {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #noteTooltip.tooltip-ar {
+      direction: rtl;
+      text-align: right;
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 17px;
+      line-height: 1.85;
+      background: #0f3d30;
+      border-color: #34d399;
+    }
+    .tooltip-meta {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      opacity: 0.85;
+      margin-bottom: 5px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      direction: ltr;
+      text-align: left;
+    }
+  </style>
+</head>
+<body data-theme="dark">
+  <div id="header">
+    <div class="header-inner">
+      <div class="brand-title">Sunnah.com — Ṣaḥīḥ al-Bukhārī (Annotated with Itḥāf al-Qārī)</div>
+      <div class="top-links">
+        <a href="https://quran.com">Qur'an</a>
+        <a href="https://sunnah.com">Sunnah.com</a>
+        <button type="button" class="theme-btn" id="themeToggle">Toggle Light/Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="crumbs">
+    <a href="#top">Home</a> &raquo; Ṣaḥīḥ al-Bukhārī &raquo; Book 2: Revelation
+  </div>
+
+  <div class="page-shell" id="top">
+    <div class="book_info">
+      <div>
+        <div class="book_page_english_name">Book 2: Revelation</div>
+        <div style="font-size: 13px; color: var(--text-muted);">Hover over underlined phrases to read commentary from <em>Itḥāf al-Qārī</em></div>
+      </div>
+      <div class="legend-bar">
+        <span class="legend-item"><span class="sample-en">English note</span> (hover English)</span>
+        <span class="legend-item"><span class="sample-ar">تعليق عربي</span> (hover Arabic)</span>
+      </div>
+      <div class="book_page_arabic_name arabic" dir="rtl">كتاب الإِيمَانِ</div>
+    </div>
+
+    <div class="AllHadith">
+      
+            <div class="book-intro-card">
+                <div class="arabic book-intro-ar" dir="rtl">كِتَابُ الإِيمَانِ</div>
+                <div class="book-intro-en">Book of Belief (al-Īmān)</div>
+            </div>
+            
+
+            <a name="C1.00"></a>
+            <div class="chapter">
+                <div class="echapno">(1)</div>
+                <div class="englishchapter">Chapter: Faith, and the saying of the Prophet (ﷺ): &quot;Islam is built on five&quot;</div>
+                <div class="achapno">(1)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ الإِيمَانِ وَقَوْلِ النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ: «بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ»</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="discussion-row">
+                <div class="arabic discussion-ar" dir="rtl"><span class="extra">وَهُوَ قَوْلٌ وَفِعْلٌ، وَيَزِيدُ وَيَنْقُصُ. قَالَ اللَّهُ تَعَالَى: {لِيَزْدَادُوا إِيمَانًا مَعَ إِيمَانِهِمْ}، {وَزِدْنَاهُمْ هُدًى}، {وَيَزِيدُ اللَّهُ الَّذِينَ اهْتَدَوْا هُدًى}، {وَالَّذِينَ اهْتَدَوْا زَادَهُمْ هُدًى وَآتَاهُمْ تَقْوَاهُمْ}، {وَيَزْدَادَ الَّذِينَ آمَنُوا إِيمَانًا}، وَقَوْلُهُ: {أَيُّكُمْ زَادَتْهُ هَذِهِ إِيمَانًا فَأَمَّا الَّذِينَ آمَنُوا فَزَادَتْهُمْ إِيمَانًا}. وَقَوْلُهُ جَلَّ ذِكْرُهُ: {فَاخْشَوْهُمْ فَزَادَهُمْ إِيمَانًا}. وَقَوْلُهُ تَعَالَى: {وَمَا زَادَهُمْ إِلاَّ إِيمَانًا وَتَسْلِيمًا}. وَالْحُبُّ فِي اللَّهِ وَالْبُغْضُ فِي اللَّهِ مِنَ الإِيمَانِ. وَكَتَبَ عُمَرُ بْنُ عَبْدِ الْعَزِيزِ إِلَى عَدِيِّ بْنِ عَدِيٍّ إِنَّ لِلإِيمَانِ فَرَائِضَ وَشَرَائِعَ وَحُدُودًا وَسُنَنًا، فَمَنِ اسْتَكْمَلَهَا اسْتَكْمَلَ الإِيمَانَ، وَمَنْ لَمْ يَسْتَكْمِلْهَا لَمْ يَسْتَكْمِلِ الإِيمَانَ، فَإِنْ أَعِشْ فَسَأُبَيِّنُهَا لَكُمْ حَتَّى تَعْمَلُوا بِهَا، وَإِنْ أَمُتْ فَمَا أَنَا عَلَى صُحْبَتِكُمْ بِحَرِيصٍ. وَقَالَ إِبْرَاهِيمُ: {وَلَكِنْ لِيَطْمَئِنَّ قَلْبِي}. وَقَالَ مُعَاذٌ: اجْلِسْ بِنَا نُؤْمِنْ سَاعَةً. وَقَالَ ابْنُ مَسْعُودٍ: الْيَقِينُ الإِيمَانُ كُلُّهُ. وَقَالَ ابْنُ عُمَرَ: لاَ يَبْلُغُ الْعَبْدُ حَقِيقَةَ التَّقْوَى حَتَّى يَدَعَ مَا حَاكَ فِي الصَّدْرِ. وَقَالَ مُجَاهِدٌ: {شَرَعَ لَكُمْ} أَوْصَيْنَاكَ يَا مُحَمَّدُ وَإِيَّاهُ دِينًا وَاحِدًا. وَقَالَ ابْنُ عَبَّاسٍ: {شِرْعَةً وَمِنْهَاجًا} سَبِيلاً وَسُنَّةً.</span></div>
+                <div class="discussion-en"><span class="extra">And faith is both saying and doing, and it increases and decreases. Allah the Most High said: &quot;That they would increase in faith along with their [present] faith.&quot; (48:4) &quot;And We increased them in guidance.&quot; (18:13) &quot;And Allah increases those who were guided, in guidance.&quot; (19:76) &quot;And those who are guided - He increases them in guidance and gives them their righteousness.&quot; (47:17) &quot;And the believers will increase in faith.&quot; (74:31) And His saying: &quot;Which of you has this increased in faith? As for those who believed, it has increased them in faith.&quot; (9:124) And His saying, exalted be His mention: &quot;Fear them! But it [only] increased them in faith.&quot; (3:173) And His saying: &quot;And it did not increase them except in faith and acceptance.&quot; (33:22) And loving for Allah and hating for Allah are part of faith. ʿUmar ibn ʿAbd al-ʿAzīz wrote to ʿAdī ibn ʿAdī: &quot;Faith has required duties, laws, limits, and sunnahs. Whoever completes them has completed faith, and whoever does not complete them has not completed faith. If I live, I will explain them to you so you can act on them. If I die, I am not eager to stay with you.&quot; And Ibrāhīm (peace be upon him) said: &quot;But [only] that my heart may be satisfied.&quot; (2:260) And Muʿādh said: &quot;Sit with us so we may spend a little time in faith.&quot; And Ibn Masʿūd said: &quot;Certainty is all of faith.&quot; And Ibn ʿUmar said: &quot;A person does not reach true awareness of Allah until he leaves whatever bothers his heart.&quot; And Mujāhid said about &quot;He has ordained for you&quot; (42:13): &quot;We commanded you, O Muhammad, and him [Noah] with one religion.&quot; And Ibn ʿAbbās explained &quot;a law and a method&quot; (5:48) as &quot;a way and a Sunnah.&quot;</span></div>
+            </div>
+            
+
+            <a name="C2.00"></a>
+            <div class="chapter">
+                <div class="echapno">(2)</div>
+                <div class="englishchapter">Chapter: Your calling upon Him means your faith</div>
+                <div class="achapno">(2)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ دُعَاؤُكُمْ إِيمَانُكُمْ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="discussion-row">
+                <div class="arabic discussion-ar" dir="rtl"><span class="extra">لِقَوْلِهِ تَعَالَى: {قُلْ مَا يَعْبَؤُا بِكُمْ رَبِّي لَوْلَا دُعَاؤُكُمْ} [الفرقان: ٧٧] وَمَعْنَى الدُّعَاءِ فِي اللُّغَةِ (الإِيمَانُ)</span></div>
+                <div class="discussion-en"><span class="extra">Because Allah the Most High said: &quot;Say, &#x27;What would my Lord care for you if not for your supplication?&#x27;&quot; (25:77). And the meaning of duʿāʾ here is faith.</span></div>
+            </div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100080" data-record-id="B02_C02_H0008">
+                <a name="8"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 8</div>
+                <div class="hadithTextContainers" id="htc100080">
+                    <div class="englishcontainer" id="t100080">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4967" title="عبد الله بن عمر العدوي" class="narrator-link">Ibn ʿUmar</a>:</div>
+                            <div class="text_details"><p><span class="matn">Allah&#x27;s Messenger (ﷺ) said: &quot;Islam is built <span class="noted-span" data-note="N008_0001" data-lang="en">on five</span>: 1. Saying and believing that none has the right to be worshipped except Allah and that Muhammad is Allah&#x27;s Messenger (ﷺ). 2. Doing the daily prayers properly. 3. Paying Zakāh (required charity). 4. Doing Ḥajj (pilgrimage to Makkah). 5. Fasting during the month of Ramaḍān.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/5437" title="عبيد الله بن موسى العبسي" class="narrator-link">عُبَيْدُ اللَّهِ بْنُ مُوسَى</a>، قَالَ أَخْبَرَنَا <a href="/narrator/2567" title="حنظلة بن أبي سفيان الجمحي" class="narrator-link">حَنْظَلَةُ بْنُ أَبِي سُفْيَانَ</a>، عَنْ <a href="/narrator/5699" title="عكرمة بن خالد المخزومي" class="narrator-link">عِكْرِمَةَ بْنِ خَالِدٍ</a>، عَنِ <a href="/narrator/4967" title="عبد الله بن عمر العدوي" class="narrator-link">ابْنِ عُمَرَ</a> ـ رضى الله عنهما ـ قَالَ قَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏&quot;‏ </span><span class="matn">بُنِيَ الإِسْلاَمُ <span class="noted-span" data-note="N008_0001" data-lang="ar">عَلَى خَمْسٍ</span>: شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:8">Sahih al-Bukhari 8</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 8</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;4515</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;36-37</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 1 Arabic, 1 English">AR: 1 · EN: 1</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C3.00"></a>
+            <div class="chapter">
+                <div class="echapno">(3)</div>
+                <div class="englishchapter">Chapter: Deeds of faith</div>
+                <div class="achapno">(3)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ أُمُورِ الإِيمَانِ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="discussion-row">
+                <div class="arabic discussion-ar" dir="rtl"><span class="extra">وَقَوْلِ اللَّهِ تَعَالَى: {لَيْسَ الْبِرَّ أَنْ تُوَلُّوا وُجُوهَكُمْ قِبَلَ الْمَشْرِقِ وَالْمَغْرِبِ وَلَكِنَّ الْبِرَّ مَنْ آمَنَ بِاللَّهِ وَالْيَوْمِ الآخِرِ وَالْمَلاَئِكَةِ وَالْكِتَابِ وَالنَّبِيِّينَ وَآتَى الْمَالَ عَلَى حُبِّهِ ذَوِي الْقُرْبَى وَالْيَتَامَى وَالْمَسَاكِينَ وَابْنَ السَّبِيلِ وَالسَّائِلِينَ وَفِي الرِّقَابِ وَأَقَامَ الصَّلاَةَ وَآتَى الزَّكَاةَ وَالْمُوفُونَ بِعَهْدِهِمْ إِذَا عَاهَدُوا وَالصَّابِرِينَ فِي الْبَأْسَاءِ وَالضَّرَّاءِ وَحِينَ الْبَأْسِ أُولَئِكَ الَّذِينَ صَدَقُوا وَأُولَئِكَ هُمُ الْمُتَّقُونَ}. وَقَوْلِهِ: {قَدْ أَفْلَحَ الْمُؤْمِنُونَ} الآيَةَ.</span></div>
+                <div class="discussion-en"><span class="extra">And the saying of Allah the Most High: &quot;Righteousness is not that you turn your faces toward the east or the west, but [true] righteousness is [in] one who believes in Allah, the Last Day, the angels, the Book, and the prophets and gives wealth, in spite of love for it, to relatives, orphans, the needy, the traveler, those who ask [for help], and for freeing slaves; [and who] establishes prayer and gives zakāh; [those who] fulfill their promise when they promise; and [those who] are patient in poverty and hardship and during battle. Those are the ones who have been true, and it is those who are the righteous.&quot; (2:177) And His saying: &quot;Certainly will the believers have succeeded.&quot; (23:1)</span></div>
+            </div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100090" data-record-id="B02_C03_H0009">
+                <a name="9"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 9</div>
+                <div class="hadithTextContainers" id="htc100090">
+                    <div class="englishcontainer" id="t100090">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4396" title="أبو هريرة الدوسي" class="narrator-link">Abū Hurayrah</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Prophet (ﷺ) said: &quot;Faith has <span class="noted-span" data-note="N009_0001" data-lang="en">a few</span> over sixty <span class="noted-span" data-note="N009_0002" data-lang="en">branches</span>, and <span class="noted-span" data-note="N009_0003" data-lang="en">shyness and modesty</span> is a branch of faith.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/5060" title="عبد الله بن محمد الجعفي" class="narrator-link">عَبْدُ اللَّهِ بْنُ مُحَمَّدٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/5231" title="عبد الملك بن عمرو القيسي" class="narrator-link">أَبُو عَامِرٍ الْعَقَدِيُّ</a>، قَالَ حَدَّثَنَا <a href="/narrator/3574" title="سليمان بن بلال القرشي" class="narrator-link">سُلَيْمَانُ بْنُ بِلاَلٍ</a>، عَنْ <a href="/narrator/4797" title="عبد الله بن دينار القرشي" class="narrator-link">عَبْدِ اللَّهِ بْنِ دِينَارٍ</a>، عَنْ <a href="/narrator/2840" title="أبو صالح السمان" class="narrator-link">أَبِي صَالِحٍ</a>، عَنْ <a href="/narrator/4396" title="أبو هريرة الدوسي" class="narrator-link">أَبِي هُرَيْرَةَ</a> ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏&quot;‏ </span><span class="matn">الإِيمَانُ <span class="noted-span" data-note="N009_0001" data-lang="ar">بِضْعٌ</span> وَسِتُّونَ <span class="noted-span" data-note="N009_0002" data-lang="ar">شُعْبَةً</span>، وَ<span class="noted-span" data-note="N009_0003" data-lang="ar">الْحَيَاءُ</span> شُعْبَةٌ مِنَ الإِيمَانِ ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:9">Sahih al-Bukhari 9</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 9</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;37-39</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 3 Arabic, 3 English">AR: 3 · EN: 3</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C4.00"></a>
+            <div class="chapter">
+                <div class="echapno">(4)</div>
+                <div class="englishchapter">Chapter: A Muslim is the one whom Muslims are safe from his tongue and hand</div>
+                <div class="achapno">(4)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ الْمُسْلِمُ مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100100" data-record-id="B02_C04_H0010">
+                <a name="10"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 10</div>
+                <div class="hadithTextContainers" id="htc100100">
+                    <div class="englishcontainer" id="t100100">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4980" title="عبد الله بن عمرو السهمي" class="narrator-link">ʿAbd Allāh ibn ʿAmr</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Prophet (ﷺ) said: &quot;<span class="noted-span" data-note="N010_0001" data-lang="en">A Muslim</span> is the one whom other Muslims are safe from his tongue and hand. And <span class="noted-span" data-note="N010_0002" data-lang="en">a true emigrant</span> is the one who leaves everything Allah has forbidden.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/2" title="آدم بن أبي إياس" class="narrator-link">آدَمُ بْنُ أَبِي إِيَاسٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a>، عَنْ <a href="/narrator/4626" title="عبد الله بن أبي السفر الهمداني" class="narrator-link">عَبْدِ اللَّهِ بْنِ أَبِي السَّفَرِ</a>، <a href="/narrator/989" title="إسماعيل بن أبي خالد البجلي" class="narrator-link">وَإِسْمَاعِيلَ</a>، عَنِ <a href="/narrator/4099" title="عامر الشعبي" class="narrator-link">الشَّعْبِيِّ</a>، عَنْ <a href="/narrator/4980" title="عبد الله بن عمرو السهمي" class="narrator-link">عَبْدِ اللَّهِ بْنِ عَمْرٍو</a> ـ رضى الله عنهما ـ عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏&quot;‏ </span><span class="matn"><span class="noted-span" data-note="N010_0001" data-lang="ar">الْمُسْلِمُ</span> مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ، وَ<span class="noted-span" data-note="N010_0002" data-lang="ar">الْمُهَاجِرُ</span> مَنْ هَجَرَ مَا نَهَى اللَّهُ عَنْهُ ‏&quot;</span><span class="extra">‏‏.‏ قَالَ أَبُو عَبْدِ اللَّهِ وَقَالَ <a href="/narrator/6936" title="محمد بن خازم الأعمى" class="narrator-link">أَبُو مُعَاوِيَةَ</a> حَدَّثَنَا <a href="/narrator/2772" title="داود بن أبي هند القشيري" class="narrator-link">دَاوُدُ</a> عَنْ <a href="/narrator/4099" title="عامر الشعبي" class="narrator-link">عَامِرٍ</a> قَالَ سَمِعْتُ <a href="/narrator/4980" title="عبد الله بن عمرو السهمي" class="narrator-link">عَبْدَ اللَّهِ</a> عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ وَقَالَ <a href="/narrator/4207" title="عبد الأعلى بن عبد الأعلى القرشي" class="narrator-link">عَبْدُ الأَعْلَى</a> عَنْ <a href="/narrator/2772" title="داود بن أبي هند القشيري" class="narrator-link">دَاوُدَ</a> عَنْ <a href="/narrator/4099" title="عامر الشعبي" class="narrator-link">عَامِرٍ</a> عَنْ <a href="/narrator/4980" title="عبد الله بن عمرو السهمي" class="narrator-link">عَبْدِ اللَّهِ</a> عَنِ النَّبِيِّ صلى الله عليه وسلم</span>‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:10">Sahih al-Bukhari 10</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 10</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;6484</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;39-40</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 2 Arabic, 2 English">AR: 2 · EN: 2</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C5.00"></a>
+            <div class="chapter">
+                <div class="echapno">(5)</div>
+                <div class="englishchapter">Chapter: Which Islam is best?</div>
+                <div class="achapno">(5)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ أَيُّ الإِسْلاَمِ أَفْضَلُ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100110" data-record-id="B02_C05_H0011">
+                <a name="11"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 11</div>
+                <div class="hadithTextContainers" id="htc100110">
+                    <div class="englishcontainer" id="t100110">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/5021" title="عبد الله بن قيس الأشعري" class="narrator-link">Abū Mūsā</a>:</div>
+                            <div class="text_details"><p><span class="matn">People asked, &quot;O Messenger of Allah, <span class="noted-span" data-note="N011_0001" data-lang="en">which Islam</span> is best?&quot; He said: &quot;The one whom other Muslims are safe from his tongue and hand.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/3410" title="سعيد بن يحيى الأموي" class="narrator-link">سَعِيدُ بْنُ يَحْيَى بْنِ سَعِيدٍ الْقُرَشِيِّ</a>، قَالَ حَدَّثَنَا <a href="/narrator/8268" title="يحيى بن سعيد الأموي" class="narrator-link">أَبِي</a> قَالَ، حَدَّثَنَا <a href="/narrator/1840" title="بريد بن عبد الله الأشعري" class="narrator-link">أَبُو بُرْدَةَ بْنُ عَبْدِ اللَّهِ بْنِ أَبِي بُرْدَةَ</a>، عَنْ <a href="/narrator/4108" title="أبو بردة بن أبي موسى الأشعري" class="narrator-link">أَبِي بُرْدَةَ</a>، عَنْ <a href="/narrator/5021" title="عبد الله بن قيس الأشعري" class="narrator-link">أَبِي مُوسَى</a> ـ رضى الله عنه ـ قَالَ قَالُوا يَا رَسُولَ اللَّهِ <span class="noted-span" data-note="N011_0001" data-lang="ar">أَيُّ الإِسْلاَمِ</span> أَفْضَلُ قَالَ ‏&quot;‏ </span><span class="matn">مَنْ سَلِمَ الْمُسْلِمُونَ مِنْ لِسَانِهِ وَيَدِهِ ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:11">Sahih al-Bukhari 11</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 11</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;40</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 1 Arabic, 1 English">AR: 1 · EN: 1</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C6.00"></a>
+            <div class="chapter">
+                <div class="echapno">(6)</div>
+                <div class="englishchapter">Chapter: Feeding others is part of Islam</div>
+                <div class="achapno">(6)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ إِطْعَامُ الطَّعَامِ مِنَ الإِسْلاَمِ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100120" data-record-id="B02_C06_H0012">
+                <a name="12"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 12</div>
+                <div class="hadithTextContainers" id="htc100120">
+                    <div class="englishcontainer" id="t100120">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4980" title="عبد الله بن عمرو السهمي" class="narrator-link">ʿAbd Allāh ibn ʿAmr</a>:</div>
+                            <div class="text_details"><p><span class="matn">A man asked the Prophet (ﷺ), &quot;Which deed in Islam is best?&quot; The Prophet (ﷺ) said: &quot;Feed people with food, and <span class="noted-span" data-note="N012_0001" data-lang="en">say</span> salām (peace) to those you know and <span class="noted-span" data-note="N012_0002" data-lang="en">those you do not know</span>.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/6120" title="عمرو بن خالد الحراني" class="narrator-link">عَمْرُو بْنُ خَالِدٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/6641" title="الليث بن سعد الفهمي" class="narrator-link">اللَّيْثُ</a>، عَنْ <a href="/narrator/8366" title="يزيد بن قيس الأزدي" class="narrator-link">يَزِيدَ</a>، عَنْ <a href="/narrator/7385" title="مرثد بن عبد الله اليزني" class="narrator-link">أَبِي الْخَيْرِ</a>، عَنْ <a href="/narrator/4980" title="عبد الله بن عمرو السهمي" class="narrator-link">عَبْدِ اللَّهِ بْنِ عَمْرٍو</a> ـ رضى الله عنهما ـ أَنَّ رَجُلاً، سَأَلَ النَّبِيَّ صلى الله عليه وسلم أَيُّ الإِسْلاَمِ خَيْرٌ قَالَ ‏&quot;‏ </span><span class="matn">تُطْعِمُ الطَّعَامَ، وَ<span class="noted-span" data-note="N012_0001" data-lang="ar">تَقْرَأُ</span> السَّلاَمَ عَلَى مَنْ عَرَفْتَ وَ<span class="noted-span" data-note="N012_0002" data-lang="ar">مَنْ لَمْ تَعْرِفْ</span> ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:12">Sahih al-Bukhari 12</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 12</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;28; 6236</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;40-41</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 2 Arabic, 2 English">AR: 2 · EN: 2</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C7.00"></a>
+            <div class="chapter">
+                <div class="echapno">(7)</div>
+                <div class="englishchapter">Chapter: Part of faith is to love for your brother what you love for yourself</div>
+                <div class="achapno">(7)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ مِنَ الإِيمَانِ أَنْ يُحِبَّ لأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100130" data-record-id="B02_C07_H0013">
+                <a name="13"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 13</div>
+                <div class="hadithTextContainers" id="htc100130">
+                    <div class="englishcontainer" id="t100130">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/720" title="أنس بن مالك الأنصاري" class="narrator-link">Anas</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Prophet (ﷺ) said: &quot;None of you <span class="noted-span" data-note="N013_0001" data-lang="en">has complete faith</span> until he loves for his brother <span class="noted-span" data-note="N013_0002" data-lang="en">what he loves for himself</span>.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/7426" title="مسدد بن مسرهد الأسدي" class="narrator-link">مُسَدَّدٌ</a>، قَالَ حَدَّثَنَا <a href="/narrator/8271" title="يحيى بن سعيد القطان" class="narrator-link">يَحْيَى</a>، عَنْ <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةَ</a>، عَنْ <a href="/narrator/6458" title="قتادة بن دعامة السدوسي" class="narrator-link">قَتَادَةَ</a>، عَنْ <a href="/narrator/720" title="أنس بن مالك الأنصاري" class="narrator-link">أَنَسٍ</a> ـ رضى الله عنه ـ عَنِ النَّبِيِّ صلى الله عليه وسلم‏.‏ وَعَنْ حُسَيْنٍ الْمُعَلِّمِ، قَالَ حَدَّثَنَا قَتَادَةُ، عَنْ أَنَسٍ، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏&quot;‏ </span><span class="matn"><span class="noted-span" data-note="N013_0001" data-lang="ar">لاَ يُؤْمِنُ</span> أَحَدُكُمْ حَتَّى يُحِبَّ لأَخِيهِ <span class="noted-span" data-note="N013_0002" data-lang="ar">مَا يُحِبُّ لِنَفْسِهِ</span> ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:13">Sahih al-Bukhari 13</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 13</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;41</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 2 Arabic, 2 English">AR: 2 · EN: 2</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C8.00"></a>
+            <div class="chapter">
+                <div class="echapno">(8)</div>
+                <div class="englishchapter">Chapter: Loving the Messenger (ﷺ) is part of faith</div>
+                <div class="achapno">(8)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ حُبُّ الرَّسُولِ صلى الله عليه وسلم مِنَ الإِيمَانِ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100140" data-record-id="B02_C08_H0014">
+                <a name="14"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 14</div>
+                <div class="hadithTextContainers" id="htc100140">
+                    <div class="englishcontainer" id="t100140">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4396" title="أبو هريرة الدوسي" class="narrator-link">Abū Hurayrah</a>:</div>
+                            <div class="text_details"><p><span class="matn">Allah&#x27;s Messenger (ﷺ) said: &quot;<span class="noted-span" data-note="N014_0001" data-lang="en">By the One in Whose Hand is my soul</span>, none of you <span class="noted-span" data-note="N014_0002" data-lang="en">has complete faith</span> until I am dearer to him <span class="noted-span" data-note="N014_0003" data-lang="en">than his father and his child</span>.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/1382" title="الحكم بن نافع البهراني" class="narrator-link">أَبُو الْيَمَانِ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/3801" title="شعيب بن أبي حمزة الأموي" class="narrator-link">شُعَيْبٌ</a>، قَالَ حَدَّثَنَا <a href="/narrator/4798" title="عبد الله بن ذكوان القرشي" class="narrator-link">أَبُو الزِّنَادِ</a>، عَنِ <a href="/narrator/4506" title="عبد الرحمن بن هرمز الأعرج" class="narrator-link">الأَعْرَجِ</a>، عَنْ <a href="/narrator/4396" title="أبو هريرة الدوسي" class="narrator-link">أَبِي هُرَيْرَةَ</a> ـ رضى الله عنه ـ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ ‏&quot;‏ </span><span class="matn"><span class="noted-span" data-note="N014_0001" data-lang="ar">فَوَالَّذِي نَفْسِي بِيَدِهِ</span> <span class="noted-span" data-note="N014_0002" data-lang="ar">لاَ يُؤْمِنُ</span> أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ <span class="noted-span" data-note="N014_0003" data-lang="ar">مِنْ وَالِدِهِ وَوَلَدِهِ</span> ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:14">Sahih al-Bukhari 14</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 14</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;42</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 3 Arabic, 3 English">AR: 3 · EN: 3</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100150" data-record-id="B02_C08_H0015">
+                <a name="15"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 15</div>
+                <div class="hadithTextContainers" id="htc100150">
+                    <div class="englishcontainer" id="t100150">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/720" title="أنس بن مالك الأنصاري" class="narrator-link">Anas</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Prophet (ﷺ) said: &quot;None of you has complete faith until I am dearer to him than <span class="noted-span" data-note="N015_0001" data-lang="en">his father, his child</span>, and all people.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/8514" title="يعقوب بن إبراهيم العبدي" class="narrator-link">يَعْقُوبُ بْنُ إِبْرَاهِيمَ</a>، قَالَ حَدَّثَنَا <a href="/narrator/1003" title="إسماعيل بن علية الأسدي" class="narrator-link">ابْنُ عُلَيَّةَ</a>، عَنْ <a href="/narrator/4574" title="عبد العزيز بن صهيب البناني" class="narrator-link">عَبْدِ الْعَزِيزِ بْنِ صُهَيْبٍ</a>، عَنْ <a href="/narrator/720" title="أنس بن مالك الأنصاري" class="narrator-link">أَنَسٍ</a>، عَنِ النَّبِيِّ صلى الله عليه وسلم ح وَحَدَّثَنَا <a href="/narrator/2" title="آدم بن أبي إياس" class="narrator-link">آدَمُ</a>، قَالَ حَدَّثَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a>، عَنْ <a href="/narrator/6458" title="قتادة بن دعامة السدوسي" class="narrator-link">قَتَادَةَ</a>، عَنْ <a href="/narrator/720" title="أنس بن مالك الأنصاري" class="narrator-link">أَنَسٍ</a>، قَالَ قَالَ النَّبِيُّ صلى الله عليه وسلم ‏&quot;‏ </span><span class="matn">لاَ يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ <span class="noted-span" data-note="N015_0001" data-lang="ar">وَالِدِهِ وَوَلَدِهِ</span> وَالنَّاسِ أَجْمَعِينَ ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:15">Sahih al-Bukhari 15</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 15</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;42-43</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 1 Arabic, 1 English">AR: 1 · EN: 1</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C9.00"></a>
+            <div class="chapter">
+                <div class="echapno">(9)</div>
+                <div class="englishchapter">Chapter: The sweetness of faith</div>
+                <div class="achapno">(9)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ حَلاَوَةِ الإِيمَانِ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100160" data-record-id="B02_C09_H0016">
+                <a name="16"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 16</div>
+                <div class="hadithTextContainers" id="htc100160">
+                    <div class="englishcontainer" id="t100160">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/720" title="أنس بن مالك الأنصاري" class="narrator-link">Anas</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Prophet (ﷺ) said: &quot;Whoever <span class="noted-span" data-note="N016_0001" data-lang="en">has</span> these three things will taste the sweetness of faith: 1. That Allah and His Messenger are <span class="noted-span" data-note="N016_0002" data-lang="en">dearer to him</span> than anything else. 2. <span class="noted-span" data-note="N016_0003" data-lang="en">To love a person</span> only for Allah. 3. To hate going back to disbelief just as he hates being thrown into the Fire.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/6861" title="محمد بن المثنى العنزي" class="narrator-link">مُحَمَّدُ بْنُ الْمُثَنَّى</a>، قَالَ حَدَّثَنَا <a href="/narrator/5280" title="عبد الوهاب بن عبد المجيد الثقفي" class="narrator-link">عَبْدُ الْوَهَّابِ الثَّقَفِيُّ</a>، قَالَ حَدَّثَنَا <a href="/narrator/746" title="أيوب السختياني" class="narrator-link">أَيُّوبُ</a>، عَنْ <a href="/narrator/4820" title="عبد الله بن زيد الجرمي" class="narrator-link">أَبِي قِلاَبَةَ</a>، عَنْ <a href="/narrator/720" title="أنس بن مالك الأنصاري" class="narrator-link">أَنَسٍ</a>، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏&quot;‏ </span><span class="matn">ثَلاَثٌ مَنْ <span class="noted-span" data-note="N016_0001" data-lang="ar">كُنَّ</span> فِيهِ وَجَدَ حَلاَوَةَ الإِيمَانِ: أَنْ يَكُونَ اللَّهُ وَرَسُولُهُ <span class="noted-span" data-note="N016_0002" data-lang="ar">أَحَبَّ إِلَيْهِ</span> مِمَّا سِوَاهُمَا، وَ<span class="noted-span" data-note="N016_0003" data-lang="ar">أَنْ يُحِبَّ الْمَرْءَ</span> لاَ يُحِبُّهُ إِلاَّ لِلَّهِ، وَأَنْ يَكْرَهَ أَنْ يَعُودَ فِي الْكُفْرِ كَمَا يَكْرَهُ أَنْ يُقْذَفَ فِي النَّارِ ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:16">Sahih al-Bukhari 16</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 16</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;21; 6041; 6941</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;43-45</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 3 Arabic, 3 English">AR: 3 · EN: 3</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C10.00"></a>
+            <div class="chapter">
+                <div class="echapno">(10)</div>
+                <div class="englishchapter">Chapter: Loving the Anṣār is a sign of faith</div>
+                <div class="achapno">(10)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ عَلاَمَةُ الإِيمَانِ حُبُّ الأَنْصَارِ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h100170" data-record-id="B02_C10_H0017">
+                <a name="17"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 17</div>
+                <div class="hadithTextContainers" id="htc100170">
+                    <div class="englishcontainer" id="t100170">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/720" title="أنس بن مالك الأنصاري" class="narrator-link">Anas</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Prophet (ﷺ) said: &quot;The sign of faith is loving the <span class="noted-span" data-note="N017_0001" data-lang="en">Anṣār</span>, and the sign of hypocrisy is hating the Anṣār.&quot;</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/8053" title="هشام بن عبد الملك الباهلي" class="narrator-link">أَبُو الْوَلِيدِ</a>، قَالَ حَدَّثَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a>، قَالَ أَخْبَرَنِي <a href="/narrator/4919" title="عبد الله بن عبد الله الأنصاري" class="narrator-link">عَبْدُ اللَّهِ بْنُ عَبْدِ اللَّهِ بْنِ جَبْرٍ</a>، قَالَ سَمِعْتُ <a href="/narrator/720" title="أنس بن مالك الأنصاري" class="narrator-link">أَنَسًا</a>، عَنِ النَّبِيِّ صلى الله عليه وسلم قَالَ ‏&quot;‏ </span><span class="matn">آيَةُ الإِيمَانِ حُبُّ <span class="noted-span" data-note="N017_0001" data-lang="ar">الأَنْصَارِ</span>، وَآيَةُ النِّفَاقِ بُغْضُ الأَنْصَارِ ‏&quot;</span>‏‏.‏</div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:17">Sahih al-Bukhari 17</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 2, Hadith 17</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;3784</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;45</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 1 Arabic, 1 English">AR: 1 · EN: 1</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+    </div>
+  </div>
+
+  <div id="noteTooltip" role="tooltip"></div>
+
+  <script>
+    const NOTES_DATA = {"N008_0001": {"comment_id": "N008_0001", "hadith_id": "B02_C02_H0008", "lemma_ar": "عَلَى خَمْسٍ", "lemma_en": "on five", "commentary_ar": "قوله (على خمس) أي دعائم، وفي رواية لمسلم «على خمسة» أي أركان. تنبيه: لم يذكر الجهاد لأنه فرض كفاية ولا يتعين إلا في بعض الأحوال.", "commentary_en": "Meaning five supports or pillars; in Muslim's narration it says 'on five' meaning pillars. Jihād is not listed here because it is a communal duty and only becomes individual in certain situations.", "page_num": "37"}, "N009_0001": {"comment_id": "N009_0001", "hadith_id": "B02_C03_H0009", "lemma_ar": "بِضْعٌ", "lemma_en": "a few", "commentary_ar": "قوله (بضع) وهو عدد مبهم مقيد بما بين الثلاث إلى التسع كما جزم به القزاز.", "commentary_en": "An Arabic word for an unspecified number between three and nine, as confirmed by al-Qazzāz.", "page_num": "37"}, "N009_0002": {"comment_id": "N009_0002", "hadith_id": "B02_C03_H0009", "lemma_ar": "شُعْبَةً", "lemma_en": "branches", "commentary_ar": "قوله (شعبة) بالضم أي قطعة، والمراد الخصلة أو الجزء.", "commentary_en": "With a ḍammah on the shīn, it means a piece—here meaning a trait or part of faith.", "page_num": "38"}, "N009_0003": {"comment_id": "N009_0003", "hadith_id": "B02_C03_H0009", "lemma_ar": "الْحَيَاءُ", "lemma_en": "shyness and modesty", "commentary_ar": "قوله (والحياء) هو خلق يبعث على اجتناب القبيح ويمنع من التقصير في حق ذي الحق، ولهذا جاء في الحديث الآخر «الحياء خير كله».", "commentary_en": "A good character trait that pushes a person to stay away from bad deeds and keeps them from failing to give others their rights. That is why another hadith says: 'Modesty brings only good.'", "page_num": "38"}, "N010_0001": {"comment_id": "N010_0001", "hadith_id": "B02_C04_H0010", "lemma_ar": "الْمُسْلِمُ", "lemma_en": "A Muslim", "commentary_ar": "قوله (المسلم) قال الخطابي: المراد أفضل المسلمين من جمع إلى أداء حقوق الله تعالى أداء حقوق المسلمين.", "commentary_en": "Al-Khaṭṭābī explained that this means the best Muslim is the one who fulfills both Allah's rights and the rights of other Muslims.", "page_num": "39"}, "N010_0002": {"comment_id": "N010_0002", "hadith_id": "B02_C04_H0010", "lemma_ar": "الْمُهَاجِرُ", "lemma_en": "a true emigrant", "commentary_ar": "قوله (والمهاجر) هذه الهجرة ضربان: ظاهرة وباطنة. فالباطنة ترك ما تدعو إليه النفس الأمارة بالسوء والشيطان، والظاهرة الفرار بالدين من الفتن.", "commentary_en": "Migration (hijrah) has two kinds: inward and outward. Inward is leaving what evil desires and Satan call you to. Outward is moving away to protect your religion from trials.", "page_num": "39-40"}, "N011_0001": {"comment_id": "N011_0001", "hadith_id": "B02_C05_H0011", "lemma_ar": "أَيُّ الإِسْلاَمِ", "lemma_en": "which Islam", "commentary_ar": "قوله (أي الإسلام) أي ذوي الإسلام أفضل؟ ويؤيده رواية مسلم: «أي المسلمين أفضل؟» والجامع بين اللفظين أن أفضلية المسلم حاصلة بهذه الخصلة.", "commentary_en": "Meaning: which people of Islam are best? This is supported by Muslim's narration: 'Which Muslims are best?' The trait described makes a Muslim the best.", "page_num": "40"}, "N012_0001": {"comment_id": "N012_0001", "hadith_id": "B02_C06_H0012", "lemma_ar": "تَقْرَأُ", "lemma_en": "say", "commentary_ar": "قوله (وتقرأ) قال أبو حاتم السجستاني: تقول «اقرأ عليه السلام» ولا تقول «أقرئه السلام»، فإذا كان مكتوبًا قلت «أقرئه السلام» أي اجعله يقرأه.", "commentary_en": "Abū Ḥātim al-Sijistānī noted that in Arabic one says 'iqraʾ ʿalayhi al-salām' (give him greetings of peace) when speaking, whereas 'aqriʾhu al-salām' is used for a written letter (meaning make him read it).", "page_num": "40"}, "N012_0002": {"comment_id": "N012_0002", "hadith_id": "B02_C06_H0012", "lemma_ar": "مَنْ لَمْ تَعْرِفْ", "lemma_en": "those you do not know", "commentary_ar": "قوله (ومن لم تعرف) أي لا تخص به أحدًا تكبرًا أو تصنعًا، بل تعظيمًا لشعار الإسلام ومراعاة لأخوة المسلم.", "commentary_en": "Do not greet only certain people out of pride or showing off; greet everyone to honor the symbol of Islam and care for Muslim brotherhood.", "page_num": "40-41"}, "N013_0001": {"comment_id": "N013_0001", "hadith_id": "B02_C07_H0013", "lemma_ar": "لاَ يُؤْمِنُ", "lemma_en": "has complete faith", "commentary_ar": "قوله (لا يؤمن) أي من يدعي الإيمان، والمراد بالنفي كمال الإيمان، ونفي اسم الشيء على معنى نفي الكمال عنه مستفيض في كلامهم.", "commentary_en": "The negation here means lacking the perfection (completeness) of faith, not leaving Islam altogether. This phrasing is common in Arabic.", "page_num": "41"}, "N013_0002": {"comment_id": "N013_0002", "hadith_id": "B02_C07_H0013", "lemma_ar": "مَا يُحِبُّ لِنَفْسِهِ", "lemma_en": "what he loves for himself", "commentary_ar": "قوله (ما يحب لنفسه) والمحبة إرادة ما يعتقده خيرًا، والمراد أن يحب أن يحصل لأخيه نظير ما يحصل له لا عينه.", "commentary_en": "Love here means wanting good things—wishing for your brother to have the same kind of good things you have, without losing your own.", "page_num": "41"}, "N014_0001": {"comment_id": "N014_0001", "hadith_id": "B02_C08_H0014", "lemma_ar": "فَوَالَّذِي نَفْسِي بِيَدِهِ", "lemma_en": "By the One in Whose Hand is my soul", "commentary_ar": "قوله (فوالذي نفسي بيده) فيه جواز الحلف على الأمر المهم توكيدًا وإن لم يكن هناك مستحلف.", "commentary_en": "This shows it is allowed to swear an oath by Allah to emphasize an important matter, even if no one asked for an oath.", "page_num": "42"}, "N014_0002": {"comment_id": "N014_0002", "hadith_id": "B02_C08_H0014", "lemma_ar": "لاَ يُؤْمِنُ", "lemma_en": "has complete faith", "commentary_ar": "قوله (لا يؤمن) أي إيمانًا كاملاً.", "commentary_en": "Meaning: does not have complete, perfected faith.", "page_num": "42"}, "N014_0003": {"comment_id": "N014_0003", "hadith_id": "B02_C08_H0014", "lemma_ar": "مِنْ وَالِدِهِ وَوَلَدِهِ", "lemma_en": "than his father and his child", "commentary_ar": "قوله (من والده وولده) قدم الوالد للأكثرية لأن كل أحد له والد من غير عكس، وفي رواية النسائي في حديث أنس تقديم الولد على الوالد لمزيد الشفقة.", "commentary_en": "The father is mentioned first because everyone has a father (whereas not everyone has a child). In al-Nasāʾī's narration, the child is mentioned first because of a parent's deep mercy.", "page_num": "42"}, "N015_0001": {"comment_id": "N015_0001", "hadith_id": "B02_C08_H0015", "lemma_ar": "وَالِدِهِ وَوَلَدِهِ", "lemma_en": "his father, his child", "commentary_ar": "وذكر الولد والوالد أدخل في المعنى لأنهما أعز على العاقل من الأهل والمال، بل ربما يكونان أعز من نفسه. والمراد بالمحبة هنا حب الاختيار لا حب الطبع قاله الخطابي.", "commentary_en": "Father and child are mentioned because they are dearer to a wise person than wealth or other family—sometimes even dearer than oneself. Al-Khaṭṭābī explained this is chosen love (putting the Prophet first in obedience), not just natural feeling.", "page_num": "42"}, "N016_0001": {"comment_id": "N016_0001", "hadith_id": "B02_C09_H0016", "lemma_ar": "كُنَّ", "lemma_en": "has", "commentary_ar": "قوله (كن) أي حصلن، وفي قوله «حلاوة الإيمان» استعارة تخييلية شبه رغبة المؤمن في الإيمان بشيء حلو وأثبت له لازم ذلك الشيء وأضافه إليه.", "commentary_en": "Meaning 'are found in him'. 'Sweetness of faith' is a metaphor comparing the believer's joy in faith to the pleasant taste of something sweet.", "page_num": "43"}, "N016_0002": {"comment_id": "N016_0002", "hadith_id": "B02_C09_H0016", "lemma_ar": "أَحَبَّ إِلَيْهِ", "lemma_en": "dearer to him", "commentary_ar": "قوله (أحب إليه) قال البيضاوي: المراد بالحب هنا الحب العقلي الذي هو إيثار ما يقتضي العقل السليم رجحانه وإن كان على خلاف هوى النفس.", "commentary_en": "Al-Bayḍāwī explained this refers to reasoned love—choosing what sound judgment knows is best, even when it goes against personal desires.", "page_num": "44"}, "N016_0003": {"comment_id": "N016_0003", "hadith_id": "B02_C09_H0016", "lemma_ar": "أَنْ يُحِبَّ الْمَرْءَ", "lemma_en": "To love a person", "commentary_ar": "قوله (وأن يحب المرء) قال يحيى بن معاذ: حقيقة الحب في الله أن لا يزيد بالبر ولا ينقص بالجفاء.", "commentary_en": "Yaḥyā ibn Muʿādh said: 'True love for Allah's sake does not grow just from favors, nor shrink from harshness.'", "page_num": "45"}, "N017_0001": {"comment_id": "N017_0001", "hadith_id": "B02_C10_H0017", "lemma_ar": "الأَنْصَارِ", "lemma_en": "Anṣār", "commentary_ar": "قوله (الأنصار) أي أنصار رسول الله صلى الله عليه وسلم، والمراد الأوس والخزرج، وأطلق أيضًا على أولادهم وحلفائهم ومواليهم. وخصوا بهذه المنقبة العظمى لإيواء النبي صلى الله عليه وسلم ومن معه.", "commentary_en": "The Helpers of the Prophet (ﷺ) in Madīnah—the Aws and Khazraj tribes, and by extension their descendants and allies—honored because they welcomed and protected the Prophet (ﷺ) and the Emigrants.", "page_num": "45"}};
+
+    (function() {
+      const tooltip = document.getElementById("noteTooltip");
+      const themeBtn = document.getElementById("themeToggle");
+
+      themeBtn.addEventListener("click", () => {
+        const cur = document.body.getAttribute("data-theme");
+        document.body.setAttribute("data-theme", cur === "dark" ? "light" : "dark");
+      });
+
+      function positionTooltip(e) {
+        const pad = 14;
+        const rect = tooltip.getBoundingClientRect();
+        let x = e.clientX + pad;
+        let y = e.clientY + pad;
+
+        if (x + rect.width > window.innerWidth - 12) {
+          x = Math.max(12, e.clientX - rect.width - pad);
+        }
+        if (y + rect.height > window.innerHeight - 12) {
+          y = Math.max(12, e.clientY - rect.height - pad);
+        }
+        tooltip.style.left = x + "px";
+        tooltip.style.top = y + "px";
+      }
+
+      document.addEventListener("mouseover", (e) => {
+        const target = e.target.closest(".noted-span");
+        if (!target) return;
+
+        const noteId = target.getAttribute("data-note");
+        const lang = target.getAttribute("data-lang") || "en";
+        const info = NOTES_DATA[noteId];
+        if (!info) return;
+
+        const isAr = lang === "ar";
+        const text = isAr
+          ? (info.commentary_ar || info.commentary_en)
+          : (info.commentary_en || info.commentary_ar);
+        const lemma = isAr ? info.lemma_ar : info.lemma_en;
+        const pg = info.page_num ? ` • p. ${info.page_num}` : "";
+
+        tooltip.className = isAr ? "visible tooltip-ar" : "visible";
+        tooltip.innerHTML = `
+          <div class="tooltip-meta">${isAr ? "Arabic Commentary" : "English Commentary"} [${noteId}${pg}]${lemma ? " — " + lemma : ""}</div>
+          <div>${text}</div>
+        `;
+        positionTooltip(e);
+      });
+
+      document.addEventListener("mousemove", (e) => {
+        if (tooltip.classList.contains("visible")) {
+          positionTooltip(e);
+        }
+      });
+
+      document.addEventListener("mouseout", (e) => {
+        const target = e.target.closest(".noted-span");
+        if (!target) return;
+        const related = e.relatedTarget && e.relatedTarget.closest ? e.relatedTarget.closest(".noted-span") : null;
+        if (!related) {
+          tooltip.className = "";
+          tooltip.innerHTML = "";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
