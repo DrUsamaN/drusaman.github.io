@@ -1,0 +1,1055 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" translate="no">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta http-equiv="Content-Language" content="EN"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Revelation - Sunnah.com - Sayings and Teachings of Prophet Muhammad (صلى الله عليه و سلم)</title>
+  <style>
+    :root {
+      --sunnah-green: #2e7d5b;
+      --sunnah-green-dark: #1f5c43;
+      --sunnah-accent: #38b287;
+      --bg-page: #f4f6f5;
+      --bg-card: #ffffff;
+      --text-main: #1f2933;
+      --text-muted: #52606d;
+      --border-soft: #d9e2ec;
+      --note-underline-en: #2563eb;
+      --note-underline-ar: #059669;
+      --note-hover-bg-en: rgba(37, 99, 235, 0.09);
+      --note-hover-bg-ar: rgba(5, 150, 105, 0.11);
+      --warn-bg: rgba(217, 119, 6, 0.14);
+      --warn-text: #b45309;
+      --warn-border: rgba(217, 119, 6, 0.45);
+    }
+    [data-theme="dark"] {
+      --sunnah-green: #38b287;
+      --sunnah-green-dark: #52d69a;
+      --bg-page: #121619;
+      --bg-card: #1b2126;
+      --text-main: #e6eaee;
+      --text-muted: #9aa5b1;
+      --border-soft: #2f3842;
+      --note-underline-en: #60a5fa;
+      --note-underline-ar: #34d399;
+      --note-hover-bg-en: rgba(96, 165, 250, 0.16);
+      --note-hover-bg-ar: rgba(52, 211, 153, 0.16);
+      --warn-bg: rgba(251, 191, 36, 0.16);
+      --warn-text: #fcd34d;
+      --warn-border: rgba(251, 191, 36, 0.45);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+    .clear { clear: both; }
+    a { color: var(--sunnah-green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    #header {
+      background: linear-gradient(135deg, #21684b, #38a179);
+      color: #ffffff;
+      padding: 14px 24px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+    }
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand-title {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: #ffffff;
+    }
+    .top-links {
+      display: flex;
+      align-items: center;
+    }
+    .top-links a {
+      color: #f0fdf7;
+      margin-left: 16px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .crumbs {
+      max-width: 1160px;
+      margin: 12px auto 0;
+      padding: 0 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .page-shell {
+      max-width: 1160px;
+      margin: 16px auto 48px;
+      padding: 0 24px;
+    }
+    .book_info {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 18px 24px;
+      margin-bottom: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .book_page_arabic_name {
+      font-size: 28px;
+      font-weight: 700;
+      font-family: "Traditional Arabic", "Noto Naskh Arabic", "Scheherazade New", serif;
+      color: var(--sunnah-green-dark);
+    }
+    .book_page_english_name {
+      font-size: 22px;
+      font-weight: 700;
+    }
+    .legend-bar {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13px;
+      color: var(--text-muted);
+      flex-wrap: wrap;
+    }
+    .legend-item { display: inline-flex; align-items: center; gap: 6px; }
+    .sample-en {
+      border-bottom: 2px solid var(--note-underline-en);
+      padding-bottom: 1px;
+      font-weight: 600;
+    }
+    .sample-ar {
+      border-bottom: 2px solid var(--note-underline-ar);
+      padding-bottom: 1px;
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 16px;
+    }
+    .theme-btn {
+      background: var(--bg-page);
+      color: var(--text-main);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 6px 12px;
+      margin-left: 16px;
+      cursor: pointer;
+      font-size: 13px;
+    }
+
+    .book-intro-card, .discussion-row {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 16px 22px;
+      margin-bottom: 18px;
+    }
+    .book-intro-ar, .discussion-ar {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 20px;
+      line-height: 2.1;
+      margin-bottom: 10px;
+    }
+    .chapter {
+      background: #e6f3ed;
+      border-left: 5px solid var(--sunnah-green);
+      padding: 12px 18px;
+      margin: 24px 0 12px;
+      border-radius: 0 8px 8px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    [data-theme="dark"] .chapter {
+      background: #22382f;
+      border-left-color: #52d69a;
+    }
+    .echapno, .achapno { font-weight: 700; color: var(--sunnah-green-dark); }
+    .englishchapter { font-weight: 700; font-size: 16px; flex: 1; }
+    .arabicchapter {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 21px;
+      font-weight: 700;
+      flex: 1;
+      text-align: right;
+    }
+    .echapintro, .achapintro {
+      background: var(--bg-card);
+      border: 1px dashed var(--border-soft);
+      border-radius: 6px;
+      padding: 10px 16px;
+      margin-bottom: 14px;
+      font-size: 14px;
+    }
+    .achapintro {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 19px;
+      line-height: 2;
+    }
+
+    .actualHadithContainer {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      margin-bottom: 18px;
+      overflow: hidden;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+    }
+    .hadith_reference_sticky {
+      background: rgba(56, 178, 135, 0.12);
+      border-bottom: 1px solid var(--border-soft);
+      padding: 6px 18px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--sunnah-green-dark);
+    }
+    .hadithTextContainers {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+    }
+    @media (max-width: 860px) {
+      .hadithTextContainers { grid-template-columns: 1fr; }
+    }
+    .englishcontainer {
+      padding: 18px 22px;
+      border-right: 1px solid var(--border-soft);
+      font-size: 15px;
+    }
+    @media (max-width: 860px) {
+      .englishcontainer {
+        border-right: none;
+        border-bottom: 1px solid var(--border-soft);
+      }
+    }
+    .hadith_narrated {
+      font-weight: 700;
+      color: var(--sunnah-green-dark);
+      margin-bottom: 8px;
+    }
+    .arabic_hadith_full {
+      padding: 18px 22px;
+      font-family: "Noto Naskh Arabic", "Scheherazade New", "Traditional Arabic", serif;
+      font-size: 22px;
+      line-height: 2.15;
+      text-align: right;
+    }
+
+    .noted-span {
+      cursor: help;
+      border-radius: 3px;
+      padding: 0 2px;
+      transition: background-color 0.15s ease;
+    }
+    .noted-span[data-lang="en"] {
+      border-bottom: 2px solid var(--note-underline-en);
+    }
+    .noted-span[data-lang="en"]:hover {
+      background-color: var(--note-hover-bg-en);
+    }
+    .noted-span[data-lang="ar"] {
+      border-bottom: 2px solid var(--note-underline-ar);
+    }
+    .noted-span[data-lang="ar"]:hover {
+      background-color: var(--note-hover-bg-ar);
+    }
+
+    .bottomItems {
+      background: rgba(255, 255, 255, 0.02);
+      border-top: 1px solid var(--border-soft);
+      padding: 10px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+    .hadith_reference td { padding: 2px 6px 2px 0; }
+    .note_count_badge {
+      background: rgba(56, 178, 135, 0.18);
+      color: var(--sunnah-green-dark);
+      padding: 3px 10px;
+      border-radius: 12px;
+      font-weight: 600;
+      border: 1px solid rgba(56, 178, 135, 0.35);
+    }
+    .note_count_badge.note_count_warn {
+      background: var(--warn-bg);
+      color: var(--warn-text);
+      border-color: var(--warn-border);
+    }
+
+    #noteTooltip {
+      position: fixed;
+      z-index: 9999;
+      width: min(860px, calc(100vw - 32px));
+      max-width: calc(100vw - 32px);
+      max-height: calc(100vh - 32px);
+      overflow-y: auto;
+      background: #102a43;
+      color: #f0f4f8;
+      border: 1px solid #486581;
+      border-radius: 8px;
+      padding: 14px 18px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+      font-size: 14px;
+      line-height: 1.55;
+      pointer-events: none;
+      opacity: 0;
+      transform: translateY(4px);
+      transition: opacity 0.14s ease, transform 0.14s ease;
+      display: none;
+    }
+    #noteTooltip.visible {
+      display: block;
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #noteTooltip.tooltip-ar {
+      direction: rtl;
+      text-align: right;
+      font-family: "Noto Naskh Arabic", "Scheherazade New", serif;
+      font-size: 18px;
+      line-height: 1.85;
+      background: #0f3d30;
+      border-color: #34d399;
+    }
+    .tooltip-meta {
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      opacity: 0.85;
+      margin-bottom: 6px;
+      font-family: "Segoe UI", Arial, sans-serif;
+      direction: ltr;
+      text-align: left;
+    }
+  </style>
+</head>
+<body data-theme="dark">
+  <div id="header">
+    <div class="header-inner">
+      <div class="brand-title">Sunnah.com — Ṣaḥīḥ al-Bukhārī (Annotated with Itḥāf al-Qārī)</div>
+      <div class="top-links">
+        <a href="https://quran.com">Qur'an</a>
+        <a href="https://sunnah.com">Sunnah.com</a>
+        <button type="button" class="theme-btn" id="themeToggle">Toggle Light/Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="crumbs">
+    <a href="#top">Home</a> &raquo; Ṣaḥīḥ al-Bukhārī &raquo; Book 7: Revelation
+  </div>
+
+  <div class="page-shell" id="top">
+    <div class="book_info">
+      <div>
+        <div class="book_page_english_name">Book 7: Revelation</div>
+        <div style="font-size: 13px; color: var(--text-muted);">Hover over underlined phrases to read commentary from <em>Itḥāf al-Qārī</em></div>
+      </div>
+      <div class="legend-bar">
+        <span class="legend-item"><span class="sample-en">English note</span> (hover English)</span>
+        <span class="legend-item"><span class="sample-ar">تعليق عربي</span> (hover Arabic)</span>
+      </div>
+      <div class="book_page_arabic_name arabic" dir="rtl">كتاب التَّيَمُّمِ</div>
+    </div>
+
+    <div class="AllHadith">
+      
+            <div class="book-intro-card">
+                <div class="arabic book-intro-ar" dir="rtl"><span class="noted-span" data-note="N334_0001" data-lang="ar">كِتَابُ التَّيَمُّمِ</span></div>
+                <div class="book-intro-en"><span class="noted-span" data-note="N334_0001" data-lang="en">The Book of Tayammum</span></div>
+            </div>
+            
+
+            <a name="C1.00"></a>
+            <div class="chapter">
+                <div class="echapno">(1)</div>
+                <div class="englishchapter"><span class="noted-span" data-note="N334_0002" data-lang="en">and find no</span> water, then seek clean earth and wipe over your faces and your hands with it} [al-Māʾidah: 6]Chapter: Regarding the saying of Allah the Exalted: {</div>
+                <div class="achapno">(1)</div>
+                <div class="arabicchapter arabic" dir="rtl"><span class="noted-span" data-note="N334_0002" data-lang="ar">فَلَمْ تَجِدُوا</span> مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا فَامْسَحُوا بِوُجُوهِكُمْ وَأَيْدِيكُمْ مِنْهُ} [المائدة: 6]بَابٌ: فِي قَوْلِ اللَّهِ تَعَالَى: {</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103340" data-record-id="B07_C01_H0334">
+                <a name="334"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 334</div>
+                <div class="hadithTextContainers" id="htc103340">
+                    <div class="englishcontainer" id="t103340">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4049" title="عائشة بنت أبي بكر الصديق" class="narrator-link">ʿĀʾishah</a>, the wife of the Prophet (ﷺ):</div>
+                            <div class="text_details"><p><span class="matn">We went out with the Messenger of Allah (ﷺ) <span class="noted-span" data-note="N334_0003" data-lang="en">on one of his trips</span>. When we reached al-Baydāʾ or Dhāt al-Jaysh, my necklace broke and got lost. So the Messenger of Allah (ﷺ) stopped there <span class="noted-span" data-note="N334_0004" data-lang="en">to look for it</span>, and the people stayed with him, <span class="noted-span" data-note="N334_0005" data-lang="en">even though they were not near any water</span>. <span class="noted-span" data-note="N334_0006" data-lang="en">So the people went to Abū Bakr</span> al-Ṣiddīq and said, “Do you see what ʿĀʾishah has done? She made the Messenger of Allah (ﷺ) and the people stay where there is no water, and they have no water with them.” Abū Bakr came while the Messenger of Allah (ﷺ) was sleeping with his head on my leg. He said to me, “You kept the Messenger of Allah (ﷺ) and the people where there is no water, and they have no water with them.” ʿĀʾishah said: So Abū Bakr scolded me and said whatever Allah wished him to say, and he began <span class="noted-span" data-note="N334_0007" data-lang="en">poking me</span> in my side with his hand. <span class="noted-span" data-note="N334_0008" data-lang="en">Nothing stopped me from moving</span> except that the Messenger of Allah (ﷺ) was resting on my leg. <span class="noted-span" data-note="N334_0009" data-lang="en">The Messenger of Allah (ﷺ) woke up in the morning</span> with no water. Then Allah sent down the verse of tayammum, so they all did tayammum. Usayd <span class="noted-span" data-note="N334_0010" data-lang="en">ibn al-Ḥuḍayr</span> said, “<span class="noted-span" data-note="N334_0011" data-lang="en">This is not the first blessing from you</span>, O family of Abū Bakr!” She said: Then we made the camel I was riding stand up, and we found the necklace underneath it.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/5175" title="عبد الله بن يوسف الكلاعي" class="narrator-link">عَبْدُ اللَّهِ بْنُ يُوسُفَ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/6659" title="مالك بن أنس الأصبحي" class="narrator-link">مَالِكٌ</a>، عَنْ <a href="/narrator/4312" title="عبد الرحمن بن القاسم التيمي" class="narrator-link">عَبْدِ الرَّحْمَنِ بْنِ الْقَاسِمِ</a>، عَنْ <a href="/narrator/1598" title="القاسم بن محمد التيمي" class="narrator-link">أَبِيهِ</a>، عَنْ <a href="/narrator/4049" title="عائشة بنت أبي بكر الصديق" class="narrator-link">عَائِشَةَ</a>، زَوْجِ النَّبِيِّ صلى الله عليه وسلم قَالَتْ</span> <span class="matn">خَرَجْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم <span class="noted-span" data-note="N334_0003" data-lang="ar">فِي بَعْضِ أَسْفَارِهِ</span>، حَتَّى إِذَا كُنَّا بِالْبَيْدَاءِ ـ أَوْ بِذَاتِ الْجَيْشِ ـ انْقَطَعَ عِقْدٌ لِي، فَأَقَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم <span class="noted-span" data-note="N334_0004" data-lang="ar">عَلَى الْتِمَاسِهِ</span>، وَأَقَامَ النَّاسُ مَعَهُ، <span class="noted-span" data-note="N334_0005" data-lang="ar">وَلَيْسُوا عَلَى مَاءٍ</span>، <span class="noted-span" data-note="N334_0006" data-lang="ar">فَأَتَى النَّاسُ إِلَى أَبِي بَكْرٍ</span> الصِّدِّيقِ فَقَالُوا أَلاَ تَرَى مَا صَنَعَتْ عَائِشَةُ أَقَامَتْ بِرَسُولِ اللَّهِ صلى الله عليه وسلم وَالنَّاسِ، وَلَيْسُوا عَلَى مَاءٍ، وَلَيْسَ مَعَهُمْ مَاءٌ‏.‏ فَجَاءَ أَبُو بَكْرٍ وَرَسُولُ اللَّهِ صلى الله عليه وسلم وَاضِعٌ رَأْسَهُ عَلَى فَخِذِي قَدْ نَامَ فَقَالَ حَبَسْتِ رَسُولَ اللَّهِ صلى الله عليه وسلم وَالنَّاسَ، وَلَيْسُوا عَلَى مَاءٍ، وَلَيْسَ مَعَهُمْ مَاءٌ‏.‏ فَقَالَتْ عَائِشَةُ فَعَاتَبَنِي أَبُو بَكْرٍ، وَقَالَ مَا شَاءَ اللَّهُ أَنْ يَقُولَ، وَجَعَلَ <span class="noted-span" data-note="N334_0007" data-lang="ar">يَطْعُنُنِي</span> بِيَدِهِ فِي خَاصِرَتِي، <span class="noted-span" data-note="N334_0008" data-lang="ar">فَلاَ يَمْنَعُنِي مِنَ التَّحَرُّكِ</span> إِلاَّ مَكَانُ رَسُولِ اللَّهِ صلى الله عليه وسلم عَلَى فَخِذِي، <span class="noted-span" data-note="N334_0009" data-lang="ar">فَقَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم حِينَ أَصْبَحَ</span> عَلَى غَيْرِ مَاءٍ، فَأَنْزَلَ اللَّهُ آيَةَ التَّيَمُّمِ فَتَيَمَّمُوا‏.‏ فَقَالَ أُسَيْدُ <span class="noted-span" data-note="N334_0010" data-lang="ar">بْنُ الْحُضَيْرِ</span> <span class="noted-span" data-note="N334_0011" data-lang="ar">مَا هِيَ بِأَوَّلِ بَرَكَتِكُمْ</span> يَا آلَ أَبِي بَكْرٍ‏.‏ قَالَتْ فَبَعَثْنَا الْبَعِيرَ الَّذِي كُنْتُ عَلَيْهِ، فَأَصَبْنَا الْعِقْدَ تَحْتَهُ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:334">Sahih al-Bukhari 334</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 334</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;336; 3672; 3773; 4583; 4607; 4608; 5164; 5250; 5882; 6844; 6845</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;246-248</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 9 Arabic, 9 English">AR: 9 · EN: 9</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103350" data-record-id="B07_C01_H0335">
+                <a name="335"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 335</div>
+                <div class="hadithTextContainers" id="htc103350">
+                    <div class="englishcontainer" id="t103350">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/2069" title="جابر بن عبد الله الأنصاري" class="narrator-link">Jābir ibn ʿAbd Allāh</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Prophet (ﷺ) said: “I have been given five things that were not given to anyone before me: 1. I was helped by fear (placed in my enemies’ hearts) for a distance of <span class="noted-span" data-note="N335_0001" data-lang="en">a month’s journey</span>. 2. <span class="noted-span" data-note="N335_0002" data-lang="en">The earth has been made for me a place to pray</span> and <span class="noted-span" data-note="N335_0003" data-lang="en">something pure to clean with</span>, so <span class="noted-span" data-note="N335_0004" data-lang="en">any man</span> from my community who is reached by the time of prayer <span class="noted-span" data-note="N335_0005" data-lang="en">should pray</span>. 3. <span class="noted-span" data-note="N335_0006" data-lang="en">War spoils were made lawful for me</span>, and they were not lawful for anyone before me. 4. <span class="noted-span" data-note="N335_0007" data-lang="en">I was given the right to intercede</span> (ask Allah to forgive and help people on Judgment Day). 5. <span class="noted-span" data-note="N335_0008" data-lang="en">Every prophet used to be sent to his own people only, but I have been sent to all people</span>.”</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/7009" title="محمد بن سنان الباهلي" class="narrator-link">مُحَمَّدُ بْنُ سِنَانٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/8062" title="هشيم بن بشير السلمي" class="narrator-link">هُشَيْمٌ</a>، ح قَالَ وَحَدَّثَنِي <a href="/narrator/3303" title="سعيد بن النضر البغدادي" class="narrator-link">سَعِيدُ بْنُ النَّضْرِ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/8062" title="هشيم بن بشير السلمي" class="narrator-link">هُشَيْمٌ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/3725" title="سيار بن أبي سيار العنزي" class="narrator-link">سَيَّارٌ</a>، قَالَ حَدَّثَنَا <a href="/narrator/8434" title="يزيد بن صهيب الفقير" class="narrator-link">يَزِيدُ ـ هُوَ ابْنُ صُهَيْبٍ الْفَقِيرُ</a> ـ قَالَ أَخْبَرَنَا <a href="/narrator/2069" title="جابر بن عبد الله الأنصاري" class="narrator-link">جَابِرُ بْنُ عَبْدِ اللَّهِ</a>، أَنَّ النَّبِيَّ صلى الله عليه وسلم قَالَ ‏&quot;‏</span> <span class="matn">أُعْطِيتُ خَمْسًا لَمْ يُعْطَهُنَّ أَحَدٌ قَبْلِي نُصِرْتُ بِالرُّعْبِ <span class="noted-span" data-note="N335_0001" data-lang="ar">مَسِيرَةَ شَهْرٍ</span>، <span class="noted-span" data-note="N335_0002" data-lang="ar">وَجُعِلَتْ لِيَ الأَرْضُ مَسْجِدًا</span> <span class="noted-span" data-note="N335_0003" data-lang="ar">وَطَهُورًا</span>، <span class="noted-span" data-note="N335_0004" data-lang="ar">فَأَيُّمَا رَجُلٍ</span> مِنْ أُمَّتِي أَدْرَكَتْهُ الصَّلاَةُ <span class="noted-span" data-note="N335_0005" data-lang="ar">فَلْيُصَلِّ</span>، <span class="noted-span" data-note="N335_0006" data-lang="ar">وَأُحِلَّتْ لِيَ الْمَغَانِمُ</span> وَلَمْ تَحِلَّ لأَحَدٍ قَبْلِي، <span class="noted-span" data-note="N335_0007" data-lang="ar">وَأُعْطِيتُ الشَّفَاعَةَ</span>، <span class="noted-span" data-note="N335_0008" data-lang="ar">وَكَانَ النَّبِيُّ يُبْعَثُ إِلَى قَوْمِهِ خَاصَّةً، وَبُعِثْتُ إِلَى النَّاسِ عَامَّةً</span> ‏&quot;‏‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:335">Sahih al-Bukhari 335</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 335</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;438; 3112</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;248-251</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 8 Arabic, 8 English">AR: 8 · EN: 8</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C2.00"></a>
+            <div class="chapter">
+                <div class="echapno">(2)</div>
+                <div class="englishchapter"><span class="noted-span" data-note="N336_0001" data-lang="en">Chapter: If a person does not find water or earth</span></div>
+                <div class="achapno">(2)</div>
+                <div class="arabicchapter arabic" dir="rtl"><span class="noted-span" data-note="N336_0001" data-lang="ar">باب إِذَا لَمْ يَجِدْ مَاءً وَلاَ تُرَابًا</span></div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103360" data-record-id="B07_C02_H0336">
+                <a name="336"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 336</div>
+                <div class="hadithTextContainers" id="htc103360">
+                    <div class="englishcontainer" id="t103360">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/5594" title="عروة بن الزبير الأسدي" class="narrator-link">ʿUrwah’s father</a> (ʿUrwah from <a href="/narrator/4049" title="عائشة بنت أبي بكر الصديق" class="narrator-link">ʿĀʾishah</a>):</div>
+                            <div class="text_details"><p><span class="matn">ʿĀʾishah said: I borrowed a necklace from Asmāʾ and it got lost. So the Messenger of Allah (ﷺ) sent a man to look for it, and he found it. Then prayer time came and they had no water, so they prayed (without wuḍūʾ). They told the Messenger of Allah (ﷺ) about that, so Allah sent down the verse of tayammum.</span> <span class="extra">Usayd ibn Ḥuḍayr said to ʿĀʾishah: “May Allah reward you with good! By Allah, nothing happened that you disliked without Allah making good in it for you and for the Muslims.”</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/3023" title="زكريا بن أبي زكريا البلخي" class="narrator-link">زَكَرِيَّاءُ بْنُ يَحْيَى</a>، قَالَ حَدَّثَنَا <a href="/narrator/5128" title="عبد الله بن نمير الهمداني" class="narrator-link">عَبْدُ اللَّهِ بْنُ نُمَيْرٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/8055" title="هشام بن عروة الأسدي" class="narrator-link">هِشَامُ بْنُ عُرْوَةَ</a>، عَنْ <a href="/narrator/5594" title="عروة بن الزبير الأسدي" class="narrator-link">أَبِيهِ</a>، عَنْ <a href="/narrator/4049" title="عائشة بنت أبي بكر الصديق" class="narrator-link">عَائِشَةَ</a>، أَنَّهَا اسْتَعَارَتْ مِنْ أَسْمَاءَ قِلاَدَةً فَهَلَكَتْ،</span> <span class="matn">فَبَعَثَ رَسُولُ اللَّهِ صلى الله عليه وسلم رَجُلاً، فَوَجَدَهَا فَأَدْرَكَتْهُمُ الصَّلاَةُ وَلَيْسَ مَعَهُمْ مَاءٌ فَصَلَّوْا، فَشَكَوْا ذَلِكَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم فَأَنْزَلَ اللَّهُ آيَةَ التَّيَمُّمِ‏.‏</span> <span class="extra">فَقَالَ أُسَيْدُ بْنُ حُضَيْرٍ لِعَائِشَةَ جَزَاكِ اللَّهُ خَيْرًا، فَوَاللَّهِ مَا نَزَلَ بِكِ أَمْرٌ تَكْرَهِينَهُ إِلاَّ جَعَلَ اللَّهُ ذَلِكِ لَكِ وَلِلْمُسْلِمِينَ فِيهِ خَيْرًا‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:336">Sahih al-Bukhari 336</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 336</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;251-252</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 0 Arabic, 0 English">AR: 0 · EN: 0</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C3.00"></a>
+            <div class="chapter">
+                <div class="echapno">(3)</div>
+                <div class="englishchapter"><span class="noted-span" data-note="N337_0001" data-lang="en">Chapter: Doing tayammum while staying at home (not traveling), if a person cannot find water and fears missing the prayer time</span></div>
+                <div class="achapno">(3)</div>
+                <div class="arabicchapter arabic" dir="rtl"><span class="noted-span" data-note="N337_0001" data-lang="ar">بَابُ التَّيَمُّمِ فِي الْحَضَرِ، إِذَا لَمْ يَجِدِ الْمَاءَ، وَخَافَ فَوْتَ الصَّلاَةِ</span></div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="discussion-row">
+                <div class="arabic discussion-ar" dir="rtl"><span class="extra">وَبِهِ قَالَ عَطَاءٌ. وَقَالَ الْحَسَنُ فِي الْمَرِيضِ عِنْدَهُ الْمَاءُ وَلاَ يَجِدُ مَنْ يُنَاوِلُهُ يَتَيَمَّمُ. وَأَقْبَلَ ابْنُ عُمَرَ مِنْ أَرْضِهِ بِالْجُرُفِ، فَحَضَرَتِ الْعَصْرُ بِمَرْبَدِ النَّعَمِ فَصَلَّى، ثُمَّ دَخَلَ الْمَدِينَةَ وَالشَّمْسُ مُرْتَفِعَةٌ فَلَمْ يُعِدْ.</span></div>
+                <div class="discussion-en"><span class="extra">ʿAṭāʾ held the same opinion. Al-Ḥasan said about a sick person who has water near him but no one to hand it to him: “He should do tayammum.” And Ibn ʿUmar came back from his land at al-Jurf; the time for ʿAṣr came at Marbad al-Naʿam, so he prayed (with tayammum). Then he entered Madīnah while the sun was still high, and he did not repeat the prayer.</span></div>
+            </div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103370" data-record-id="B07_C03_H0337">
+                <a name="337"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 337</div>
+                <div class="hadithTextContainers" id="htc103370">
+                    <div class="englishcontainer" id="t103370">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4685" title="الحارث بن الصمة الأنصاري" class="narrator-link">Abū al-Juhaym al-Anṣārī</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Prophet (ﷺ) came <span class="noted-span" data-note="N337_0002" data-lang="en">from the direction of Biʾr Jamal</span>. A man met him and greeted him (with salām). The Prophet (ﷺ) did not reply to him until he went over to a wall, wiped his face and hands (with dust), and then replied to his greeting.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/8297" title="يحيى بن بكير القرشي" class="narrator-link">يَحْيَى بْنُ بُكَيْرٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/6641" title="الليث بن سعد الفهمي" class="narrator-link">اللَّيْثُ</a>، عَنْ <a href="/narrator/2148" title="جعفر بن ربيعة القرشي" class="narrator-link">جَعْفَرِ بْنِ رَبِيعَةَ</a>، عَنِ <a href="/narrator/4506" title="عبد الرحمن بن هرمز الأعرج" class="narrator-link">الأَعْرَجِ</a>، قَالَ سَمِعْتُ <a href="/narrator/6234" title="عمير بن عبد الله الهلالي" class="narrator-link">عُمَيْرًا</a>، مَوْلَى ابْنِ عَبَّاسٍ قَالَ أَقْبَلْتُ أَنَا وَعَبْدُ اللَّهِ بْنُ يَسَارٍ، مَوْلَى مَيْمُونَةَ زَوْجِ النَّبِيِّ صلى الله عليه وسلم حَتَّى دَخَلْنَا عَلَى أَبِي جُهَيْمِ بْنِ الْحَارِثِ بْنِ الصِّمَّةِ الأَنْصَارِيِّ فَقَالَ <a href="/narrator/4685" title="الحارث بن الصمة الأنصاري" class="narrator-link">أَبُو الْجُهَيْمِ</a></span> <span class="matn">أَقْبَلَ النَّبِيُّ صلى الله عليه وسلم <span class="noted-span" data-note="N337_0002" data-lang="ar">مِنْ نَحْوِ بِئْرِ جَمَلٍ</span>، فَلَقِيَهُ رَجُلٌ فَسَلَّمَ عَلَيْهِ، فَلَمْ يَرُدَّ عَلَيْهِ النَّبِيُّ صلى الله عليه وسلم حَتَّى أَقْبَلَ عَلَى الْجِدَارِ، فَمَسَحَ بِوَجْهِهِ وَيَدَيْهِ، ثُمَّ رَدَّ عَلَيْهِ السَّلاَمَ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:337">Sahih al-Bukhari 337</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 337</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;252-253</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 1 Arabic, 1 English">AR: 1 · EN: 1</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C4.00"></a>
+            <div class="chapter">
+                <div class="echapno">(4)</div>
+                <div class="englishchapter"><span class="noted-span" data-note="N338_0001" data-lang="en">Chapter: Should a person doing tayammum blow on his hands?</span></div>
+                <div class="achapno">(4)</div>
+                <div class="arabicchapter arabic" dir="rtl"><span class="noted-span" data-note="N338_0001" data-lang="ar">بَابُ الْمُتَيَمِّمِ هَلْ يَنْفُخُ فِيهِمَا</span></div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103380" data-record-id="B07_C04_H0338">
+                <a name="338"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 338</div>
+                <div class="hadithTextContainers" id="htc103380">
+                    <div class="englishcontainer" id="t103380">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">ʿAbd al-Raḥmān ibn Abzā</a>:</div>
+                            <div class="text_details"><p><span class="matn">A man came to ʿUmar ibn al-Khaṭṭāb and said, “I became junub (in a state needing a full bath) and could not find water.” <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">ʿAmmār ibn Yāsir</a> said to ʿUmar ibn al-Khaṭṭāb, “Don’t you remember when you and I were on a trip? You did not pray, and I <span class="noted-span" data-note="N338_0002" data-lang="en">rolled in the dirt</span> and prayed. Then I told the Prophet (ﷺ), and he said, ‘<span class="noted-span" data-note="N338_0003" data-lang="en">It would have been enough for you to do like this</span>.’” Then the Prophet (ﷺ) gently hit the ground with his palms, <span class="noted-span" data-note="N338_0004" data-lang="en">blew on them</span>, and wiped his face and hands with them.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/2" title="آدم بن أبي إياس" class="narrator-link">آدَمُ</a>، قَالَ حَدَّثَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a>، حَدَّثَنَا <a href="/narrator/1372" title="الحكم بن عتيبة الكندي" class="narrator-link">الْحَكَمُ</a>، عَنْ <a href="/narrator/2837" title="ذر بن عبد الله المرهبي" class="narrator-link">ذَرٍّ</a>، عَنْ <a href="/narrator/3353" title="سعيد بن عبد الرحمن الخزاعي" class="narrator-link">سَعِيدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبْزَى</a>، عَنْ <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">أَبِيهِ</a>، قَالَ</span> <span class="matn">جَاءَ رَجُلٌ إِلَى عُمَرَ بْنِ الْخَطَّابِ فَقَالَ إِنِّي أَجْنَبْتُ فَلَمْ أُصِبِ الْمَاءَ‏.‏ فَقَالَ <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">عَمَّارُ بْنُ يَاسِرٍ</a> لِعُمَرَ بْنِ الْخَطَّابِ أَمَا تَذْكُرُ أَنَّا كُنَّا فِي سَفَرٍ أَنَا وَأَنْتَ فَأَمَّا أَنْتَ فَلَمْ تُصَلِّ، وَأَمَّا أَنَا <span class="noted-span" data-note="N338_0002" data-lang="ar">فَتَمَعَّكْتُ</span> فَصَلَّيْتُ، فَذَكَرْتُ لِلنَّبِيِّ صلى الله عليه وسلم فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏&quot;‏ <span class="noted-span" data-note="N338_0003" data-lang="ar">إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا</span> ‏&quot;‏‏.‏ فَضَرَبَ النَّبِيُّ صلى الله عليه وسلم بِكَفَّيْهِ الأَرْضَ، <span class="noted-span" data-note="N338_0004" data-lang="ar">وَنَفَخَ فِيهِمَا</span> ثُمَّ مَسَحَ بِهِمَا وَجْهَهُ وَكَفَّيْهِ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:338">Sahih al-Bukhari 338</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 338</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;339; 340; 341; 342; 343; 345; 346; 347</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;253-254</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 3 Arabic, 3 English">AR: 3 · EN: 3</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C5.00"></a>
+            <div class="chapter">
+                <div class="echapno">(5)</div>
+                <div class="englishchapter"><span class="noted-span" data-note="N339_0001" data-lang="en">Chapter: Tayammum is for the face and hands</span></div>
+                <div class="achapno">(5)</div>
+                <div class="arabicchapter arabic" dir="rtl"><span class="noted-span" data-note="N339_0001" data-lang="ar">بَابُ التَّيَمُّمُ لِلْوَجْهِ وَالْكَفَّيْنِ</span></div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103390" data-record-id="B07_C05_H0339">
+                <a name="339"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 339</div>
+                <div class="hadithTextContainers" id="htc103390">
+                    <div class="englishcontainer" id="t103390">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/3353" title="سعيد بن عبد الرحمن الخزاعي" class="narrator-link">Saʿīd ibn ʿAbd al-Raḥmān ibn Abzā</a> from <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">his father</a>:</div>
+                            <div class="text_details"><p><span class="matn"><a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">ʿAmmār</a> said the same as above. And Shuʿbah hit the ground with his hands, brought them close to his mouth (to blow off the dust), and wiped his face and hands.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/2291" title="الحجاج بن المنهال الأنماطي" class="narrator-link">حَجَّاجٌ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a>، أَخْبَرَنِي <a href="/narrator/1372" title="الحكم بن عتيبة الكندي" class="narrator-link">الْحَكَمُ</a>، عَنْ <a href="/narrator/2837" title="ذر بن عبد الله المرهبي" class="narrator-link">ذَرٍّ</a>، عَنْ <a href="/narrator/3353" title="سعيد بن عبد الرحمن الخزاعي" class="narrator-link">سَعِيدِ بْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبْزَى</a>، عَنْ <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">أَبِيهِ</a>، قَالَ <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">عَمَّارٌ</a> بِهَذَا،</span> <span class="matn">وَضَرَبَ شُعْبَةُ بِيَدَيْهِ الأَرْضَ، ثُمَّ أَدْنَاهُمَا مِنْ فِيهِ، ثُمَّ مَسَحَ وَجْهَهُ وَكَفَّيْهِ‏.‏</span> <span class="sanad">وَقَالَ <a href="/narrator/1716" title="النضر بن شميل المازني" class="narrator-link">النَّضْرُ</a> أَخْبَرَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a> عَنِ <a href="/narrator/1372" title="الحكم بن عتيبة الكندي" class="narrator-link">الْحَكَمِ</a> قَالَ سَمِعْتُ <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">ذَرًّا</a> يَقُولُ عَنِ <a href="/narrator/3353" title="سعيد بن عبد الرحمن الخزاعي" class="narrator-link">ابْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبْزَى</a> قَالَ <a href="/narrator/1372" title="الحكم بن عتيبة الكندي" class="narrator-link">الْحَكَمُ</a> وَقَدْ سَمِعْتُهُ مِنِ <a href="/narrator/3353" title="سعيد بن عبد الرحمن الخزاعي" class="narrator-link">ابْنِ عَبْدِ الرَّحْمَنِ</a> عَنْ <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">أَبِيهِ</a> قَالَ قَالَ <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">عَمَّارٌ</a>‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:339">Sahih al-Bukhari 339</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 339</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;254</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 0 Arabic, 0 English">AR: 0 · EN: 0</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103400" data-record-id="B07_C05_H0340">
+                <a name="340"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 340</div>
+                <div class="hadithTextContainers" id="htc103400">
+                    <div class="englishcontainer" id="t103400">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">ʿAbd al-Raḥmān ibn Abzā</a>:</div>
+                            <div class="text_details"><p><span class="matn">He was with ʿUmar when <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">ʿAmmār</a> said to him, “We were in a small army group and became junub.” And he said, “He blew lightly (with a puff of air) into them (his hands).”</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/3579" title="سليمان بن حرب الواشحي" class="narrator-link">سُلَيْمَانُ بْنُ حَرْبٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a>، عَنِ <a href="/narrator/1372" title="الحكم بن عتيبة الكندي" class="narrator-link">الْحَكَمِ</a>، عَنْ <a href="/narrator/2837" title="ذر بن عبد الله المرهبي" class="narrator-link">ذَرٍّ</a>، عَنِ <a href="/narrator/3353" title="سعيد بن عبد الرحمن الخزاعي" class="narrator-link">ابْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبْزَى</a>، عَنْ <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">أَبِيهِ</a>، أَنَّهُ شَهِدَ عُمَرَ وَقَالَ لَهُ <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">عَمَّارٌ</a> كُنَّا فِي سَرِيَّةٍ فَأَجْنَبْنَا، وَقَالَ</span> <span class="matn">تَفَلَ فِيهِمَا‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:340">Sahih al-Bukhari 340</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 340</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;254</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 0 Arabic, 0 English">AR: 0 · EN: 0</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103410" data-record-id="B07_C05_H0341">
+                <a name="341"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 341</div>
+                <div class="hadithTextContainers" id="htc103410">
+                    <div class="englishcontainer" id="t103410">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">ʿAbd al-Raḥmān ibn Abzā</a>:</div>
+                            <div class="text_details"><p><span class="matn"><a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">ʿAmmār</a> said to ʿUmar: “I rolled in the dust, then I came to the Prophet (ﷺ), and he said, ‘<span class="noted-span" data-note="N341_0001" data-lang="en">The face and the two hands are enough for you</span>.’”</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/7248" title="محمد بن كثير العبدي" class="narrator-link">مُحَمَّدُ بْنُ كَثِيرٍ</a>، أَخْبَرَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a>، عَنِ <a href="/narrator/1372" title="الحكم بن عتيبة الكندي" class="narrator-link">الْحَكَمِ</a>، عَنْ <a href="/narrator/2837" title="ذر بن عبد الله المرهبي" class="narrator-link">ذَرٍّ</a>، عَنِ <a href="/narrator/3353" title="سعيد بن عبد الرحمن الخزاعي" class="narrator-link">ابْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبْزَى</a>، عَنْ <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">عَبْدِ الرَّحْمَنِ</a>، قَالَ قَالَ <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">عَمَّارٌ</a> لِعُمَرَ تَمَعَّكْتُ فَأَتَيْتُ النَّبِيَّ صلى الله عليه وسلم فَقَالَ ‏&quot;‏</span> <span class="matn"><span class="noted-span" data-note="N341_0001" data-lang="ar">يَكْفِيكَ الْوَجْهُ وَالْكَفَّانِ</span> ‏&quot;‏‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:341">Sahih al-Bukhari 341</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 341</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;255</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 1 Arabic, 1 English">AR: 1 · EN: 1</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103420" data-record-id="B07_C05_H0342">
+                <a name="342"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 342</div>
+                <div class="hadithTextContainers" id="htc103420">
+                    <div class="englishcontainer" id="t103420">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">ʿAmmār</a>:</div>
+                            <div class="text_details"><p><span class="matn">The same hadith as above.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/7455" title="مسلم بن إبراهيم الفراهيدي" class="narrator-link">مُسْلِمٌ</a>، حَدَّثَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a>، عَنِ <a href="/narrator/1372" title="الحكم بن عتيبة الكندي" class="narrator-link">الْحَكَمِ</a>، عَنْ <a href="/narrator/2837" title="ذر بن عبد الله المرهبي" class="narrator-link">ذَرٍّ</a>، عَنِ <a href="/narrator/3353" title="سعيد بن عبد الرحمن الخزاعي" class="narrator-link">ابْنِ عَبْدِ الرَّحْمَنِ</a>، عَنْ <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">عَبْدِ الرَّحْمَنِ</a>، قَالَ شَهِدْتُ عُمَرَ فَقَالَ لَهُ <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">عَمَّارٌ</a>‏.‏ وَسَاقَ الْحَدِيثَ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:342">Sahih al-Bukhari 342</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 342</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;255</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 0 Arabic, 0 English">AR: 0 · EN: 0</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103430" data-record-id="B07_C05_H0343">
+                <a name="343"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 343</div>
+                <div class="hadithTextContainers" id="htc103430">
+                    <div class="englishcontainer" id="t103430">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">ʿAmmār</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Prophet (ﷺ) hit the ground with his hand, then wiped his face and hands.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/6879" title="محمد بن بشار العبدي" class="narrator-link">مُحَمَّدُ بْنُ بَشَّارٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/6904" title="محمد بن جعفر الهذلي" class="narrator-link">غُنْدَرٌ</a>، حَدَّثَنَا <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةُ</a>، عَنِ <a href="/narrator/1372" title="الحكم بن عتيبة الكندي" class="narrator-link">الْحَكَمِ</a>، عَنْ <a href="/narrator/2837" title="ذر بن عبد الله المرهبي" class="narrator-link">ذَرٍّ</a>، عَنِ <a href="/narrator/3353" title="سعيد بن عبد الرحمن الخزاعي" class="narrator-link">ابْنِ عَبْدِ الرَّحْمَنِ بْنِ أَبْزَى</a>، عَنْ <a href="/narrator/4261" title="عبد الرحمن بن أبزى الخزاعي" class="narrator-link">أَبِيهِ</a>، قَالَ قَالَ <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">عَمَّارٌ</a></span> <span class="matn">فَضَرَبَ النَّبِيُّ صلى الله عليه وسلم بِيَدِهِ الأَرْضَ، فَمَسَحَ وَجْهَهُ وَكَفَّيْهِ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:343">Sahih al-Bukhari 343</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 343</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;255</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 0 Arabic, 0 English">AR: 0 · EN: 0</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C6.00"></a>
+            <div class="chapter">
+                <div class="echapno">(6)</div>
+                <div class="englishchapter"><span class="noted-span" data-note="N344_0001" data-lang="en">Chapter: Clean earth is the Muslim’s ablution; it is enough for him instead of water</span></div>
+                <div class="achapno">(6)</div>
+                <div class="arabicchapter arabic" dir="rtl"><span class="noted-span" data-note="N344_0001" data-lang="ar">بَابُ الصَّعِيدُ الطَّيِّبُ وَضُوءُ الْمُسْلِمِ، يَكْفِيهِ مِنَ الْمَاءِ</span></div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="discussion-row">
+                <div class="arabic discussion-ar" dir="rtl"><span class="extra"><span class="noted-span" data-note="N344_0002" data-lang="ar">وَقَالَ الْحَسَنُ يُجْزِئُهُ التَّيَمُّمُ مَا لَمْ يُحْدِثْ. وَأَمَّ ابْنُ عَبَّاسٍ وَهُوَ مُتَيَمِّمٌ. وَقَالَ يَحْيَى بْنُ سَعِيدٍ لاَ بَأْسَ بِالصَّلاَةِ عَلَى السَّبَخَةِ وَالتَّيَمُّمِ بِهَا.</span></span></div>
+                <div class="discussion-en"><span class="extra"><span class="noted-span" data-note="N344_0002" data-lang="en">Al-Ḥasan said: “Tayammum is enough for him as long as he does not break it (do ḥadath).” Ibn ʿAbbās led the prayer while in a state of tayammum. Yaḥyā ibn Saʿīd said: “There is no harm in praying on salty barren land (sabakhah) and doing tayammum with it.”</span></span></div>
+            </div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103440" data-record-id="B07_C06_H0344">
+                <a name="344"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 344</div>
+                <div class="hadithTextContainers" id="htc103440">
+                    <div class="englishcontainer" id="t103440">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/6036" title="عمران بن حصين الأزدي" class="narrator-link">ʿImrān</a>:</div>
+                            <div class="text_details"><p><span class="matn">Once we were traveling with the Prophet (ﷺ). We <span class="noted-span" data-note="N344_0003" data-lang="en">traveled through the night</span> until the very end of the night, when we <span class="noted-span" data-note="N344_0004" data-lang="en">stopped for a deep sleep</span>—and no sleep is sweeter for a traveler than that. Only the heat of the sun woke us up. <span class="noted-span" data-note="N344_0005" data-lang="en">The first one to wake up was so-and-so</span>, then so-and-so, then so-and-so (Abū Rajāʾ named them, but ʿAwf forgot their names), and the fourth was ʿUmar ibn al-Khaṭṭāb. Whenever the Prophet (ﷺ) slept, no one would wake him until he woke up by himself, <span class="noted-span" data-note="N344_0006" data-lang="en">because we did not know what might happen to him (from revelation) in his sleep</span>. When ʿUmar woke up and saw what had happened to the people—and <span class="noted-span" data-note="N344_0007" data-lang="en">he was a firm, strong-voiced man</span>—he said “Allāhu Akbar” loudly and kept raising his voice with takbīr until the Prophet (ﷺ) woke up from his voice. When he woke up, they told him about <span class="noted-span" data-note="N344_0008" data-lang="en">what had happened to them</span>. He said, “<span class="noted-span" data-note="N344_0009" data-lang="en">There is no harm</span>. <span class="noted-span" data-note="N344_0010" data-lang="en">Let’s move on</span>.” So he rode a short distance, then stopped, asked for water for wuḍūʾ, and did wuḍūʾ. <span class="noted-span" data-note="N344_0011" data-lang="en">The call to prayer was made</span>, and <span class="noted-span" data-note="N344_0012" data-lang="en">he led the people in prayer</span>. When he finished praying, he saw a man sitting alone who had not prayed with the group. He asked, “What stopped you from praying with the people?” The man replied, “<span class="noted-span" data-note="N344_0013" data-lang="en">I became junub (needing a full bath) and there is no water</span>.” The Prophet (ﷺ) said, “Use clean earth (ṣaʿīd), for it is enough for you.” Then the Prophet (ﷺ) moved on, and the people complained to him of thirst. So he stopped and called someone (Abū Rajāʾ named him, but ʿAwf forgot) and called ʿAlī, and said: “Go and <span class="noted-span" data-note="N344_0014" data-lang="en">look for water</span>.” They went and met a woman on her camel <span class="noted-span" data-note="N344_0015" data-lang="en">between two large water bags</span>. They asked her, “Where is the water?” She said, “I was at the water yesterday at this time, and our men are staying behind.” They said, “Come with us then.” She asked, “Where to?” They said, “To the Messenger of Allah (ﷺ).” She said, “The one they call <span class="noted-span" data-note="N344_0016" data-lang="en">the Ṣābiʾ</span>?” They said, “<span class="noted-span" data-note="N344_0017" data-lang="en">He is the one you mean</span>, so come along.” They brought her to the Prophet (ﷺ) and told him what happened. <span class="noted-span" data-note="N344_0018" data-lang="en">They helped her get down from her camel</span>. The Prophet (ﷺ) asked for a bowl, <span class="noted-span" data-note="N344_0019" data-lang="en">poured</span> water into it from the tops of the two bags, <span class="noted-span" data-note="N344_0020" data-lang="en">tied up</span> their tops, and <span class="noted-span" data-note="N344_0021" data-lang="en">opened the bottom spouts</span>. Then it was announced to the people: “<span class="noted-span" data-note="N344_0022" data-lang="en">Give water (to your animals) and take water to drink</span>!” So everyone drank and watered their animals. Last of all, the Prophet (ﷺ) gave a bowl of water to the man who was junub and said, “Go and pour it over yourself.” She stood watching what they were doing with her water. By Allah, when they stopped, it looked even fuller than when they started! The Prophet (ﷺ) said, “<span class="noted-span" data-note="N344_0023" data-lang="en">Gather some food for her</span>.” So they gathered dates, flour, and sawīq (parched barley meal) until they had a good amount of food, wrapped it in a cloth, helped her back onto her camel, and placed the cloth in front of her. He said to her, “<span class="noted-span" data-note="N344_0024" data-lang="en">You know we did not take anything away from your water; rather, it is Allah who gave us water to drink</span>.” When she got back late to her family, they asked, “What delayed you?” She said, “Something amazing! Two men met me and took me to the one called the Ṣābiʾ, and he did such-and-such. By Allah, he is either the greatest magician between this and this” —and <span class="noted-span" data-note="N344_0025" data-lang="en">she pointed with her two fingers</span>, her middle finger and index finger, raising them toward the sky (meaning between heaven and earth)—“or he is truly the Messenger of Allah!” After that, the Muslims would raid the pagans around her, but they never harmed her tribe. One day <span class="noted-span" data-note="N344_0026" data-lang="en">she said to her people, “I really think these people are leaving you alone on purpose</span>. Would you like to enter Islam?” They obeyed her, and they all became Muslims.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/7426" title="مسدد بن مسرهد الأسدي" class="narrator-link">مُسَدَّدٌ</a>، قَالَ حَدَّثَنِي <a href="/narrator/8271" title="يحيى بن سعيد القطان" class="narrator-link">يَحْيَى بْنُ سَعِيدٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/6256" title="عوف بن أبي جميلة الأعرابي" class="narrator-link">عَوْفٌ</a>، قَالَ حَدَّثَنَا <a href="/narrator/6033" title="عمران بن ملحان العطاردي" class="narrator-link">أَبُو رَجَاءٍ</a>، عَنْ <a href="/narrator/6036" title="عمران بن حصين الأزدي" class="narrator-link">عِمْرَانَ</a>، قَالَ</span> <span class="matn">كُنَّا فِي سَفَرٍ مَعَ النَّبِيِّ صلى الله عليه وسلم وَإِنَّا <span class="noted-span" data-note="N344_0003" data-lang="ar">أَسْرَيْنَا</span>، حَتَّى كُنَّا فِي آخِرِ اللَّيْلِ، <span class="noted-span" data-note="N344_0004" data-lang="ar">وَقَعْنَا وَقْعَةً</span> وَلاَ وَقْعَةَ أَحْلَى عِنْدَ الْمُسَافِرِ مِنْهَا، فَمَا أَيْقَظَنَا إِلاَّ حَرُّ الشَّمْسِ، <span class="noted-span" data-note="N344_0005" data-lang="ar">وَكَانَ أَوَّلَ مَنِ اسْتَيْقَظَ فُلاَنٌ</span> ثُمَّ فُلاَنٌ ثُمَّ فُلاَنٌ ـ يُسَمِّيهِمْ أَبُو رَجَاءٍ فَنَسِيَ عَوْفٌ ـ ثُمَّ عُمَرُ بْنُ الْخَطَّابِ الرَّابِعُ، وَكَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا نَامَ لَمْ يُوقَظْ حَتَّى يَكُونَ هُوَ يَسْتَيْقِظُ، <span class="noted-span" data-note="N344_0006" data-lang="ar">لأَنَّا لاَ نَدْرِي مَا يَحْدُثُ لَهُ فِي نَوْمِهِ</span>، فَلَمَّا اسْتَيْقَظَ عُمَرُ، وَرَأَى مَا أَصَابَ النَّاسَ، <span class="noted-span" data-note="N344_0007" data-lang="ar">وَكَانَ رَجُلاً جَلِيدًا</span>، فَكَبَّرَ وَرَفَعَ صَوْتَهُ بِالتَّكْبِيرِ، فَمَا زَالَ يُكَبِّرُ وَيَرْفَعُ صَوْتَهُ بِالتَّكْبِيرِ حَتَّى اسْتَيْقَظَ لِصَوْتِهِ النَّبِيُّ صلى الله عليه وسلم فَلَمَّا اسْتَيْقَظَ شَكَوْا إِلَيْهِ <span class="noted-span" data-note="N344_0008" data-lang="ar">الَّذِي أَصَابَهُمْ</span> قَالَ ‏&quot;‏ <span class="noted-span" data-note="N344_0009" data-lang="ar">لاَ ضَيْرَ</span> ـ أَوْ لاَ يَضِيرُ ـ <span class="noted-span" data-note="N344_0010" data-lang="ar">ارْتَحِلُوا</span> ‏&quot;‏‏.‏ فَارْتَحَلَ فَسَارَ غَيْرَ بَعِيدٍ ثُمَّ نَزَلَ، فَدَعَا بِالْوَضُوءِ، فَتَوَضَّأَ <span class="noted-span" data-note="N344_0011" data-lang="ar">وَنُودِيَ بِالصَّلاَةِ</span> <span class="noted-span" data-note="N344_0012" data-lang="ar">فَصَلَّى بِالنَّاسِ</span>، فَلَمَّا انْفَتَلَ مِنْ صَلاَتِهِ إِذَا هُوَ بِرَجُلٍ مُعْتَزِلٍ لَمْ يُصَلِّ مَعَ الْقَوْمِ قَالَ ‏&quot;‏ مَا مَنَعَكَ يَا فُلاَنُ أَنْ تُصَلِّيَ مَعَ الْقَوْمِ ‏&quot;‏‏.‏ قَالَ <span class="noted-span" data-note="N344_0013" data-lang="ar">أَصَابَتْنِي جَنَابَةٌ وَلاَ مَاءَ</span>‏.‏ قَالَ ‏&quot;‏ عَلَيْكَ بِالصَّعِيدِ، فَإِنَّهُ يَكْفِيكَ ‏&quot;‏‏.‏ ثُمَّ سَارَ النَّبِيُّ صلى الله عليه وسلم فَاشْتَكَى إِلَيْهِ النَّاسُ مِنَ الْعَطَشِ فَنَزَلَ، فَدَعَا فُلاَنًا ـ كَانَ يُسَمِّيهِ أَبُو رَجَاءٍ نَسِيَهُ عَوْفٌ ـ وَدَعَا عَلِيًّا فَقَالَ ‏&quot;‏ اذْهَبَا <span class="noted-span" data-note="N344_0014" data-lang="ar">فَابْتَغِيَا الْمَاءَ</span> ‏&quot;‏‏.‏ فَانْطَلَقَا فَتَلَقَّيَا امْرَأَةً <span class="noted-span" data-note="N344_0015" data-lang="ar">بَيْنَ مَزَادَتَيْنِ</span> ـ أَوْ سَطِيحَتَيْنِ ـ مِنْ مَاءٍ عَلَى بَعِيرٍ لَهَا، فَقَالاَ لَهَا أَيْنَ الْمَاءُ قَالَتْ عَهْدِي بِالْمَاءِ أَمْسِ هَذِهِ السَّاعَةَ، وَنَفَرُنَا خُلُوفًا‏.‏ قَالاَ لَهَا انْطَلِقِي إِذًا‏.‏ قَالَتْ إِلَى أَيْنَ قَالاَ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم‏.‏ قَالَتِ الَّذِي يُقَالُ لَهُ <span class="noted-span" data-note="N344_0016" data-lang="ar">الصَّابِئُ</span> قَالاَ <span class="noted-span" data-note="N344_0017" data-lang="ar">هُوَ الَّذِي تَعْنِينَ</span> فَانْطَلِقِي‏.‏ فَجَاءَا بِهَا إِلَى النَّبِيِّ صلى الله عليه وسلم وَحَدَّثَاهُ الْحَدِيثَ قَالَ <span class="noted-span" data-note="N344_0018" data-lang="ar">فَاسْتَنْزَلُوهَا عَنْ بَعِيرِهَا</span> وَدَعَا النَّبِيُّ صلى الله عليه وسلم بِإِنَاءٍ، <span class="noted-span" data-note="N344_0019" data-lang="ar">فَفَرَّغَ</span> فِيهِ مِنْ أَفْوَاهِ الْمَزَادَتَيْنِ ـ أَوِ السَّطِيحَتَيْنِ ـ <span class="noted-span" data-note="N344_0020" data-lang="ar">وَأَوْكَأَ</span> أَفْوَاهَهُمَا، <span class="noted-span" data-note="N344_0021" data-lang="ar">وَأَطْلَقَ الْعَزَالِيَ</span>، وَنُودِيَ فِي النَّاسِ <span class="noted-span" data-note="N344_0022" data-lang="ar">اسْقُوا وَاسْتَقُوا</span>‏.‏ فَسَقَى مَنْ شَاءَ، وَاسْتَقَى مَنْ شَاءَ، وَكَانَ آخِرَ ذَاكَ أَنْ أَعْطَى الَّذِي أَصَابَتْهُ الْجَنَابَةُ إِنَاءً مِنْ مَاءٍ قَالَ ‏&quot;‏ اذْهَبْ، فَأَفْرِغْهُ عَلَيْكَ ‏&quot;‏‏.‏ وَهْىَ قَائِمَةٌ تَنْظُرُ إِلَى مَا يُفْعَلُ بِمَائِهَا، وَايْمُ اللَّهِ لَقَدْ أُقْلِعَ عَنْهَا، وَإِنَّهُ لَيُخَيَّلُ إِلَيْنَا أَنَّهَا أَشَدُّ مِلأَةً مِنْهَا حِينَ ابْتَدَأَ فِيهَا، فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏&quot;‏ <span class="noted-span" data-note="N344_0023" data-lang="ar">اجْمَعُوا لَهَا</span> ‏&quot;‏‏.‏ فَجَمَعُوا لَهَا مِنْ بَيْنِ عَجْوَةٍ وَدَقِيقَةٍ وَسَوِيقَةٍ، حَتَّى جَمَعُوا لَهَا طَعَامًا، فَجَعَلُوهَا فِي ثَوْبٍ، وَحَمَلُوهَا عَلَى بَعِيرِهَا، وَوَضَعُوا الثَّوْبَ بَيْنَ يَدَيْهَا قَالَ لَهَا ‏&quot;‏ <span class="noted-span" data-note="N344_0024" data-lang="ar">تَعْلَمِينَ مَا رَزِئْنَا مِنْ مَائِكِ شَيْئًا، وَلَكِنَّ اللَّهَ هُوَ الَّذِي أَسْقَانَا</span> ‏&quot;‏‏.‏ فَأَتَتْ أَهْلَهَا، وَقَدِ احْتَبَسَتْ عَنْهُمْ قَالُوا مَا حَبَسَكِ يَا فُلاَنَةُ قَالَتِ الْعَجَبُ، لَقِيَنِي رَجُلاَنِ فَذَهَبَا بِي إِلَى هَذَا الَّذِي يُقَالُ لَهُ الصَّابِئُ، فَفَعَلَ كَذَا وَكَذَا، فَوَاللَّهِ إِنَّهُ لأَسْحَرُ النَّاسِ مِنْ بَيْنِ هَذِهِ وَهَذِهِ‏.‏ <span class="noted-span" data-note="N344_0025" data-lang="ar">وَقَالَتْ بِإِصْبَعَيْهَا</span> الْوُسْطَى وَالسَّبَّابَةِ، فَرَفَعَتْهُمَا إِلَى السَّمَاءِ ـ تَعْنِي السَّمَاءَ وَالأَرْضَ ـ أَوْ إِنَّهُ لَرَسُولُ اللَّهِ حَقًّا، فَكَانَ الْمُسْلِمُونَ بَعْدَ ذَلِكَ يُغِيرُونَ عَلَى مَنْ حَوْلَهَا مِنَ الْمُشْرِكِينَ، وَلاَ يُصِيبُونَ الصِّرْمَ الَّذِي هِيَ مِنْهُ، <span class="noted-span" data-note="N344_0026" data-lang="ar">فَقَالَتْ يَوْمًا لِقَوْمِهَا مَا أُرَى أَنَّ هَؤُلاَءِ الْقَوْمَ يَدَعُونَكُمْ عَمْدًا</span>، فَهَلْ لَكُمْ فِي الإِسْلاَمِ فَأَطَاعُوهَا فَدَخَلُوا فِي الإِسْلاَمِ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:344">Sahih al-Bukhari 344</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 344</td></tr>
+                        <tr><td><b>Aṭrāf (parallel refs)</b></td><td>&nbsp;:&nbsp;348; 3571</td></tr>
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;256-260</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 24 Arabic, 24 English">AR: 24 · EN: 24</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C7.00"></a>
+            <div class="chapter">
+                <div class="echapno">(7)</div>
+                <div class="englishchapter"><span class="noted-span" data-note="N345_0001" data-lang="en">Chapter: If a junub person fears sickness, death, or thirst, he may do tayammum</span></div>
+                <div class="achapno">(7)</div>
+                <div class="arabicchapter arabic" dir="rtl"><span class="noted-span" data-note="N345_0001" data-lang="ar">بَابُ إِذَا خَافَ الْجُنُبُ عَلَى نَفْسِهِ الْمَرَضَ أَوِ الْمَوْتَ أَوْ خَافَ الْعَطَشَ، تَيَمَّمَ</span></div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="discussion-row">
+                <div class="arabic discussion-ar" dir="rtl"><span class="extra">وَيُذْكَرُ أَنَّ عَمْرَو بْنَ الْعَاصِ أَجْنَبَ فِي لَيْلَةٍ بَارِدَةٍ فَتَيَمَّمَ وَتَلاَ: {وَلاَ تَقْتُلُوا أَنْفُسَكُمْ إِنَّ اللَّهَ كَانَ بِكُمْ رَحِيمًا} [النساء: 29] فَذَكَرَ لِلنَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ <span class="noted-span" data-note="N345_0002" data-lang="ar">فَلَمْ يُعَنِّفْ</span>.</span></div>
+                <div class="discussion-en"><span class="extra">It is mentioned that ʿAmr ibn al-ʿĀṣ became junub on a cold night, so he did tayammum and recited: {And do not kill yourselves [or one another]. Indeed, Allah is to you ever Merciful.} [al-Nisāʾ: 29]. When he mentioned it to the Prophet (ﷺ), <span class="noted-span" data-note="N345_0002" data-lang="en">he did not scold him</span>.</span></div>
+            </div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103450" data-record-id="B07_C07_H0345">
+                <a name="345"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 345</div>
+                <div class="hadithTextContainers" id="htc103450">
+                    <div class="englishcontainer" id="t103450">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/3825" title="شقيق بن سلمة الأسدي" class="narrator-link">Abū Wāʾil</a>:</div>
+                            <div class="text_details"><p><span class="matn"><a href="/narrator/5021" title="عبد الله بن قيس الأشعري" class="narrator-link">Abū Mūsā</a> said to ʿAbd Allāh ibn Masʿūd, “If someone cannot find water, should he not pray?” ʿAbd Allāh replied, “If I allowed them to do that, then whenever one of them felt cold, he would <span class="noted-span" data-note="N345_0003" data-lang="en">do like this</span>”—meaning he would do tayammum and pray. Abū Mūsā said: I asked, “What about what ʿAmmār said to ʿUmar?” He replied, “I did not see ʿUmar satisfied with ʿAmmār’s statement.”</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/1873" title="بشر بن خالد العسكري" class="narrator-link">بِشْرُ بْنُ خَالِدٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/6904" title="محمد بن جعفر الهذلي" class="narrator-link">مُحَمَّدٌ ـ هُوَ غُنْدَرٌ</a> ـ عَنْ <a href="/narrator/3795" title="شعبة بن الحجاج العتكي" class="narrator-link">شُعْبَةَ</a>، عَنْ <a href="/narrator/3629" title="سليمان بن مهران الأعمش" class="narrator-link">سُلَيْمَانَ</a>، عَنْ <a href="/narrator/3825" title="شقيق بن سلمة الأسدي" class="narrator-link">أَبِي وَائِلٍ</a>، قَالَ قَالَ <a href="/narrator/5021" title="عبد الله بن قيس الأشعري" class="narrator-link">أَبُو مُوسَى</a> لِعَبْدِ اللَّهِ بْنِ مَسْعُودٍ</span> <span class="matn">إِذَا لَمْ يَجِدِ الْمَاءَ لاَ يُصَلِّي‏.‏ قَالَ عَبْدُ اللَّهِ لَوْ رَخَّصْتُ لَهُمْ فِي هَذَا، كَانَ إِذَا وَجَدَ أَحَدُهُمُ الْبَرْدَ <span class="noted-span" data-note="N345_0003" data-lang="ar">قَالَ هَكَذَا</span> ـ يَعْنِي تَيَمَّمَ وَصَلَّى ـ</span> <span class="sanad">قَالَ قُلْتُ فَأَيْنَ قَوْلُ عَمَّارٍ لِعُمَرَ قَالَ إِنِّي لَمْ أَرَ عُمَرَ قَنِعَ بِقَوْلِ عَمَّارٍ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:345">Sahih al-Bukhari 345</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 345</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;260</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 1 Arabic, 1 English">AR: 1 · EN: 1</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103460" data-record-id="B07_C07_H0346">
+                <a name="346"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 346</div>
+                <div class="hadithTextContainers" id="htc103460">
+                    <div class="englishcontainer" id="t103460">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/3825" title="شقيق بن سلمة الأسدي" class="narrator-link">Shaqīq ibn Salamah</a>:</div>
+                            <div class="text_details"><p><span class="matn">I was with ʿAbd Allāh and <a href="/narrator/5021" title="عبد الله بن قيس الأشعري" class="narrator-link">Abū Mūsā</a>. Abū Mūsā asked him, “O Abū ʿAbd al-Raḥmān, what should a man do if he becomes junub and cannot find water?” ʿAbd Allāh said, “He should not pray until he finds water.” Abū Mūsā said, “What do you do with ʿAmmār’s statement, when the Prophet (ﷺ) told him, ‘It would have been enough for you’?” He said, “Don’t you see that ʿUmar was not satisfied with that?” Abū Mūsā said, “<span class="noted-span" data-note="N346_0001" data-lang="en">Then leave ʿAmmār’s statement aside</span>—what do you do with this verse?” ʿAbd Allāh did not know what to say, and said, “If we allowed them this, then whenever the water got cold for one of them, he would leave it and do tayammum.” I asked Shaqīq, “Did ʿAbd Allāh only dislike it because of this?” He said, “Yes.”</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/5938" title="عمر بن حفص النخعي" class="narrator-link">عُمَرُ بْنُ حَفْصٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/2448" title="حفص بن غياث النخعي" class="narrator-link">أَبِي</a> قَالَ، حَدَّثَنَا <a href="/narrator/3629" title="سليمان بن مهران الأعمش" class="narrator-link">الأَعْمَشُ</a>، قَالَ سَمِعْتُ <a href="/narrator/3825" title="شقيق بن سلمة الأسدي" class="narrator-link">شَقِيقَ بْنَ سَلَمَةَ</a>، قَالَ كُنْتُ عِنْدَ عَبْدِ اللَّهِ وَأَبِي مُوسَى فَقَالَ لَهُ <a href="/narrator/5021" title="عبد الله بن قيس الأشعري" class="narrator-link">أَبُو مُوسَى</a></span> <span class="matn">أَرَأَيْتَ يَا أَبَا عَبْدِ الرَّحْمَنِ إِذَا أَجْنَبَ فَلَمْ يَجِدْ مَاءً كَيْفَ يَصْنَعُ فَقَالَ عَبْدُ اللَّهِ لاَ يُصَلِّي حَتَّى يَجِدَ الْمَاءَ‏.‏ فَقَالَ أَبُو مُوسَى فَكَيْفَ تَصْنَعُ بِقَوْلِ عَمَّارٍ حِينَ قَالَ لَهُ النَّبِيُّ صلى الله عليه وسلم ‏&quot;‏ كَانَ يَكْفِيكَ ‏&quot;‏ قَالَ أَلَمْ تَرَ عُمَرَ لَمْ يَقْنَعْ بِذَلِكَ‏.‏ فَقَالَ أَبُو مُوسَى <span class="noted-span" data-note="N346_0001" data-lang="ar">فَدَعْنَا مِنْ قَوْلِ عَمَّارٍ</span>، كَيْفَ تَصْنَعُ بِهَذِهِ الآيَةِ فَمَا دَرَى عَبْدُ اللَّهِ مَا يَقُولُ فَقَالَ إِنَّا لَوْ رَخَّصْنَا لَهُمْ فِي هَذَا لأَوْشَكَ إِذَا بَرَدَ عَلَى أَحَدِهِمُ الْمَاءُ أَنْ يَدَعَهُ وَيَتَيَمَّمَ‏.‏ فَقُلْتُ لِشَقِيقٍ فَإِنَّمَا كَرِهَ عَبْدُ اللَّهِ لِهَذَا قَالَ نَعَمْ‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:346">Sahih al-Bukhari 346</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 346</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;260</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 1 Arabic, 1 English">AR: 1 · EN: 1</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C8.00"></a>
+            <div class="chapter">
+                <div class="echapno">(8)</div>
+                <div class="englishchapter">Chapter: Tayammum is one strike (on the earth)</div>
+                <div class="achapno">(8)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابُ التَّيَمُّمُ ضَرْبَةٌ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103470" data-record-id="B07_C08_H0347">
+                <a name="347"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 347</div>
+                <div class="hadithTextContainers" id="htc103470">
+                    <div class="englishcontainer" id="t103470">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/3825" title="شقيق بن سلمة الأسدي" class="narrator-link">Shaqīq</a>:</div>
+                            <div class="text_details"><p><span class="matn">I was sitting with ʿAbd Allāh and <a href="/narrator/5021" title="عبد الله بن قيس الأشعري" class="narrator-link">Abū Mūsā al-Ashʿarī</a>. Abū Mūsā asked him, “If a man became junub and could not find water for a month, would he not do tayammum and pray? <span class="noted-span" data-note="N347_0001" data-lang="en">What do you do with this verse in Sūrah al-Māʾidah</span>: {and find no water, then seek clean earth}?” ʿAbd Allāh said, “If we allowed them this, then when the water got cold for them, they would do tayammum with earth.” I asked, “Did you only dislike it because of this?” He said, “Yes.” Abū Mūsā said, “Haven’t you heard what <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">ʿAmmār</a> said to ʿUmar? ‘The Messenger of Allah (ﷺ) sent me on an errand, and I became junub and could not find water, so I rolled in the dirt like an animal rolls. When I told the Prophet (ﷺ), he said: It would have been enough for you to do like this.’ So he struck the ground once with his palm, shook it off, then wiped <span class="noted-span" data-note="N347_0002" data-lang="en">the back of his right hand with his left, or the back of his left hand with his right</span>, then wiped his face with them.” ʿAbd Allāh replied, “<span class="noted-span" data-note="N347_0003" data-lang="en">Don’t you see that ʿUmar</span> was not satisfied with ʿAmmār’s statement?” And Yaʿlā added (from al-Aʿmash, from Shaqīq): He wiped his face and hands once only.</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/6995" title="محمد بن سلام البيكندي" class="narrator-link">مُحَمَّدُ بْنُ سَلاَمٍ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/6936" title="محمد بن خازم الأعمى" class="narrator-link">أَبُو مُعَاوِيَةَ</a>، عَنِ <a href="/narrator/3629" title="سليمان بن مهران الأعمش" class="narrator-link">الأَعْمَشِ</a>، عَنْ <a href="/narrator/3825" title="شقيق بن سلمة الأسدي" class="narrator-link">شَقِيقٍ</a>، قَالَ كُنْتُ جَالِسًا مَعَ عَبْدِ اللَّهِ <a href="/narrator/5021" title="عبد الله بن قيس الأشعري" class="narrator-link">وَأَبِي مُوسَى الأَشْعَرِيِّ</a> فَقَالَ لَهُ أَبُو مُوسَى</span> <span class="matn">لَوْ أَنَّ رَجُلاً أَجْنَبَ، فَلَمْ يَجِدِ الْمَاءَ شَهْرًا، أَمَا كَانَ يَتَيَمَّمُ وَيُصَلِّي <span class="noted-span" data-note="N347_0001" data-lang="ar">فَكَيْفَ تَصْنَعُونَ بِهَذِهِ الآيَةِ فِي سُورَةِ الْمَائِدَةِ</span> {فَلَمْ تَجِدُوا مَاءً فَتَيَمَّمُوا صَعِيدًا طَيِّبًا} فَقَالَ عَبْدُ اللَّهِ لَوْ رُخِّصَ لَهُمْ فِي هَذَا لأَوْشَكُوا إِذَا بَرَدَ عَلَيْهِمُ الْمَاءُ أَنْ يَتَيَمَّمُوا الصَّعِيدَ‏.‏ قُلْتُ وَإِنَّمَا كَرِهْتُمْ هَذَا لِذَا قَالَ نَعَمْ‏.‏ فَقَالَ أَبُو مُوسَى أَلَمْ تَسْمَعْ قَوْلَ <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">عَمَّارٍ</a> لِعُمَرَ بَعَثَنِي رَسُولُ اللَّهِ صلى الله عليه وسلم فِي حَاجَةٍ فَأَجْنَبْتُ، فَلَمْ أَجِدِ الْمَاءَ، فَتَمَرَّغْتُ فِي الصَّعِيدِ كَمَا تَمَرَّغُ الدَّابَّةُ، فَذَكَرْتُ ذَلِكَ لِلنَّبِيِّ صلى الله عليه وسلم فَقَالَ ‏&quot;‏ إِنَّمَا كَانَ يَكْفِيكَ أَنْ تَصْنَعَ هَكَذَا ‏&quot;‏‏.‏ فَضَرَبَ بِكَفِّهِ ضَرْبَةً عَلَى الأَرْضِ ثُمَّ نَفَضَهَا، ثُمَّ مَسَحَ بِهَا <span class="noted-span" data-note="N347_0002" data-lang="ar">ظَهْرَ كَفِّهِ بِشِمَالِهِ، أَوْ ظَهْرَ شِمَالِهِ بِكَفِّهِ</span>، ثُمَّ مَسَحَ بِهِمَا وَجْهَهُ</span> <span class="sanad">فَقَالَ عَبْدُ اللَّهِ <span class="noted-span" data-note="N347_0003" data-lang="ar">أَفَلَمْ تَرَ عُمَرَ</span> لَمْ يَقْنَعْ بِقَوْلِ عَمَّارٍ وَزَادَ <a href="/narrator/8549" title="يعلى بن عبيد الطناقسي" class="narrator-link">يَعْلَى</a> عَنِ <a href="/narrator/3629" title="سليمان بن مهران الأعمش" class="narrator-link">الأَعْمَشِ</a> عَنْ <a href="/narrator/3825" title="شقيق بن سلمة الأسدي" class="narrator-link">شَقِيقٍ</a> كُنْتُ مَعَ عَبْدِ اللَّهِ وَأَبِي مُوسَى فَقَالَ <a href="/narrator/5021" title="عبد الله بن قيس الأشعري" class="narrator-link">أَبُو مُوسَى</a> أَلَمْ تَسْمَعْ قَوْلَ <a href="/narrator/5860" title="عمار بن ياسر العنسي" class="narrator-link">عَمَّارٍ</a> لِعُمَرَ إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم بَعَثَنِي أَنَا وَأَنْتَ فَأَجْنَبْتُ فَتَمَعَّكْتُ بِالصَّعِيدِ، فَأَتَيْنَا رَسُولَ اللَّهِ صلى الله عليه وسلم فَأَخْبَرْنَاهُ فَقَالَ ‏&quot;‏ إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا ‏&quot;‏‏.‏ وَمَسَحَ وَجْهَهُ وَكَفَّيْهِ وَاحِدَةً‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:347">Sahih al-Bukhari 347</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 347</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;261</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 3 Arabic, 3 English">AR: 3 · EN: 3</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+
+            <a name="C9.00"></a>
+            <div class="chapter">
+                <div class="echapno">(9)</div>
+                <div class="englishchapter">Chapter</div>
+                <div class="achapno">(9)</div>
+                <div class="arabicchapter arabic" dir="rtl">بَابٌ</div>
+                <div class="clear"></div>
+            </div>
+            
+            
+            <div class="clear"></div>
+            
+
+            <div class="actualHadithContainer hadith_container_bukhari" id="h103480" data-record-id="B07_C09_H0348">
+                <a name="348"></a>
+                <div class="hadith_reference_sticky">Sahih al-Bukhari 348</div>
+                <div class="hadithTextContainers" id="htc103480">
+                    <div class="englishcontainer" id="t103480">
+                        <div class="english_hadith_full">
+                            <div class="hadith_narrated">Narrated <a href="/narrator/6036" title="عمران بن حصين الأزدي" class="narrator-link">ʿImrān ibn Ḥuṣayn al-Khuzāʿī</a>:</div>
+                            <div class="text_details"><p><span class="matn">The Messenger of Allah (ﷺ) saw a man sitting alone who had not prayed with the group. He said, “O so-and-so, what stopped you from praying with the people?” He said, “O Messenger of Allah, I became junub and there is no water.” He said, “Use clean earth (ṣaʿīd), for it is enough for you.”</span></p></div>
+                            <div class="clear"></div>
+                        </div>
+                    </div>
+                    <div class="arabic_hadith_full arabic" dir="rtl"><span class="sanad">حَدَّثَنَا <a href="/narrator/4943" title="عبد الله بن عثمان العتكي" class="narrator-link">عَبْدَانُ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/4716" title="عبد الله بن المبارك الحنظلي" class="narrator-link">عَبْدُ اللَّهِ</a>، قَالَ أَخْبَرَنَا <a href="/narrator/6256" title="عوف بن أبي جميلة الأعرابي" class="narrator-link">عَوْفٌ</a>، عَنْ <a href="/narrator/6033" title="عمران بن ملحان العطاردي" class="narrator-link">أَبِي رَجَاءٍ</a>، قَالَ حَدَّثَنَا <a href="/narrator/6036" title="عمران بن حصين الأزدي" class="narrator-link">عِمْرَانُ بْنُ حُصَيْنٍ الْخُزَاعِيُّ</a>، أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم رَأَى رَجُلاً مُعْتَزِلاً لَمْ يُصَلِّ فِي الْقَوْمِ فَقَالَ ‏&quot;‏ يَا فُلاَنُ مَا مَنَعَكَ أَنْ تُصَلِّيَ فِي الْقَوْمِ ‏&quot;‏‏.‏ فَقَالَ يَا رَسُولَ اللَّهِ، أَصَابَتْنِي جَنَابَةٌ وَلاَ مَاءَ‏.‏ قَالَ ‏&quot;‏</span> <span class="matn">عَلَيْكَ بِالصَّعِيدِ فَإِنَّهُ يَكْفِيكَ ‏&quot;‏‏.‏</span></div>
+                </div>
+                <div class="clear"></div>
+                <div class="bottomItems">
+                    <table class="hadith_reference" cellspacing="0" cellpadding="0">
+                        <tr><td><b>Reference</b></td><td>&nbsp;:&nbsp;<a href="/bukhari:348">Sahih al-Bukhari 348</a></td></tr>
+                        <tr><td>In-book reference</td><td>&nbsp;:&nbsp;Book 7, Hadith 348</td></tr>
+                        
+                        <tr><td><b>Itḥāf al-Qārī page</b></td><td>&nbsp;:&nbsp;261</td></tr>
+                    </table>
+                    <div class="hadith_permalink">
+                        <span class="note_count_badge" title="Balanced notes: 0 Arabic, 0 English">AR: 0 · EN: 0</span>
+                    </div>
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div class="clear"></div>
+            
+    </div>
+  </div>
+
+  <div id="noteTooltip" role="tooltip"></div>
+
+  <script>
+    const NOTES_DATA = {"N334_0001": {"comment_id": "N334_0001", "hadith_id": "B07_K01", "lemma_ar": "كِتَابُ التَّيَمُّمِ", "lemma_en": "The Book of Tayammum", "commentary_ar": "قوله (باب التيمم (1)) والتيمم في اللغة القصد وفي الشرع القصد إلى الصعيد لمسح الوجه واليدين بنية استباحة الصلاة ونحوها واختلف في التيمم هو عزيمة أو رخصة؟ وفصل بعضهم فقال: هو لعدم الماء عزيمة، وللعذر رخصة. [حاشية (1): رواية الباب كتاب التيمم واليونينية توافق الشرح.]", "commentary_en": "In Arabic, tayammum means “intending” or “aiming for something.” In Islamic law, it means intending to use clean earth to wipe the face and hands with the intention of making oneself ready for prayer and similar acts of worship. Scholars differed on whether tayammum is an original rule (ʿazīmah) or an exception/concession (rukhṣah). Some gave a detailed answer, saying: when there is no water at all, it is an original rule (ʿazīmah); when it is done because of another excuse (like sickness), it is a concession (rukhṣah). [Footnote (1): The narration of the chapter reads “Kitāb al-Tayammum” (The Book of Tayammum), and the Yūnīniyyah agrees with the commentary.]", "page_num": "246"}, "N334_0002": {"comment_id": "N334_0002", "hadith_id": "B07_C01_T01", "lemma_ar": "فَلَمْ تَجِدُوا", "lemma_en": "and find no", "commentary_ar": "قوله (فلم تجدوا) قلت ظهر لي أن البخاري أراد أن يبين أن المراد بالآية المبهمة في قول عائشة في حديث الباب «فأنزل الله آية التيمم» أنها آية المائدة.", "commentary_en": "Ibn Ḥajar said: It appears to me that al-Bukhārī wanted to clarify that the unspecified verse mentioned in ʿĀʾishah’s words in this chapter’s hadith (“so Allah sent down the verse of tayammum”) is the verse in Sūrah al-Māʾidah.", "page_num": "246"}, "N334_0003": {"comment_id": "N334_0003", "hadith_id": "B07_C01_H0334", "lemma_ar": "فِي بَعْضِ أَسْفَارِهِ", "lemma_en": "on one of his trips", "commentary_ar": "قوله (في بعض أسفاره) قال ابن عبدالبر في التمهيد يقال إنه كان غزاة بني المصطلق، وجزم بذلك في «الاستذكار» وسبقه إلى ذلك ابن سعد وابن حبان وفيها وقعت قصة الإفك لعائشة.", "commentary_en": "Ibn ʿAbd al-Barr said in al-Tamhīd: It is said that this was the expedition of Banū al-Muṣṭaliq, and he stated that with certainty in al-Istidhkār. Ibn Saʿd and Ibn Ḥibbān said the same before him. It was during this same journey that the story of the slander (al-ifk) against ʿĀʾishah took place.", "page_num": "246"}, "N334_0004": {"comment_id": "N334_0004", "hadith_id": "B07_C01_H0334", "lemma_ar": "عَلَى الْتِمَاسِهِ", "lemma_en": "to look for it", "commentary_ar": "قوله (على التماسه) أي لأجل طلبه.", "commentary_en": "That means: in order to search for it.", "page_num": "246"}, "N334_0005": {"comment_id": "N334_0005", "hadith_id": "B07_C01_H0334", "lemma_ar": "وَلَيْسُوا عَلَى مَاءٍ", "lemma_en": "even though they were not near any water", "commentary_ar": "قوله (وليسوا على ماء، وليس معهم ماء) واستدل بذلك على جواز الإقامة في المكان الذي لا ماء فيه، وكذا سلوك الطريق التي لا ماء فيها، وفيه نظر لأن المدينة كانت قريبة منهم وهم على قصد دخولها، ويحتمل أن يكون لم يعلم بعدم الماء مع الركب وإن كان قد علم بأن المكان لا ماء فيه، ويحتمل أن يكون قوله ليس معهم ماء أي للوضوء، وأما ما يحتاجون إليه للشرب فيحتمل أن يكون معهم، والأول محتمل لجواز إرسال المطر أو نبع الماء من بين أصابعه كما وقع في مواطن أخرى. وفيه اعتناء الإمام بحفظ حقوق المسلمين وإن قلت، فقد نقل ابن بطال أنه روي أن ثمن العقد المذكور كان اثني عشر درهما، ويلتحق بتحصيل الضائع الإقامة للحوق المنقطع ودفن الميت ونحو ذلك من مصالح الرعية، وفيه إشارة إلى ترك إضاعة المال. [حاشية (2): قدم قوله وليسوا على ماء وليس معهم ماء على قوله فأتى الناس إلى أبي بكر.]", "commentary_en": "Scholars used this to argue that it is allowed to stay in a place without water and to travel on a road without water. However, this is open to discussion because Madīnah was close to them and they were intending to enter it. It is also possible that the Prophet (ﷺ) did not know the travelers had no water with them, even though he knew the place itself had no water. Another possibility is that “they had no water with them” means water for wuḍūʾ, while they might still have had water for drinking. And the first view is still possible because Allah could send rain or cause water to spring from between the Prophet’s fingers, as happened on other occasions. The hadith also shows the leader’s care for protecting the rights and property of the Muslims, even if small: Ibn Baṭṭāl narrated that the price of that necklace was twelve dirhams. Similar to stopping to find a lost item is stopping to wait for someone who fell behind, to bury the dead, and other needs of the people. It also points to avoiding wasting money. [Footnote (2): In the commentary, the phrase “and they were not at water and had no water with them” was placed before “so the people went to Abū Bakr.”]", "page_num": "246-247"}, "N334_0006": {"comment_id": "N334_0006", "hadith_id": "B07_C01_H0334", "lemma_ar": "فَأَتَى النَّاسُ إِلَى أَبِي بَكْرٍ", "lemma_en": "So the people went to Abū Bakr", "commentary_ar": "قوله (فأتى الناس إلى أبي بكر) فيه شكوى المرأة إلى أبيها وإن كان لها زوج، وكأنهم إنما شكوا إلى أبي بكر لكون النبي صلى الله عليه وسلم كان نائما وكانوا لا يوقظونه، وفيه نسبة الفعل إلى من كان سببا فيه لقولهم: صنعت وأقامت، وفيه جواز دخول الرجل على ابنته وإن كان زوجها عندها إذا علم رضاه بذلك ولم يكن حالة مباشرة.", "commentary_en": "This shows that people may complain about a woman to her father even if she is married. It seems they complained to Abū Bakr because the Prophet (ﷺ) was sleeping and they did not want to wake him. It also shows that an action can be attributed to the person who caused it, since they said “what she has done” and “she made [them] stay.” And it shows a man is allowed to enter upon his daughter even when her husband is with her, as long as he knows the husband is fine with it and they are not being intimate.", "page_num": "247"}, "N334_0007": {"comment_id": "N334_0007", "hadith_id": "B07_C01_H0334", "lemma_ar": "يَطْعُنُنِي", "lemma_en": "poking me", "commentary_ar": "قوله (يطعنني) فيه تأديب الرجل ابنته ولو كانت مزوجة كبيرة خارجة عن بيته، ويلحق بذلك تأديب من له تأديبه ولو لم يأذن له الإمام.", "commentary_en": "This shows a father may discipline his daughter even if she is grown up, married, and living outside his home. Related to this is disciplining anyone under one’s authority to discipline, even without specific permission from the ruler.", "page_num": "247"}, "N334_0008": {"comment_id": "N334_0008", "hadith_id": "B07_C01_H0334", "lemma_ar": "فَلاَ يَمْنَعُنِي مِنَ التَّحَرُّكِ", "lemma_en": "Nothing stopped me from moving", "commentary_ar": "قوله (فلا يمنعني من التحرك) فيه استحباب الصبر لمن ناله ما يوجب الحركة أو يحصل به تشويش لنائم، وكذا لمصل أو قارئ أو مشتغل بعلم أو ذكر.", "commentary_en": "This shows it is good to be patient when something happens that makes you want to move, so you do not disturb someone who is sleeping—and the same applies to disturbing someone who is praying, reading the Qurʾān, studying knowledge, or remembering Allah.", "page_num": "247"}, "N334_0009": {"comment_id": "N334_0009", "hadith_id": "B07_C01_H0334", "lemma_ar": "فَقَامَ رَسُولُ اللَّهِ صلى الله عليه وسلم حِينَ أَصْبَحَ", "lemma_en": "The Messenger of Allah (ﷺ) woke up in the morning", "commentary_ar": "قوله (فقام (1) حين أصبح) واستدل به على الرخصة في ترك التهجد في السفر إن ثبت أن التهجد كان واجبا عليه، وعلى أن طلب الماء لا يجب إلا بعد دخول الوقت، وعلى أن الوضوء كان واجبا عليهم قبل نزول آية الوضوء ولهذا استعظموا نزولهم على غير ماء ووقع من أبي بكر في حق عائشة ما وقع. قال ابن عبدالبر: معلوم عند جميع أهل المغازي أنه لم يصل منذ افترضت الصلاة إلا بوضوء، ولا يدفع ذلك إلا جاهل أو معاند. قال: وفي قوله في هذا الحديث «آية التيمم» إشارة إلى أن الذي طرأ إليهم من العلم حينئذ حكم التيمم لا حكم الوضوء، قال: والحكمة في نزول آية الوضوء مع تقدم العمل به ليكون فرضه متلوا بالتنزيل. وقال غيره: يحتمل أن يكون أول آية الوضوء نزل قديما فعلموا به الوضوء، ثم نزل بقيتها وهو ذكر التيمم في هذه القصة. [حاشية (1): رواية الباب واليونينية: فقام رسول الله صلى الله عليه وسلم حين أصبح.]", "commentary_en": "Scholars used this as proof that it is allowed to skip the night prayer (tahajjud) while traveling (if it was indeed obligatory upon the Prophet ﷺ), that looking for water is only required once prayer time starts, and that wuḍūʾ was already obligatory upon them before the verse of wuḍūʾ was revealed—which is why they were so worried about stopping without water and why Abū Bakr scolded ʿĀʾishah the way he did. Ibn ʿAbd al-Barr said: It is well known among all historians of the Prophet’s expeditions that he never prayed since prayer became obligatory except with wuḍūʾ, and only an ignorant or stubborn person would deny that. He added: The phrase “the verse of tayammum” in this hadith indicates that what was newly revealed to them at that moment was the ruling of tayammum, not wuḍūʾ. The wisdom in revealing the verse of wuḍūʾ even though they were already practicing it was so that its obligation would be recited as revealed scripture. Others said: It is possible that the first part of the verse of wuḍūʾ was revealed earlier so they learned wuḍūʾ from it, and then the rest of it—mentioning tayammum—was revealed in this story. [Footnote (1): The narration of the chapter and the Yūnīniyyah read: “So the Messenger of Allah (ﷺ) got up when morning came.”]", "page_num": "247"}, "N334_0010": {"comment_id": "N334_0010", "hadith_id": "B07_C01_H0334", "lemma_ar": "بْنُ الْحُضَيْرِ", "lemma_en": "ibn al-Ḥuḍayr", "commentary_ar": "قوله (ابن الحضير) وهو من كبار الأنصار.", "commentary_en": "He (Usayd ibn al-Ḥuḍayr) was one of the great leaders of the Anṣār (the Helpers of Madīnah).", "page_num": "247"}, "N334_0011": {"comment_id": "N334_0011", "hadith_id": "B07_C01_H0334", "lemma_ar": "مَا هِيَ بِأَوَّلِ بَرَكَتِكُمْ", "lemma_en": "This is not the first blessing from you", "commentary_ar": "قوله (ما هي بأول بركتكم) أي بل هي مسبوقة بغيرها من البركات، والمراد بآل أبي بكر نفسه وأهله وأتباعه. وفيه دليل على فضل عائشة وأبيها وتكرار البركة منهما. وفي رواية عمرو بن الحارث «لقد بارك الله للناس فيكم» وفي تفسير إسحق البستي من طريق ابن أبي مليكة عنها أن النبي صلى الله عليه وسلم قال لها: «ما كان أعظم بركة قلادتك». وفي هذا الحديث من الفوائد غير ما تقدم جواز السفر بالنساء واتخاذهن الحلي تجملا لأزواجهن، وجواز السفر بالعارية وهو محمول على رضا صاحبها.", "commentary_en": "That means: it was already preceded by other blessings. “The family of Abū Bakr” means him, his household, and his followers. This proves the great virtue of ʿĀʾishah and her father and how often blessings came through them. In the narration of ʿAmr ibn al-Ḥārith, he said: “Allah has truly blessed the people through you.” And in the Tafsīr of Isḥāq al-Bustī through Ibn Abī Mulaykah from ʿĀʾishah, the Prophet (ﷺ) said to her: “How great was the blessing of your necklace!” Other lessons from this hadith include that it is allowed to travel with women, for women to wear jewelry to beautify themselves for their husbands, and to travel with a borrowed item (as long as the owner agrees).", "page_num": "247-248"}, "N335_0001": {"comment_id": "N335_0001", "hadith_id": "B07_C01_H0335", "lemma_ar": "مَسِيرَةَ شَهْرٍ", "lemma_en": "a month’s journey", "commentary_ar": "قوله (مسيرة شهر) مفهومه أنه لم يوجد لغيره النصر بالرعب في هذه المدة ولا في أكثر منها، أما ما دونها فلا، وإنما جعل الغاية شهرا لأنه لم يكن بين بلده وبين أحد أعدائه مسيرة أكثر منه، وهذه الخصوصية حاصلة له على الإطلاق لو كان وحده بغير عسكر، وهل هي حاصلة لأمته من بعده؟ فيه احتمال.", "commentary_en": "This means no other prophet was helped by fear for a month’s journey or longer (though less than a month could happen for others). A month was mentioned as the limit because there was no distance between his city and any of his enemies greater than that. This special honor belongs to him unconditionally, even if he were alone without an army. As for whether it also continues for his ummah after him, that is a possibility.", "page_num": "249"}, "N335_0002": {"comment_id": "N335_0002", "hadith_id": "B07_C01_H0335", "lemma_ar": "وَجُعِلَتْ لِيَ الأَرْضُ مَسْجِدًا", "lemma_en": "The earth has been made for me a place to pray", "commentary_ar": "قوله (وجعلت لي الأرض مسجدا) أي موضع سجود، لا يختص السجود منها بموضع دون غيره. قال ابن التين: قيل المراد جعلت لي الأرض مسجدا وطهورا وجعلت لغيري مسجدا ولم تجعل له طهورا، لأن عيسى كان يسيح في الأرض ويصلي حيث أدركته الصلاة. والأظهر ما قاله الخطابي وهو أن من قبله إنما أبيحت لهم الصلوات في أماكن مخصوصة كالبيع والصوامع. وهذا نص في موضع النزاع فثبتت الخصوصية.", "commentary_en": "That means a place of prostration—not limited to one spot over another. Ibn al-Tīn said: It was said the meaning is that for me the earth was made both a place of prayer and a purifier, whereas for others it was only a place of prayer and not a purifier, since ʿĪsā (Jesus) used to travel the earth and pray wherever prayer time reached him. However, the clearer view is that of al-Khaṭṭābī: those before him were only allowed to pray in special places like synagogues and monasteries. This clearly establishes the unique privilege of our Prophet (ﷺ).", "page_num": "249"}, "N335_0003": {"comment_id": "N335_0003", "hadith_id": "B07_C01_H0335", "lemma_ar": "وَطَهُورًا", "lemma_en": "something pure to clean with", "commentary_ar": "قوله (وطهورا) استدل به على أن الطهور هو المطهر لغيره، لأن الطهور لو كان المراد به الطاهر لم تثبت الخصوصية والحديث إنما سيق لإثباتها. وقد روى ابن المنذر وابن الجارود بإسناد صحيح عن أنس مرفوعا «جعلت لي كل أرض طيبة مسجدا وطهورا» ومعنى طيبة طاهرة، فلو كان معنى طهورا طاهرا للزم تحصيل الحاصل. واستدل به على أن التيمم يرفع الحدث كالماء لاشتراكهما في هذا الوصف، وفيه نظر، وعلى أن التيمم جائز بجميع أجزاء الأرض.", "commentary_en": "Scholars used this to show that ṭahūr means something that purifies other things (not just “pure” itself), because if it only meant “pure,” this special privilege would not be proved. Ibn al-Mundhir and Ibn al-Jārūd narrated with a ṣaḥīḥ chain from Anas that the Prophet (ﷺ) said: “Every pure earth has been made for me a place of prayer and a purifier (ṭahūr).” Since ṭayyibah means “pure,” if ṭahūr also only meant “pure,” that would just repeat the same word. Some also argued from this that tayammum completely removes ritual impurity just like water, though that is debated, and that tayammum is allowed with all parts of the earth.", "page_num": "249"}, "N335_0004": {"comment_id": "N335_0004", "hadith_id": "B07_C01_H0335", "lemma_ar": "فَأَيُّمَا رَجُلٍ", "lemma_en": "any man", "commentary_ar": "قوله (فأيما رجل) هذه صيغة عموم يدخل تحتها من لم يجد ماء ولا ترابا ووجد شيئا من أجزاء الأرض فإنه يتيمم به. ولا يقال هو خاص بالصلاة لأنا نقول: لفظ حديث جابر مختصر، وفي رواية أبي أمامة عند البيهقي «فأيما رجل من أمتي أتى الصلاة فلم يجد ماء وجد الأرض طهورا ومسجدا» وعند أحمد «فعنده طهوره ومسجده» وفي رواية عمرو بن شعيب «فأينما أدركتني الصلاة تمسحت وصليت». واحتج من خص التيمم بالتراب بحديث حذيفة عند مسلم بلفظ «وجعلت لنا الأرض كلها مسجدا، وجعلت تربتها لنا طهورا إذا لم نجد الماء» وهذا خاص فينبغي أن يحمل العام عليه فتختص الطهورية بالتراب، ودل الافتراق في اللفظ حيث حصل التأكيد في جعلها مسجدا دون الآخر على افتراق الحكم وإلا لعطف أحدهما على الآخر نسقا كما في حديث الباب. ومنع بعضهم الاستدلال بلفظ «التربة» على خصوصية التيمم بالتراب بأن قال: تربة كل مكان ما فيه من تراب أو غيره. وأجيب بأنه ورد في الحديث المذكور بلفظ «التراب» أخرجه ابن خزيمة وغيره. وفي حديث علي «وجعل التراب لي طهورا» أخرجه أحمد والبيهقي بإسناد حسن، ويقوي القول بأنه خاص بالتراب أن الحديث سيق لإظهار التشريف والتخصيص فلو كان جائزا بغير التراب لما اقتصر عليه.", "commentary_en": "This wording (“any man”) is general and covers anyone who cannot find water or soil but finds another part of the earth, so he can do tayammum with it. One cannot say it is only about prayer, because Jābir’s narration here is shortened. In the narration of Abū Umāmah in al-Bayhaqī, it says: “Any man from my ummah who comes to prayer and finds no water will find the earth as a purifier and a place of prayer.” In Aḥmad’s narration: “He has his purifier and his place of prayer with him.” In ʿAmr ibn Shuʿayb’s narration: “Wherever prayer time reaches me, I wipe myself and pray.” Those who limit tayammum to dust/soil (turāb) used the hadith of Ḥudhayfah in Muslim: “The entire earth has been made a place of prayer for us, and its soil (turbatuhā) has been made a purifier for us when we do not find water.” This is specific, so the general wording should be understood in light of it. Some objected by saying “turbah” means whatever is on the ground (soil or otherwise). This was answered by pointing out that the same hadith also appears with the word “turāb” (dust/soil) in Ibn Khuzaymah and others, and in ʿAlī’s hadith (“soil was made a purifier for me”) narrated by Aḥmad and al-Bayhaqī with a ḥasan chain. Since the hadith is listing special honors, it would not have mentioned soil specifically if anything else were also meant.", "page_num": "249-250"}, "N335_0005": {"comment_id": "N335_0005", "hadith_id": "B07_C01_H0335", "lemma_ar": "فَلْيُصَلِّ", "lemma_en": "should pray", "commentary_ar": "قوله (فليصل) عرف مما تقدم أن المراد ليصل بعد أن يتيمم.", "commentary_en": "From what came before, it is understood that this means: he should pray after doing tayammum.", "page_num": "250"}, "N335_0006": {"comment_id": "N335_0006", "hadith_id": "B07_C01_H0335", "lemma_ar": "وَأُحِلَّتْ لِيَ الْمَغَانِمُ", "lemma_en": "War spoils were made lawful for me", "commentary_ar": "قوله (وأحلت لي الغنائم) قال الخطابي: كان من تقدم على ضربين، منهم من لم يؤذن له في الجهاد فلم تكن لهم مغانم، ومنهم من أذن له فيه لكن كانوا إذا غنموا شيئا لم يحل لهم أن يأكلوه وجاءت نار فأحرقته. وقيل: المراد أنه خص بالتصرف في الغنيمة يصرفها كيف يشاء، والأول أصوب وهو أن من مضى لم تحل لهم الغنائم أصلا.", "commentary_en": "Al-Khaṭṭābī said: Previous nations were of two kinds—some were not permitted to fight jihād, so they had no war spoils; others were permitted to fight, but when they won spoils, they were not allowed to use or eat them, and a fire would come down from the sky and burn them up. Some said the meaning is that he (ﷺ) was given the special right to distribute the spoils however he wished, but the first explanation is more correct: war spoils were not lawful for previous nations at all.", "page_num": "250"}, "N335_0007": {"comment_id": "N335_0007", "hadith_id": "B07_C01_H0335", "lemma_ar": "وَأُعْطِيتُ الشَّفَاعَةَ", "lemma_en": "I was given the right to intercede", "commentary_ar": "قوله (وأعطيت الشفاعة) قال ابن دقيق العيد: الأقرب أن اللام فيها للعهد، والمراد الشفاعة العظمى في إراحة الناس من هول الموقف ولا خلاف في وقوعها. وكذا جزم النووي وغيره. وقيل الشفاعة التي اختص بها أنه لا يرد فيما يسأل. وقيل: الشفاعة لخروج من في قلبه مثقال ذرة من إيمان، لأن شفاعة غيره تقع فيمن في قلبه أكثر من ذلك قاله عياض. والذي يظهر لي أن هذه مرادة مع الأولى لأنه يتبعها بها كما سيأتي واضحا في حديث الشفاعة إن شاء الله تعالى في كتاب الرقاق (1). وقال البيهقي في البعث: يحتمل أن الشفاعة التي يختص بها أنه يشفع لأهل الصغائر والكبائر، وغيره إنما يشفع لأهل الصغائر دون الكبائر. ونقل عياض أن الشفاعة المختصة به شفاعة لا ترد. وقد وقع في حديث ابن عباس «وأعطيت الشفاعة فأخرتها لأمتي، فهي لمن لا يشرك بالله شيئا»، وفي حديث عمرو بن شعيب «فهي لكم ولمن شهد أن لا إله إلا الله». فالظاهر أن المراد بالشفاعة المختصة في هذا الحديث إخراج من ليس له عمل صالح إلا التوحيد، وهو مختص أيضا بالشفاعة الأولى، لكن جاء التنويه بذكر هذه لأنها غاية المطلوب من تلك لاقتضائها الراحة المستمرة. [حاشية (1): كتاب الرقاق باب / 51 ح 6565- 5 / 76.]", "commentary_en": "Ibn Daqīq al-ʿĪd said: The most likely meaning of “al-” in al-shafāʿah is the specific, well-known Great Intercession—relieving people from the terror of standing on Judgment Day—and all scholars agree on it. Al-Nawawī and others stated this with certainty. Others said the special intercession is that his request will not be turned down. Al-Qāḍī ʿIyāḍ said it is interceding to take out of the Fire anyone who has even an atom’s weight of faith in his heart, since others intercede for those with more than that. Ibn Ḥajar said: It appears to me that this is meant along with the first, because it follows it, as will be explained in the hadith of intercession in the Book of al-Riqāq (no. 6565). Al-Bayhaqī said in al-Baʿth that it may be that he intercedes for people of both minor and major sins, while others only intercede for minor sins. ʿIyāḍ also quoted that his special intercession is one that is never rejected. In Ibn ʿAbbās’s hadith, the Prophet (ﷺ) said: “I was given intercession and saved it for my ummah; it is for whoever does not associate anything with Allah.” In ʿAmr ibn Shuʿayb’s hadith: “It is for you and for whoever testifies that there is no deity worthy of worship except Allah.” Thus, it appears what is highlighted here is bringing out those who have no good deed except tawḥīd (pure monotheism), though he is also uniquely given the Great Intercession.", "page_num": "250"}, "N335_0008": {"comment_id": "N335_0008", "hadith_id": "B07_C01_H0335", "lemma_ar": "وَكَانَ النَّبِيُّ يُبْعَثُ إِلَى قَوْمِهِ خَاصَّةً، وَبُعِثْتُ إِلَى النَّاسِ عَامَّةً", "lemma_en": "Every prophet used to be sent to his own people only, but I have been sent to all people", "commentary_ar": "ظاهر الحديث يقتضي أن كل واحدة من الخمس المذكورات لم تكن لأحد قبله، وهو كذلك، ولا يعترض بأن نوحا عليه السلام كان مبعوثا إلى أهل الأرض بعد الطوفان لأنه لم يبق إلا من كان مؤمنا معه وقد كان مرسلا إليهم، لأن هذا العموم لم يكن في أصل بعثته وإنما اتفق بالحادث الذي وقع وهو انحصار الخلق في الموجودين بعد هلاك سائر الناس، وأما نبينا صلى الله عليه وسلم فعموم رسالته من أصل البعثة فثبت اختصاصه بذلك. وأما قول أهل الموقف لنوح كما صح في حديث الشفاعة «أنت أول رسول أهل الأرض» فليس المراد به عموم بعثته بل إثبات أولية إرساله. وعلى تقدير أن يكون مرادا فهو مخصوص بتنصيصه سبحانه وتعالى في عدة آيات على أن إرسال نوح كان إلى قومه ولم يذكر أنه أرسل إلى غيرهم... [حاشية الشيخ ابن باز (1): هذا الاحتمال الأخير أظهر مما قبله، لقول الله تعالى {وأوحي إلى نوح أنه لن يؤمن من قومك إلا من قد آمن} وقوله تعالى {وقال نوح رب لا تذر على الأرض من الكافرين ديارا} والله أعلم.] وأما قوله «وبعثت إلى الناس عامة» فوقع في رواية مسلم «وبعثت إلى كل أحمر وأسود» فقيل المراد بالأحمر العجم وبالأسود العرب، وقيل الأحمر الإنس والأسود الجن... وأصرح الروايات في ذلك وأشملها رواية أبي هريرة عند مسلم «وأرسلت إلى الخلق كافة». (تكميل) أول حديث أبي هريرة هذا «فضلت على الأنبياء بست» فذكر الخمس المذكورة في حديث جابر إلا الشفاعة وزاد خصلتين وهما «وأعطيت جوامع الكلم وختم بي النبيون» فتحصل منه ومن حديث جابر سبع خصال... قلت: فينتظم بهذا سبع عشرة خصلة. ويمكن أن يوجد أكثر من ذلك لمن أمعن التتبع وقد ذكر أبو سعيد النيسابوري في كتاب شرف المصطفى أن عدد الذي اختص به نبينا عن الأنبياء ستون خصلة، وفي حديث الباب من الفوائد غير ما تقدم مشروعية تعديد نعم الله وإلقاء العلم قبل السؤال وأن الأصل في الأرض الطهارة، وأن صحة الصلاة لا تختص بالمسجد المبني لذلك. وأما حديث «لا صلاة لجار المسجد إلا في المسجد» فضعيف (1). [حاشية الشيخ ابن باز (1): لكن يغني عنه ما رواه ابن ماجه وابن حبان والحاكم بإسناد حسن عن ابن عباس مرفوعا «من سمع النداء فلم يأت فلا صلاة له إلا من عذر» وما رواه مسلم في صحيحه عن أبي هريرة أن رجلا أعمى سأل النبي صلى الله عليه وسلم أن يصلي في بيته، فقال له النبي صلى الله عليه وسلم: «هل تسمع النداء بالصلاة؟» قال: نعم، قال: «فأجب» وهذا في الفرائض كما هو معلوم، أما النافلة فلا تختص بالمسجد بل هي في البيت أفضل، إلا ما دل الشرع على استثنائه، والله أعلم.]", "commentary_en": "The apparent meaning of the hadith is that none of these five things were given to anyone before him (ﷺ), and that is true. One should not object by saying Nūḥ (peace be upon him) was sent to all the people on earth after the Flood, because that only happened by circumstance (only the believers with him survived); originally he was sent only to his own people. In contrast, our Prophet (ﷺ) was sent to all of mankind from the very beginning of his mission. [Shaykh Ibn Bāz’s footnote (1): The last possibility—that at the time Nūḥ was sent, there were no other people on earth besides his own people—is clearer than the earlier ones, because Allah says: “And it was revealed to Nūḥ that, ‘No one will believe from your people except those who have already believed’” (11:36) and “And Nūḥ said, ‘My Lord, do not leave upon the earth from among the disbelievers an inhabitant’” (71:26). And Allah knows best.] As for “I was sent to all people,” Muslim’s narration says “to every red and black,” meaning either non-Arabs and Arabs, or humans and jinn. The clearest narration is Abū Hurayrah’s in Muslim: “I was sent to all creation.” (Completion / Takmīl): Abū Hurayrah’s hadith begins: “I was preferred over the prophets in six things,” mentioning five from Jābir’s hadith (without intercession) and adding two: “I was given concise, comprehensive speech (jawāmiʿ al-kalim), and the prophets were sealed (ended) with me.” Combining other authentic narrations from Ḥudhayfah, ʿAlī, Abū Hurayrah, and Ibn ʿAbbās brings the total to seventeen special traits. Abū Saʿīd al-Naysābūrī in Sharaf al-Muṣṭafā listed sixty. Additional benefits from this hadith include mentioning Allah’s blessings, teaching knowledge before being asked, that the earth is pure by default, and that prayer is not restricted to built mosques. As for the hadith “There is no prayer for the neighbor of the mosque except in the mosque,” it is weak. [Shaykh Ibn Bāz’s footnote (1): However, it is made unnecessary by the ḥasan hadith of Ibn ʿAbbās in Ibn Mājah, Ibn Ḥibbān, and al-Ḥākim: “Whoever hears the call to prayer and does not come, there is no prayer for him except with an excuse,” and the ṣaḥīḥ hadith of Abū Hurayrah in Muslim where a blind man asked the Prophet (ﷺ) to pray at home, and he asked, “Do you hear the call to prayer?” He said yes, so the Prophet said, “Then answer it.” This applies to obligatory prayers; voluntary prayers are better at home except where Sharīʿah makes an exception. And Allah knows best.]", "page_num": "248-251"}, "N336_0001": {"comment_id": "N336_0001", "hadith_id": "B07_C02_T01", "lemma_ar": "باب إِذَا لَمْ يَجِدْ مَاءً وَلاَ تُرَابًا", "lemma_en": "Chapter: If a person does not find water or earth", "commentary_ar": "قوله (باب إذا لم يجد ماء ولا ترابا) قال ابن رشيد: كأن المصنف نزل فقد شرعية التيمم منزلة فقد التراب بعد شرعية التيمم، فكأنه يقول: حكمهم في عدم المطهر الذي هو الماء خاصة كحكمنا في عدم المطهرين الماء والتراب. وبهذا تظهر مناسبة الحديث للترجمة، لأن الحديث ليس فيه أنهم فقدوا التراب، وإنما فيه أنهم فقدوا الماء فقط، ففيه دليل على وجوب الصلاة لفاقد الطهورين، ووجهه أنهم صلوا معتقدين وجوب ذلك، ولو كانت الصلاة حينئذ ممنوعة لأنكر عليهم النبي صلى الله عليه وسلم. وبهذا قال الشافعي وأحمد وجمهور المحدثين وأكثر أصحاب مالك، لكن اختلفوا في وجوب الإعادة: فالمنصوص عن الشافعي وجوبها وصححه أكثر أصحابه، واحتجوا بأنه عذر نادر فلم يسقط الإعادة. والمشهور عن أحمد وبه قال المزني وسحنون وابن المنذر: لا تجب، واحتجوا بحديث الباب لأنها لو كانت واجبة لبينها لهم النبي صلى الله عليه وسلم إذ لا يجوز تأخير البيان عن وقت الحاجة. وتعقب بأن الإعادة لا تجب على الفور فلم يتأخر البيان عن وقت الحاجة، وعلى هذا فلا بد من دليل على وجوب الإعادة. وقال مالك وأبو حنيفة في المشهور عنهما: لا يصلي، لكن قال أبو حنيفة وأصحابه: يجب عليه القضاء، وبه قال الثوري والأوزاعي. وقال مالك فيما حكاه عنه المدنيون: لا يجب عليه القضاء. وهذه الأقوال الأربعة هي المشهورة في المسألة. وحكى النووي في شرح المهذب عن القديم: تستحب الصلاة وتجب الإعادة، وبهذا تصير الأقوال خمسة.", "commentary_en": "Ibn Rushayd said: It is as if al-Bukhārī treated the time before tayammum was legislated as similar to not having soil after tayammum was legislated. So their ruling when they lacked the only purifier (water) is like our ruling when we lack both purifiers (water and soil). This explains why the hadith fits the chapter title, because the hadith does not say they lacked soil—only water. It proves that someone who lacks both water and soil must still pray, because the Companions prayed believing it was required, and if it had been forbidden, the Prophet (ﷺ) would have corrected them. This is the view of al-Shāfiʿī, Aḥmad, the majority of hadith scholars, and most of Mālik’s followers. However, they differed on whether the prayer must be repeated later: al-Shāfiʿī’s stated view (supported by most of his followers) is that it must be repeated, because lacking both is a rare excuse. The famous view of Aḥmad—and also al-Muzanī, Saḥnūn, and Ibn al-Mundhir—is that it does not need to be repeated, because if it did, the Prophet (ﷺ) would have told them immediately. Mālik and Abū Ḥanīfah held in their well-known views that the person should not pray at that time; Abū Ḥanīfah (along with al-Thawrī and al-Awzāʿī) said he must make it up later, while Mālik (as reported by the scholars of Madīnah) said he does not have to make it up. These are the four famous opinions. Al-Nawawī also mentioned a fifth (from al-Shāfiʿī’s earlier view): it is recommended to pray then, and obligatory to repeat it later.", "page_num": "251-252"}, "N337_0001": {"comment_id": "N337_0001", "hadith_id": "B07_C03_T01", "lemma_ar": "بَابُ التَّيَمُّمِ فِي الْحَضَرِ، إِذَا لَمْ يَجِدِ الْمَاءَ، وَخَافَ فَوْتَ الصَّلاَةِ", "lemma_en": "Chapter: Doing tayammum while staying at home (not traveling), if a person cannot find water and fears missing the prayer time", "commentary_ar": "قوله (باب التيمم في الحضر إذا لم يجد الماء وخاف فوت الصلاة) جعله مقيدا بشرطين: خوف خروج الوقت وفقد الماء، ويلتحق بفقده عدم القدرة عليه. والجرف موضع ظاهر المدينة كانوا يعسكرون به إذا أرادوا الغزو، والمربد هو من المدينة على ميل، وهذا يدل على أن ابن عمر كان يرى جواز التيمم للحاضر، لأن مثل هذا لا يسمى سفرا، وبهذا يناسب الترجمة... وقد اختلف السلف في أصل المسألة: فذهب مالك إلى عدم وجوب الإعادة على من تيمم في الحضر، ووجهه ابن بطال بأن التيمم إنما ورد في المسافر والمريض لإدراك وقت الصلاة فيلتحق بهما الحاضر إذا لم يقدر على الماء قياسا. وقال الشافعي: تجب عليه الإعادة لندور ذلك. وعن أبي يوسف وزفر: لا يصلي إلى أن يجد الماء ولو خرج الوقت.", "commentary_en": "Al-Bukhārī tied this to two conditions: fearing the prayer time will run out, and not having water (which includes not being able to use it). Al-Jurf was a place outside Madīnah where they used to camp before going on expeditions, and al-Marbid was one mile from Madīnah. This shows that Ibn ʿUmar considered tayammum allowed for a resident (not traveling), because such a short distance is not called travel. Early scholars differed on this issue: Mālik held that someone who does tayammum while at home does not have to repeat the prayer; Ibn Baṭṭāl explained that tayammum was given to the traveler and the sick person so they could catch the prayer time, so a resident who cannot access water is the same by analogy. Al-Shāfiʿī said he must repeat the prayer because this is rare. And Abū Yūsuf and Zufar held that he should wait to pray until he finds water, even if the prayer time passes.", "page_num": "252-253"}, "N337_0002": {"comment_id": "N337_0002", "hadith_id": "B07_C03_H0337", "lemma_ar": "مِنْ نَحْوِ بِئْرِ جَمَلٍ", "lemma_en": "from the direction of Biʾr Jamal", "commentary_ar": "قوله (من نحو بئر جمل) أي من جهة الموضع الذي يعرف بذاك، وهو معروف بالمدينة. وهذا الحديث محمول على أنه كان عادما للماء حال التيمم. قلت: وهو مقتضى صنيع البخاري، لكن تعقب استدلاله به على جواز التيمم في الحضر بأنه ورد على سبب، وهو إرادة ذكر الله لأن لفظ السلام من أسمائه وما أريد به استباحة الصلاة. وأجيب بأنه لما تيمم في الحضر لرد السلام مع جوازه بدون الطهارة، فمن خشي فوت الصلاة في الحضر جاز له التيمم بطريق الأولى لعدم جواز الصلاة بغير طهارة مع القدرة. وقيل يحتمل أنه لم يرد بذلك التيمم رفع الحدث ولا استباحة محظور، وإنما أراد التشبه بالمتطهرين كما يشرع الإمساك في رمضان لمن يباح له الفطر، أو أراد تخفيف الحدث بالتيمم كما يشرع تخفيف حدث الجنب بالوضوء كما تقدم. واستدل به ابن بطال على عدم اشتراط التراب قال: لأنه معلوم أنه لم يعلق بيده من الجدار تراب. ونوقض بأنه غير معلوم بل هو محتمل، وقد سبق من رواية الشافعي ما يدل على أنه لم يكن على الجدار تراب ولهذا احتاج إلى حته بالعصا.", "commentary_en": "That means from the direction of the place known by that name, which is well known in Madīnah. This hadith is understood to mean that the Prophet (ﷺ) had no water with him at the time. Some questioned using this as proof for tayammum while at home because he did it just to mention Allah’s name (al-Salām is one of His names), not to pray. This was answered by saying: if he did tayammum at home just to return a greeting—which is allowed even without purity—then someone who fears missing prayer time at home is even more deserving of doing tayammum! Others suggested he just wanted to imitate a person in a state of purity, or to lighten the state of impurity. Ibn Baṭṭāl used this hadith to argue that soil/dust is not required for tayammum because “it is known no dust stuck to his hand from the wall.” Others refuted this by saying it is not known for sure; in fact, al-Shāfiʿī’s narration indicates there was no dust on the surface of the wall, so he had to scratch it with a stick to get dust.", "page_num": "253"}, "N338_0001": {"comment_id": "N338_0001", "hadith_id": "B07_C04_T01", "lemma_ar": "بَابُ الْمُتَيَمِّمِ هَلْ يَنْفُخُ فِيهِمَا", "lemma_en": "Chapter: Should a person doing tayammum blow on his hands?", "commentary_ar": "قوله (باب المتيمم هل ينفخ فيهما) أي في يديه. إنما ترجم بلفظ الاستفهام لينبه على أن فيه احتمالا كعادته لأن النفخ يحتمل أن يكون لشيء علق بيده خشي أن يصيب وجهه الكريم، أو علق بيده من التراب شيء له كثرة فأراد تخفيفه لئلا يبقى له أثر في وجهه، ويحتمل أن يكون لبيان التشريع، ومن ثم تمسك به من أجاز التيمم بغير التراب زاعما أن نفخه يدل على أن المشترط في التيمم الضرب من غير زيادة على ذلك، فلما كان هذا الفعل محتملا لما ذكر أورده بلفظ الاستفهام ليعرف الناظر أن للبحث فيه مجالا.", "commentary_en": "That means: should he blow into his hands? Al-Bukhārī phrased the chapter title as a question (as is his habit) to show there is more than one possibility: the Prophet (ﷺ) may have blown because something stuck to his hand that he did not want on his face, or because there was too much dust and he wanted to lighten it so it would not leave marks on his face, or to show that blowing is part of the sunnah of tayammum. Because all these are possible, he framed it as a question to show there is room for scholarly discussion.", "page_num": "253-254"}, "N338_0002": {"comment_id": "N338_0002", "hadith_id": "B07_C04_H0338", "lemma_ar": "فَتَمَعَّكْتُ", "lemma_en": "rolled in the dirt", "commentary_ar": "قوله (فتمعكت) أي فتمرغت، وكأن عمارا استعمل القياس في هذه المسألة لأنه لما رأى أن التيمم إذا وقع بدل الوضوء وقع على هيئة الوضوء رأى أن التيمم عن الغسل يقع على هيئة الغسل. ويستفاد من هذا الحديث وقوع اجتهاد الصحابة في زمن النبي صلى الله عليه وسلم، وأن المجتهد لا لوم عليه إذا بذل وسعه وإن لم يصب الحق وأنه إذا عمل بالاجتهاد لا تجب عليه الإعادة، وفي تركه أمر عمر أيضا بقضائها متمسك لمن قال إن فاقد الطهورين لا يصلي ولا قضاء عليه كما تقدم.", "commentary_en": "That means “I rolled around in the dust.” It seems ʿAmmār used analogy (qiyās) here: since tayammum in place of wuḍūʾ copies the shape of wuḍūʾ, he thought tayammum in place of ghusl (a full bath) should copy ghusl. This hadith teaches us that the Companions did ijtihād (independent reasoning) during the Prophet’s lifetime, that someone who tries his best is not blamed even if he gets it wrong, and that he does not have to repeat the prayer he did based on his ijtihād. Also, the fact that the Prophet (ﷺ) did not tell ʿUmar to make up his missed prayer is used as proof by those who say a person lacking both water and soil does not have to pray or make it up.", "page_num": "254"}, "N338_0003": {"comment_id": "N338_0003", "hadith_id": "B07_C04_H0338", "lemma_ar": "إِنَّمَا كَانَ يَكْفِيكَ هَكَذَا", "lemma_en": "It would have been enough for you to do like this", "commentary_ar": "قوله (إنما (1) كان يكفيك) فيه دليل على أن الواجب في التيمم هي الصفة المشروحة في هذا الحديث، والزيادة على ذلك لو ثبتت بالأمر دلت على النسخ ولزم قبولها، لكن إنما وردت بالفعل فتحمل على الأكمل، وهذا هو الأظهر من حيث الدليل. [حاشية (1): رواية الباب بدون 'إنما' واليونينية توافق الشرح.]", "commentary_en": "This shows that what is required in tayammum is the method described in this hadith. Doing anything more, if it had been commanded, would show abrogation, but since it only came through action, it is understood as what is more complete—and that is the stronger view in terms of evidence. [Footnote (1): The narration of the chapter omits “innamā,” and the Yūnīniyyah agrees with the commentary.]", "page_num": "254"}, "N338_0004": {"comment_id": "N338_0004", "hadith_id": "B07_C04_H0338", "lemma_ar": "وَنَفَخَ فِيهِمَا", "lemma_en": "blew on them", "commentary_ar": "قوله (ونفخ فيهما) وفيها إشارة إلى أنه كان نفخا خفيفا. واستدل بالنفخ على استحباب تخفيف التراب وعلى سقوط استحباب التكرار في التيمم لأن التكرار يستلزم عدم التخفيف، وعلى أن من غسل رأسه بدل المسح في الوضوء أجزأه أخذا من كون عمار تمرغ في التراب للتيمم وأجزأه ذلك، ومن هنا يؤخذ جواز الزيادة على الضربتين في التيمم، وسقوط إيجاب الترتيب في التيمم عن الجنابة.", "commentary_en": "This indicates it was a light puff of air. Scholars used this blowing to show that it is recommended to lighten the dust on the hands, and that repeating the wiping three times is not recommended (because that would go against lightening the dust). It also suggests that washing the head instead of wiping it in wuḍūʾ suffices, and that order is not strictly required in tayammum for major impurity (janābah).", "page_num": "254"}, "N339_0001": {"comment_id": "N339_0001", "hadith_id": "B07_C05_T01", "lemma_ar": "بَابُ التَّيَمُّمُ لِلْوَجْهِ وَالْكَفَّيْنِ", "lemma_en": "Chapter: Tayammum is for the face and hands", "commentary_ar": "قوله (باب التيمم للوجه والكفين) أي هو الواجب المجزئ، وأتى بذلك بصيغة الجزم مع شهرة الخلاف فيه لقوة دليله، فإن الأحاديث الواردة في صفة التيمم لم يصح منها سوى حديث أبي جهيم وعمار وما عداهما فضعيف أو مختلف في رفعه ووقفه والراجح عدم رفعه. فأما حديث أبي جهيم فورد بذكر اليدين مجملا، وأما حديث عمار فورد بذكر الكفين في الصحيحين وبذكر المرفقين في السنن، وفي رواية إلى نصف الذراع، وفي رواية إلى الآباط. فأما رواية المرفقين وكذا نصف الذراع ففيهما مقال، وأما رواية الآباط فقال الشافعي وغيره: إن كان ذلك وقع بأمر النبي صلى الله عليه وسلم فكل تيمم صح للنبي صلى الله عليه وسلم بعده فهو ناسخ له، وإن كان وقع بغير أمره فالحجة فيما أمر به. ومما يقوي رواية الصحيحين في الاقتصار على الوجه والكفين كون عمار كان يفتي بعد النبي صلى الله عليه وسلم بذلك، وراوي الحديث أعرف بالمراد به من غيره ولا سيما الصحابي المجتهد.", "commentary_en": "That means wiping the face and hands (up to the wrists) is what is required and enough. Al-Bukhārī stated this firmly despite the well-known scholarly disagreement because its evidence is so strong: the only ṣaḥīḥ hadiths describing how to do tayammum are those of Abū al-Juhaym and ʿAmmār. Abū al-Juhaym’s mentions “hands” generally, while ʿAmmār’s mentions “palms/hands” (al-kaffayn) in the two Ṣaḥīḥs (al-Bukhārī and Muslim). Narrations mentioning elbows or halfway up the arm have weaknesses, and regarding the narration up to the armpits, al-Shāfiʿī and others said: if that happened by the Prophet’s order, every later tayammum he did abrogated it; and if not, the proof is in what he commanded. What strengthens the narration of al-Bukhārī and Muslim is that ʿAmmār himself gave fatwā after the Prophet’s death for just the face and hands, and the narrator knows what he narrated best.", "page_num": "254-255"}, "N341_0001": {"comment_id": "N341_0001", "hadith_id": "B07_C05_H0341", "lemma_ar": "يَكْفِيكَ الْوَجْهُ وَالْكَفَّانِ", "lemma_en": "The face and the two hands are enough for you", "commentary_ar": "قوله (يكفيك الوجه والكفان) ويستفاد من هذا اللفظ أن ما زاد على الكفين ليس بفرض كما تقدم، وإليه ذهب أحمد وإسحق وابن جرير وابن المنذر وابن خزيمة، ونقله ابن الجهم وغيره عن مالك، ونقله الخطابي عن أصحاب الحديث. وقال النووي في شرح مسلم في الجواب عن هذا الحديث إن المراد به بيان صورة الضرب للتعليم، وليس المراد به بيان جميع ما يحصل به التيمم. وتعقب بأن سياق القصة يدل على أن المراد به بيان جميع ذلك، لأن ذلك هو الظاهر من قوله «إنما يكفيك». وأما ما استدل به من اشتراط بلوغ المسح إلى المرفقين من أن ذلك مشترط في الوضوء فجوابه أنه قياس في مقابلة النص، فهو فاسد الاعتبار. وقد عارضه من لم يشترط ذلك بقياس آخر وهو الإطلاق في آية السرقة، ولا حاجة لذلك مع وجود هذا النص.", "commentary_en": "This wording shows that wiping beyond the hands (wrists) is not obligatory. This is the view of Aḥmad, Isḥāq, Ibn Jarīr, Ibn al-Mundhir, Ibn Khuzaymah, one report from Mālik, and the scholars of hadith (as reported by al-Khaṭṭābī). Al-Nawawī answered in Sharḥ Muslim that this was just showing how to strike the ground, not the complete ruling of tayammum. However, scholars responded that the story clearly shows he meant the complete ruling, especially with the words “this is enough for you” (innamā yakfīka). As for those who argued tayammum must reach the elbows because wuḍūʾ does, that is an analogy (qiyās) going directly against an authentic text, so it is invalid.", "page_num": "255"}, "N344_0001": {"comment_id": "N344_0001", "hadith_id": "B07_C06_T01", "lemma_ar": "بَابُ الصَّعِيدُ الطَّيِّبُ وَضُوءُ الْمُسْلِمِ، يَكْفِيهِ مِنَ الْمَاءِ", "lemma_en": "Chapter: Clean earth is the Muslim’s ablution; it is enough for him instead of water", "commentary_ar": "قوله (باب الصعيد الطيب وضوء المسلم يكفيه من الماء) وأشار المصنف بذلك إلى أن التيمم يقوم مقام الوضوء، ولو كانت الطهارة به ضعيفة لما أم ابن عباس وهو متيمم من كان متوضئا.", "commentary_en": "Al-Bukhārī is pointing out that tayammum takes the place of wuḍūʾ. If purification by tayammum were weak, Ibn ʿAbbās would not have led people who had wuḍūʾ while he himself only had tayammum.", "page_num": "255"}, "N344_0002": {"comment_id": "N344_0002", "hadith_id": "B07_C06_D01", "lemma_ar": "وَقَالَ الْحَسَنُ يُجْزِئُهُ التَّيَمُّمُ مَا لَمْ يُحْدِثْ. وَأَمَّ ابْنُ عَبَّاسٍ وَهُوَ مُتَيَمِّمٌ. وَقَالَ يَحْيَى بْنُ سَعِيدٍ لاَ بَأْسَ بِالصَّلاَةِ عَلَى السَّبَخَةِ وَالتَّيَمُّمِ بِهَا.", "lemma_en": "Al-Ḥasan said: “Tayammum is enough for him as long as he does not break it (do ḥadath).” Ibn ʿAbbās led the prayer while in a state of tayammum. Yaḥyā ibn Saʿīd said: “There is no harm in praying on salty barren land (sabakhah) and doing tayammum with it.”", "commentary_ar": "وهذه المسألة وافق فيها البخاري الكوفيين والجمهور، وذهب بعضهم من التابعين وغيرهم إلى خلاف ذلك، وحجتهم أن التيمم طهارة ضرورية لاستباحة الصلاة قبل خروج الوقت، ولذلك أعطى النبي صلى الله عليه وسلم الذي أجنب فلم يصل الإناء من الماء ليغتسل به بعد أن قال له: «عليك بالصعيد فإنه يكفيك» لأنه وجد الماء فبطل تيممه. وفي الاستدلال بهذا على عدم جواز أكثر من فريضة بتيمم واحد نظر، وقد أبيح عند الأكثر بالتيمم الواحد النوافل مع الفريضة، إلا أن مالكا رحمه الله يشترط تقدم الفريضة. وشذ شريك القاضي فقال: لا يصلي بالتيمم الواحد أكثر من صلاة واحدة فرضا كانت أو نفلا. قال ابن المنذر: إذا صحت النوافل بالتيمم الواحد صحت الفرائض، لأن جميع ما يشترط للفرائض مشترط للنوافل إلا بدليل. وقد اعترف البيهقي بأنه ليس في المسألة حديث صحيح من الطرفين. قال: لكن صح عن ابن عمر إيجاب التيمم لكل فريضة ولا يعلم له مخالف من الصحابة، وتعقب بما رواه ابن المنذر عن ابن عباس أنه لا يجب. واحتج المصنف لعدم الوجوب بعموم قوله في حديث الباب «فإنه يكفيك» أي ما لم تحدث أو تجد الماء، وحمله الجمهور على الفريضة التي تيمم من أجلها ويصلي به ما شاء من النوافل، فإذا حضرت فريضة أخرى وجب طلب الماء، فإن لم يجد تيمم. «والسبخة» هي الأرض المالحة التي لا تكاد تنبت.", "commentary_en": "On this issue, al-Bukhārī agreed with the Kūfans and the majority of scholars (that one tayammum stays valid until broken or water is found). Some Tābiʿūn and others disagreed, saying tayammum is only an emergency purity to allow praying before time runs out, pointing out that the Prophet (ﷺ) gave the junub man water once water was found because his tayammum ended. Most scholars allow praying voluntary prayers along with one obligatory prayer using a single tayammum (though Mālik required the obligatory prayer to be first). Sharīk al-Qāḍī took an unusual view that only one prayer total—obligatory or voluntary—may be prayed. Ibn al-Mundhir said: if voluntary prayers are valid with one tayammum, obligatory prayers are too. Al-Bayhaqī acknowledged there is no ṣaḥīḥ hadith on either side, though it is authentic from Ibn ʿUmar that he required tayammum for each obligatory prayer (while Ibn al-Mundhir narrated from Ibn ʿAbbās that it is not required). Al-Bukhārī used the general phrase “for it is enough for you” to argue it is not required for each prayer. And al-sabakhah means salty land where plants barely grow.", "page_num": "255-256"}, "N344_0003": {"comment_id": "N344_0003", "hadith_id": "B07_C06_H0344", "lemma_ar": "أَسْرَيْنَا", "lemma_en": "traveled through the night", "commentary_ar": "قوله (أسرينا) قال صاحب المحكم: السرى سير عامة الليل.", "commentary_en": "The author of al-Muḥkam said: al-surā means traveling through most of the night.", "page_num": "257"}, "N344_0004": {"comment_id": "N344_0004", "hadith_id": "B07_C06_H0344", "lemma_ar": "وَقَعْنَا وَقْعَةً", "lemma_en": "stopped for a deep sleep", "commentary_ar": "قوله (وقعنا وقعة) ذكر سبب نزولهم في تلك الساعة وهو سؤال بعض القوم في ذلك، وفيه أنه قال: «أخاف أن تناموا عن الصلاة» فقال بلال: أنا أوقظهم.", "commentary_en": "In another narration, the reason they stopped at that hour was that some of the people asked to rest. The Prophet (ﷺ) said, “I fear you will oversleep and miss the prayer,” and Bilāl said, “I will wake you up.”", "page_num": "257"}, "N344_0005": {"comment_id": "N344_0005", "hadith_id": "B07_C06_H0344", "lemma_ar": "وَكَانَ أَوَّلَ مَنِ اسْتَيْقَظَ فُلاَنٌ", "lemma_en": "The first one to wake up was so-and-so", "commentary_ar": "قوله (فكان أول من استيقظ فلان) كان أول من استيقظ أبو بكر والثاني عمران راوي القصة والثالث من شارك عمران في رواية هذه القصة المعينة.", "commentary_en": "The first to wake up was Abū Bakr, the second was ʿImrān (the narrator of the story), and the third was someone who also narrated this specific story with ʿImrān.", "page_num": "257"}, "N344_0006": {"comment_id": "N344_0006", "hadith_id": "B07_C06_H0344", "lemma_ar": "لأَنَّا لاَ نَدْرِي مَا يَحْدُثُ لَهُ فِي نَوْمِهِ", "lemma_en": "because we did not know what might happen to him (from revelation) in his sleep", "commentary_ar": "قوله (لأنا لا ندري ما يحدث له) أي من الوحي، كانوا يخافون من إيقاظه قطع الوحي فلا يوقظونه لاحتمال ذلك.", "commentary_en": "That means: from revelation (waḥy). They were afraid that waking him might interrupt revelation, so they would not wake him.", "page_num": "257"}, "N344_0007": {"comment_id": "N344_0007", "hadith_id": "B07_C06_H0344", "lemma_ar": "وَكَانَ رَجُلاً جَلِيدًا", "lemma_en": "he was a firm, strong-voiced man", "commentary_ar": "قوله (وكان رجلا جليدا) هو من الجلادة بمعنى الصلابة وزاد مسلم هنا «أجوف» أي رفيع الصوت، وفي استعماله التكبير سلوك طريق الأدب والجمع بين المصلحتين، وخص التكبير لأنه أصل الدعاء إلى الصلاة.", "commentary_en": "Jalīd comes from jalādah, meaning firm and strong. Muslim adds here ajwaf, meaning having a loud, deep voice. Using takbīr (“Allāhu Akbar”) showed great manners—it woke the Prophet gently while serving both goals—and he chose takbīr because it is the foundation of the call to prayer.", "page_num": "257"}, "N344_0008": {"comment_id": "N344_0008", "hadith_id": "B07_C06_H0344", "lemma_ar": "الَّذِي أَصَابَهُمْ", "lemma_en": "what had happened to them", "commentary_ar": "قوله (الذي أصابهم) أي من نومهم عن صلاة الصبح حتى خرج وقتها.", "commentary_en": "That means: sleeping through the Fajr prayer until its time had passed.", "page_num": "257"}, "N344_0009": {"comment_id": "N344_0009", "hadith_id": "B07_C06_H0344", "lemma_ar": "لاَ ضَيْرَ", "lemma_en": "There is no harm", "commentary_ar": "قوله (لا ضير) أي لا ضرر، وفيه تأنيس لقلوب الصحابة لما عرض لهم من الأسف على فوات الصلاة في وقتها بأنهم لا حرج عليهم إذ لم يتعمدوا ذلك.", "commentary_en": "Lā ḍayr means “no harm.” This comforted the hearts of the Companions, who felt sad about missing the prayer on time, by reassuring them there was no sin on them since they did not do it on purpose.", "page_num": "257"}, "N344_0010": {"comment_id": "N344_0010", "hadith_id": "B07_C06_H0344", "lemma_ar": "ارْتَحِلُوا", "lemma_en": "Let’s move on", "commentary_ar": "قوله (ارتحلوا) بصيغة الأمر، استدل به على جواز تأخير الفائتة عن وقت ذكرها إذا لم يكن عن تغافل أو استهانة، وقد بين مسلم من رواية أبي حازم عن أبي هريرة السبب في الأمر بالارتحال من ذلك الموضع الذي ناموا فيه ولفظه «فإن هذا منزل حضرنا فيه الشيطان»، ولأبي داود من حديث ابن مسعود «تحولوا عن مكانكم الذي أصابتكم فيه الغفلة»، وفيه رد على من زعم أن العلة فيه كون ذلك كان وقت الكراهة، بل في حديث الباب أنهم لم يستيقظوا حتى وجدوا حر الشمس، وذلك لا يكون إلا بعد أن يذهب وقت الكراهة. وقد تكلم العلماء في الجمع بين حديث النوم هذا وبين قوله «إن عيني تنامان ولا ينام قلبي». قال النووي: له جوابان أحدهما: أن القلب إنما يدرك الحسيات المتعلقة به كالحدث والألم ونحوهما، ولا يدرك ما يتعلق بالعين لأنها نائمة والقلب يقظان. والثاني: أنه كان له حالان: حال كان قلبه فيه لا ينام وهو الأغلب، وحال ينام فيه قلبه وهو نادر، فصادف هذا أي قصة النوم عن الصلاة. قال: والصحيح المعتمد هو الأول والثاني ضعيف. وهو كما قال. (فائدة): يؤخذ منه أن من حصلت له غفلة في مكان عن عبادة استحب له التحول منه، ومنه أمر الناعس في سماع الخطبة يوم الجمعة بالتحول من مكانه إلى مكان آخر.", "commentary_en": "Scholars used this command (“Move on”) to show it is allowed to briefly delay making up a missed prayer if it is not done out of laziness. Muslim clarifies the reason they left that spot: “For this is a place where the devil attended us.” Abū Dāwūd has: “Move away from the place where heedlessness overcame you.” Scholars also reconciled this story with the Prophet’s saying, “My eyes sleep, but my heart does not sleep.” Al-Nawawī gave two answers: (1) the heart perceives things related to the body (like breaking wuḍūʾ or pain), not what the eyes see (like sunrise); (2) he usually did not sleep in his heart, but rarely did. Al-Nawawī said the first answer is the correct, relied-upon one, and the second is weak. (Benefit): If someone becomes heedless of worship in a spot, it is recommended to move to another spot—like telling someone who feels sleepy during the Friday sermon to change his seat.", "page_num": "258"}, "N344_0011": {"comment_id": "N344_0011", "hadith_id": "B07_C06_H0344", "lemma_ar": "وَنُودِيَ بِالصَّلاَةِ", "lemma_en": "The call to prayer was made", "commentary_ar": "قوله (ونودي بالصلاة) استدل به على الأذان للفوائت.", "commentary_en": "Scholars used this as proof for calling the adhān for missed prayers.", "page_num": "258"}, "N344_0012": {"comment_id": "N344_0012", "hadith_id": "B07_C06_H0344", "lemma_ar": "فَصَلَّى بِالنَّاسِ", "lemma_en": "he led the people in prayer", "commentary_ar": "قوله (فصلى بالناس) فيه مشروعية الجماعة في الفوائت.", "commentary_en": "This shows it is legitimate to pray missed prayers in congregation (jamāʿah).", "page_num": "258"}, "N344_0013": {"comment_id": "N344_0013", "hadith_id": "B07_C06_H0344", "lemma_ar": "أَصَابَتْنِي جَنَابَةٌ وَلاَ مَاءَ", "lemma_en": "I became junub (needing a full bath) and there is no water", "commentary_ar": "قوله (أصابتني جنابة ولا ماء) أي معي أو موجود، وهو أبلغ في إقامة عذره. وفي هذه القصة مشروعية تيمم الجنب، وفيها جواز الاجتهاد بحضرة النبي صلى الله عليه وسلم لأن سياق القصة يدل على أن التيمم كان معلوما عندهم ويحتمل أنه كان لا يعلم مشروعية التيمم أصلا فكان حكمه حكم فاقد الطهورين. ويؤخذ من هذه القصة أن للعالم إذا رأى فعلا محتملا أن يسأل عن الحال فيه ليوضح له وجه الصواب، وفيه التحريض على الصلاة في الجماعة، وأن ترك الشخص الصلاة بحضرة المصلين معيب على فاعله بغير عذر، وفيه حسن الملاطفة والرفق في الإنكار.", "commentary_en": "That means “no water with me or available,” which makes his excuse clearer. This story proves that a junub person may do tayammum, and that a scholar who sees an unclear action should ask about it to clarify what is right. It also encourages praying in congregation, shows that sitting apart from the people without an excuse is blameworthy, and demonstrates gentleness and kindness when correcting others.", "page_num": "258"}, "N344_0014": {"comment_id": "N344_0014", "hadith_id": "B07_C06_H0344", "lemma_ar": "فَابْتَغِيَا الْمَاءَ", "lemma_en": "look for water", "commentary_ar": "قوله (فابتغيا) والمراد الطلب يقال ابتغ الشيء أي تطلبه، وفيه الجري على العادة في طلب الماء وغيره دون الوقوف عند خرقها وأن التسبب في ذلك غير قادح في التوكل.", "commentary_en": "Ibtighāʾ means “searching/seeking.” This shows we should follow normal means to seek water and other needs, without waiting for a miracle, and taking practical steps does not go against trusting in Allah (tawakkul).", "page_num": "258"}, "N344_0015": {"comment_id": "N344_0015", "hadith_id": "B07_C06_H0344", "lemma_ar": "بَيْنَ مَزَادَتَيْنِ", "lemma_en": "between two large water bags", "commentary_ar": "قوله (بين مزادتين) المزادة قربة كبيرة يزاد فيها جلد من غيرها، وتسمى أيضا «السطيحة».", "commentary_en": "A mazādah is a large leather water bag reinforced with extra leather, also called a saṭīḥah.", "page_num": "258"}, "N344_0016": {"comment_id": "N344_0016", "hadith_id": "B07_C06_H0344", "lemma_ar": "الصَّابِئُ", "lemma_en": "the Ṣābiʾ", "commentary_ar": "قوله (الصابئ) من صبأ صبوءا أي خرج من دين إلى دين. [تعليق البخاري: قال أبو عبد الله: صبأ خرج من دين إلى غيره. وقال أبو العالية: الصابئين — وفي نسخة الصابئون — فرقة من أهل الكتاب يقرؤون الزبور.]", "commentary_en": "From ṣabaʾa, meaning “he left one religion for another.” [Al-Bukhārī’s note: Abū ʿAbd Allāh (al-Bukhārī) said: “Ṣabaʾa means leaving one religion for another.” Abū al-ʿĀliyah said: “The Ṣābiʾūn are a group from the People of the Book who read the Zabūr (Psalms).”]", "page_num": "257-258"}, "N344_0017": {"comment_id": "N344_0017", "hadith_id": "B07_C06_H0344", "lemma_ar": "هُوَ الَّذِي تَعْنِينَ", "lemma_en": "He is the one you mean", "commentary_ar": "قوله (هو الذي تعنين) فيه أدب حسن، ولو قالا لها «لا» لفات المقصود، أو «نعم» لم يحسن بهما إذ فيه تقرير ذلك، فتخلصا أحسن تخلص. وفيه جواز الخلوة بالأجنبية في مثل هذه الحالة عند أمن الفتنة.", "commentary_en": "This shows wonderful manners: if they had said “no,” they would have missed the goal; if they had said “yes,” it would have been inappropriate since it affirms that label. So they answered in the best way.", "page_num": "258-259"}, "N344_0018": {"comment_id": "N344_0018", "hadith_id": "B07_C06_H0344", "lemma_ar": "فَاسْتَنْزَلُوهَا عَنْ بَعِيرِهَا", "lemma_en": "They helped her get down from her camel", "commentary_ar": "قوله (فاستنزلوها عن بعيرها) قال بعض الشراح المتقدمين: إنما أخذوها واستجازوا أخذ مائها لأنها كانت كافرة حربية، وعلى تقدير أن يكون لها عهد فضرورة العطش تبيح للمسلم الماء المملوك لغيره على عوض، وإلا فنفس الشارع تفدى بكل شيء على سبيل الوجوب.", "commentary_en": "Some early commentators explained that taking her water was allowed because she was from a warring tribe, and even if she had a treaty, extreme thirst allows a Muslim to take someone else’s water (while compensating them).", "page_num": "259"}, "N344_0019": {"comment_id": "N344_0019", "hadith_id": "B07_C06_H0344", "lemma_ar": "فَفَرَّغَ", "lemma_en": "poured", "commentary_ar": "قوله (ففرغ) فأفرغ فيه من أفواه المزادتين. زاد الطبراني والبيهقي من هذا الوجه «فتمضمض في الماء وأعاده في أفواه المزادتين» وبهذه الزيادة تتضح الحكمة في ربط الأفواه بعد فتحها، وعرف منها أن البركة إنما حصلت بمشاركة ريقه الطاهر المبارك للماء.", "commentary_en": "Al-Ṭabarānī and al-Bayhaqī add through this same chain: “He rinsed his mouth with the water and returned it into the openings of the two bags.” This explains why he tied the openings back up afterward—and shows the blessing came through his pure, blessed saliva mixing with the water.", "page_num": "259"}, "N344_0020": {"comment_id": "N344_0020", "hadith_id": "B07_C06_H0344", "lemma_ar": "وَأَوْكَأَ", "lemma_en": "tied up", "commentary_ar": "قوله (وأوكأ) أي ربط.", "commentary_en": "That means: he tied them shut.", "page_num": "259"}, "N344_0021": {"comment_id": "N344_0021", "hadith_id": "B07_C06_H0344", "lemma_ar": "وَأَطْلَقَ الْعَزَالِيَ", "lemma_en": "opened the bottom spouts", "commentary_ar": "قوله (وأطلق) أي فتح. «والعزالي» بفتح المهملة والزاي وكسر اللام ويجوز فتحها جمع عزلاء بإسكان الزاي، قال الخليل: هي مصب الماء من الراوية، ولكل مزادة عزلاوان من أسفلها.", "commentary_en": "Aṭlaqa means “opened.” Al-ʿazālī is the plural of ʿazlāʾ. Al-Khalīl said: it is the spout at the bottom of a water bag from which water pours out; each large bag has two spouts at its bottom.", "page_num": "259"}, "N344_0022": {"comment_id": "N344_0022", "hadith_id": "B07_C06_H0344", "lemma_ar": "اسْقُوا وَاسْتَقُوا", "lemma_en": "Give water (to your animals) and take water to drink", "commentary_ar": "قوله (اسقوا) والمراد أنهم سقوا غيرهم كالدواب ونحوها واستقوا هم. واستدل بهذه القصة على تقديم مصلحة شرب الآدمي والحيوان على غيره كمصلحة الطهارة بالماء لتأخير المحتاج إليها عمن سقى واستقى.", "commentary_en": "That means they watered their animals and others, and took water for themselves. Scholars used this story to show that drinking water (for people and animals) comes before using water for purification, since the man who needed water for ghusl was served last.", "page_num": "259"}, "N344_0023": {"comment_id": "N344_0023", "hadith_id": "B07_C06_H0344", "lemma_ar": "اجْمَعُوا لَهَا", "lemma_en": "Gather some food for her", "commentary_ar": "قوله (اجمعوا لها) فيه جواز الأخذ للمحتاج برضا المطلوب منه، أو بغير رضاه إن تعين، وفيه جواز المعاطاة في مثل هذا من الهبات والإباحات من غير لفظ من المعطي والآخذ.", "commentary_en": "This shows that gifts can be given by simply handing them over without needing formal spoken statements.", "page_num": "259"}, "N344_0024": {"comment_id": "N344_0024", "hadith_id": "B07_C06_H0344", "lemma_ar": "تَعْلَمِينَ مَا رَزِئْنَا مِنْ مَائِكِ شَيْئًا، وَلَكِنَّ اللَّهَ هُوَ الَّذِي أَسْقَانَا", "lemma_en": "You know we did not take anything away from your water; rather, it is Allah who gave us water to drink", "commentary_ar": "قوله (قال لها تعلمين) وقد اشتمل ذلك على علم عظيم من أعلام النبوة. قوله (ما رزئنا) أي ما نقصنا، وظاهره أن ما أخذوه جميعا من الماء مما زاده الله تعالى وأوجده، وأنه لم يختلط فيه شيء من مائها في الحقيقة وإن كان في الظاهر مختلطا، وهذا أبدع وأغرب في المعجزة. قوله (ولكن الله هو الذي أسقانا) ويحتمل أن يكون المراد ما نقصنا من مقدار مائك شيئا. واستدل بهذا على جواز استعمال أواني المشركين ما لم يتيقن فيها النجاسة، وفيه إشارة إلى أن الذي أعطاها ليس على سبيل العوض عن مائها بل على سبيل التكرم والتفضل.", "commentary_en": "This contains a great sign of prophethood. Mā raziʾnā means “we did not reduce/take away.” This also shows it is allowed to use the containers of non-Muslims as long as you are not sure they are impure, and that the food given to her was a generous gift—not payment for her water.", "page_num": "259"}, "N344_0025": {"comment_id": "N344_0025", "hadith_id": "B07_C06_H0344", "lemma_ar": "وَقَالَتْ بِإِصْبَعَيْهَا", "lemma_en": "she pointed with her two fingers", "commentary_ar": "قوله (وقالت بإصبعيها) أي أشارت.", "commentary_en": "That means: she pointed with them.", "page_num": "259"}, "N344_0026": {"comment_id": "N344_0026", "hadith_id": "B07_C06_H0344", "lemma_ar": "فَقَالَتْ يَوْمًا لِقَوْمِهَا مَا أُرَى أَنَّ هَؤُلاَءِ الْقَوْمَ يَدَعُونَكُمْ عَمْدًا", "lemma_en": "she said to her people, “I really think these people are leaving you alone on purpose", "commentary_ar": "قوله (فقالت يوما لقومها: ما أرى أن هؤلاء القوم يدعونكم عمدا) وأرى بمعنى أعلم، والمعنى الذي أعتقده أن هؤلاء يتركونكم عمدا لا غفلة ولا نسيانا بل مراعاة لما سبق بيني وبينهم، وهذه الغاية في مراعاة الصحبة اليسيرة، وكان هذا القول سببا لرغبتهم في الإسلام. ومحصل القصة أن المسلمين صاروا يراعون قومها على سبيل الاستئلاف لهم حتى كان ذلك سببا لإسلامهم. وبهذا يحصل الجواب عن الإشكال الذي ذكره بعضهم، وهو أن الاستيلاء على الكفار بمجرده يوجب رق النساء والصبيان، وإذا كان كذلك فقد دخلت المرأة في الرق باستيلائهم عليها فكيف وقع إطلاقها وتزويدها كما تقدم؟ لأنا نقول: أطلقت لمصلحة الاستئلاف الذي جر دخول قومها أجمعين في الإسلام. [حاشية (1): رواية الباب واليونينية: ما أرى أن هؤلاء القوم.]", "commentary_en": "Here urā means “I think/believe.” Her meaning was: they are leaving you alone on purpose—not forgetting you—out of kindness for the small connection between me and them. That kindness won their hearts and led her whole tribe to enter Islam. [Footnote (1): The chapter narration and the Yūnīniyyah read: “I do not think except that these people…” / “mā arā anna hāʾulāʾi al-qawma.”]", "page_num": "259-260"}, "N345_0001": {"comment_id": "N345_0001", "hadith_id": "B07_C07_T01", "lemma_ar": "بَابُ إِذَا خَافَ الْجُنُبُ عَلَى نَفْسِهِ الْمَرَضَ أَوِ الْمَوْتَ أَوْ خَافَ الْعَطَشَ، تَيَمَّمَ", "lemma_en": "Chapter: If a junub person fears sickness, death, or thirst, he may do tayammum", "commentary_ar": "قوله (باب إذا خاف الجنب على نفسه المرض إلخ) مراده إلحاق خوف المرض، وفيه اختلاف بين الفقهاء، بخوف العطش ولا اختلاف فيه.", "commentary_en": "Al-Bukhārī wanted to join the fear of sickness (where jurists differed) to the fear of thirst (where there is no disagreement).", "page_num": "260"}, "N345_0002": {"comment_id": "N345_0002", "hadith_id": "B07_C07_D01", "lemma_ar": "فَلَمْ يُعَنِّفْ", "lemma_en": "he did not scold him", "commentary_ar": "قوله (فلم يعنف) أي لم يلم رسول الله صلى الله عليه وسلم عمرا فكان ذلك تقريرا دالا على الجواز. وفي هذا الحديث جواز التيمم لمن يتوقع من استعمال الماء الهلاك، سواء كان لأجل برد أو غيره، وجواز صلاة المتيمم بالمتوضئين، وجواز الاجتهاد في زمن النبي صلى الله عليه وسلم.", "commentary_en": "That means the Messenger of Allah (ﷺ) did not blame ʿAmr, which was tacit approval showing it is allowed. This proves tayammum is allowed for anyone who fears harm or death from using water (due to cold or anything else), that someone with tayammum can lead people with wuḍūʾ in prayer, and that ijtihād was allowed during the Prophet’s time.", "page_num": "260"}, "N345_0003": {"comment_id": "N345_0003", "hadith_id": "B07_C07_H0345", "lemma_ar": "قَالَ هَكَذَا", "lemma_en": "do like this", "commentary_ar": "قوله (قال هكذا) فيه إطلاق القول على العمل.", "commentary_en": "Here, the word “said” (qāla) is used to mean “did.”", "page_num": "260"}, "N346_0001": {"comment_id": "N346_0001", "hadith_id": "B07_C07_H0346", "lemma_ar": "فَدَعْنَا مِنْ قَوْلِ عَمَّارٍ", "lemma_en": "Then leave ʿAmmār’s statement aside", "commentary_ar": "قوله (فدعنا من قول عمار) فيه جواز الانتقال من دليل إلى دليل أوضح منه، ومما فيه الاختلاف إلى ما فيه الاتفاق. وفيه جواز التيمم للجنب بخلاف ما نقل عن عمر وابن مسعود.", "commentary_en": "This shows it is allowed in a debate to move from one proof to a clearer proof, and from something disputed to something agreed upon. It also shows tayammum is allowed for a junub person, contrary to what was reported from ʿUmar and Ibn Masʿūd.", "page_num": "260"}, "N347_0001": {"comment_id": "N347_0001", "hadith_id": "B07_C08_H0347", "lemma_ar": "فَكَيْفَ تَصْنَعُونَ بِهَذِهِ الآيَةِ فِي سُورَةِ الْمَائِدَةِ", "lemma_en": "What do you do with this verse in Sūrah al-Māʾidah", "commentary_ar": "قوله (فكيف تصنعون في سورة المائدة) إنما عين سورة المائدة لكونها أظهر في مشروعية تيمم الجنب من آية النساء لتقدم حكم الوضوء في المائدة. قال الخطابي وغيره: فيه دليل على أن عبد الله كان يرى أن المراد بالملامسة الجماع فلهذا لم يدفع دليل أبي موسى وإلا لكان يقول له المراد من الملامسة التقاء البشرتين فيما دون الجماع، وجعل التيمم بدلا من الوضوء لا يستلزم جعله بدلا من الغسل.", "commentary_en": "Abū Mūsā specifically mentioned Sūrah al-Māʾidah because it is clearer about tayammum for a junub person than the verse in Sūrah al-Nisāʾ, since the ruling of wuḍūʾ precedes it in al-Māʾidah. Al-Khaṭṭābī and others said this proves Ibn Masʿūd understood “touching” (mulāmasah) in the verse to mean marital intimacy—otherwise he would have simply replied that it only meant skin-to-skin touch.", "page_num": "261"}, "N347_0002": {"comment_id": "N347_0002", "hadith_id": "B07_C08_H0347", "lemma_ar": "ظَهْرَ كَفِّهِ بِشِمَالِهِ، أَوْ ظَهْرَ شِمَالِهِ بِكَفِّهِ", "lemma_en": "the back of his right hand with his left, or the back of his left hand with his right", "commentary_ar": "قوله (ظهر كفه بشماله أو ظهر شماله بكفه) فيه الاكتفاء بضربة واحدة في التيمم، ونقله ابن المنذر عن جمهور العلماء واختاره، وفيه أن الترتيب غير مشترط في التيمم.", "commentary_en": "This shows that one strike on the earth is enough for tayammum—which Ibn al-Mundhir reported from the majority of scholars and chose himself—and that strict order (tartīb) between the face and hands is not required in tayammum.", "page_num": "261"}, "N347_0003": {"comment_id": "N347_0003", "hadith_id": "B07_C08_H0347", "lemma_ar": "أَفَلَمْ تَرَ عُمَرَ", "lemma_en": "Don’t you see that ʿUmar", "commentary_ar": "قوله (ألم (1) تر عمر) وإنما لم يقنع عمر بقول عمار لكونه أخبره أنه كان معه في تلك الحال وحضر معه تلك القصة ولم يتذكر ذلك عمر أصلا، ولهذا قال لعمار فيما رواه مسلم «اتق الله يا عمار»، قال: «إن شئت لم أحدث به» فقال عمر: «نوليك ما توليت». قال النووي: معنى قول عمر «اتق الله يا عمار» أي فيما ترويه وتثبت فيه، فلعلك نسيت أو اشتبه عليك، فإني كنت معك ولا أتذكر شيئا من هذا. ومعنى قول عمار: إن رأيت المصلحة في الإمساك عن التحديث به راجحة على التحديث به وافقتك وأمسكت فإني قد بلغته فلم يبق علي فيه حرج. فقال له عمر: نوليك ما توليت، أي لا يلزم من كوني لا أتذكره أن لا يكون حقا في نفس الأمر، فليس لي منعك من التحديث به. [حاشية (1): في الباب 'أفلم تر'.]", "commentary_en": "ʿUmar was only unconvinced because ʿAmmār said ʿUmar was right there with him in the story, yet ʿUmar did not remember it at all. That is why in Muslim, ʿUmar said, “Fear Allah, O ʿAmmār!” (meaning: be careful and double-check what you narrate). ʿAmmār said, “If you want, I won’t narrate it.” ʿUmar replied, “We leave you with what you chose” (meaning: just because I don’t remember it doesn’t mean it isn’t true, so I won’t stop you from narrating it). [Footnote (1): In the chapter text it reads “afalam tara.”]", "page_num": "261"}};
+
+    (function() {
+      const tooltip = document.getElementById("noteTooltip");
+      const themeBtn = document.getElementById("themeToggle");
+
+      themeBtn.addEventListener("click", () => {
+        const cur = document.body.getAttribute("data-theme");
+        document.body.setAttribute("data-theme", cur === "dark" ? "light" : "dark");
+      });
+
+      function positionTooltip(e) {
+        const pad = 16;
+        const margin = 16;
+        const rect = tooltip.getBoundingClientRect();
+        const availW = window.innerWidth - margin * 2;
+        const availH = window.innerHeight - margin * 2;
+
+        let x = e.clientX + pad;
+        if (x + rect.width > window.innerWidth - margin) {
+          x = e.clientX - rect.width - pad;
+        }
+        if (x < margin) {
+          x = Math.max(margin, (window.innerWidth - Math.min(rect.width, availW)) / 2);
+        }
+
+        let y = e.clientY + pad;
+        if (y + rect.height > window.innerHeight - margin) {
+          y = e.clientY - rect.height - pad;
+        }
+        if (y < margin) {
+          y = margin;
+        }
+        if (rect.height >= availH) {
+          y = margin;
+        }
+
+        tooltip.style.left = Math.round(x) + "px";
+        tooltip.style.top = Math.round(y) + "px";
+      }
+
+      document.addEventListener("mouseover", (e) => {
+        const target = e.target.closest(".noted-span");
+        if (!target) return;
+
+        const noteId = target.getAttribute("data-note");
+        const lang = target.getAttribute("data-lang") || "en";
+        const info = NOTES_DATA[noteId];
+        if (!info) return;
+
+        const isAr = lang === "ar";
+        const text = isAr
+          ? (info.commentary_ar || info.commentary_en)
+          : (info.commentary_en || info.commentary_ar);
+        const lemma = isAr ? info.lemma_ar : info.lemma_en;
+        const pg = info.page_num ? ` • p. ${info.page_num}` : "";
+
+        tooltip.className = isAr ? "visible tooltip-ar" : "visible";
+        tooltip.innerHTML = `
+          <div class="tooltip-meta">${isAr ? "Arabic Commentary" : "English Commentary"} [${noteId}${pg}]${lemma ? " — " + lemma : ""}</div>
+          <div>${text}</div>
+        `;
+        positionTooltip(e);
+      });
+
+      document.addEventListener("mousemove", (e) => {
+        if (tooltip.classList.contains("visible")) {
+          positionTooltip(e);
+        }
+      });
+
+      document.addEventListener("mouseout", (e) => {
+        const target = e.target.closest(".noted-span");
+        if (!target) return;
+        const related = e.relatedTarget && e.relatedTarget.closest ? e.relatedTarget.closest(".noted-span") : null;
+        if (!related) {
+          tooltip.className = "";
+          tooltip.innerHTML = "";
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
