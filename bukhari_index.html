@@ -1,0 +1,1416 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" translate="no">
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta http-equiv="Content-Language" content="EN"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahih al-Bukhari — Annotated Index (Itḥāf al-Qārī)</title>
+  <style>
+    :root {
+      --sunnah-green: #2e7d5b;
+      --sunnah-green-dark: #1f5c43;
+      --sunnah-accent: #38b287;
+      --bg-page: #f4f6f5;
+      --bg-card: #ffffff;
+      --bg-subtle: #eef4f1;
+      --text-main: #1f2933;
+      --text-muted: #52606d;
+      --border-soft: #d9e2ec;
+    }
+    [data-theme="dark"] {
+      --sunnah-green: #38b287;
+      --sunnah-green-dark: #52d69a;
+      --bg-page: #121619;
+      --bg-card: #1b2126;
+      --bg-subtle: #222b32;
+      --text-main: #e6eaee;
+      --text-muted: #9aa5b1;
+      --border-soft: #2f3842;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+    }
+    a { color: var(--sunnah-green); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    #header {
+      background: linear-gradient(135deg, #21684b, #38a179);
+      color: #ffffff;
+      padding: 14px 24px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.18);
+    }
+    .header-inner {
+      max-width: 1160px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand-title {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: #ffffff;
+    }
+    .top-links {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .top-links a {
+      color: #f0fdf7;
+      margin-left: 12px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .theme-btn {
+      background: var(--bg-page);
+      color: var(--text-main);
+      border: 1px solid var(--border-soft);
+      border-radius: 6px;
+      padding: 6px 12px;
+      margin-left: 12px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .crumbs {
+      max-width: 1160px;
+      margin: 12px auto 0;
+      padding: 0 24px;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .page-shell {
+      max-width: 1160px;
+      margin: 16px auto 48px;
+      padding: 0 24px;
+    }
+
+    .book_info {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .collection-summary {
+      flex: 1 1 560px;
+      font-size: 14.5px;
+      color: var(--text-main);
+    }
+    .collection-summary p {
+      margin: 8px 0 0;
+      color: var(--text-muted);
+    }
+    .collection-ar-box {
+      text-align: right;
+    }
+    .book_page_arabic_name {
+      font-size: 32px;
+      font-weight: 700;
+      font-family: "Traditional Arabic", "Noto Naskh Arabic", "Scheherazade New", serif;
+      color: var(--sunnah-green-dark);
+      line-height: 1.4;
+    }
+    .book_page_english_name {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .meta-pill {
+      display: inline-block;
+      margin-top: 6px;
+      padding: 3px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      border-radius: 12px;
+      background: rgba(56, 178, 135, 0.15);
+      color: var(--sunnah-green-dark);
+      border: 1px solid rgba(56, 178, 135, 0.35);
+    }
+
+    .filter-bar {
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-radius: 8px;
+      padding: 12px 18px;
+      margin-bottom: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .filter-input {
+      flex: 1 1 280px;
+      padding: 8px 12px;
+      border-radius: 6px;
+      border: 1px solid var(--border-soft);
+      background: var(--bg-page);
+      color: var(--text-main);
+      font-size: 14px;
+    }
+    .filter-input:focus {
+      outline: 2px solid var(--sunnah-green);
+      border-color: var(--sunnah-green);
+    }
+    .filter-count {
+      font-size: 13px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .books-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .book-card {
+      display: grid;
+      grid-template-columns: 58px 1fr auto;
+      align-items: center;
+      gap: 18px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-soft);
+      border-left: 4px solid var(--sunnah-green);
+      border-radius: 8px;
+      padding: 14px 20px;
+      color: var(--text-main);
+      transition: transform 0.12s ease, border-color 0.12s ease, box-shadow 0.12s ease;
+    }
+    .book-card:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+      border-color: var(--sunnah-accent);
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+    }
+    .book-num {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      color: var(--sunnah-green-dark);
+      font-weight: 700;
+      font-size: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid var(--border-soft);
+    }
+    .book-titles {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .book-title-en {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+    .book-card:hover .book-title-en {
+      color: var(--sunnah-green-dark);
+    }
+    .book-title-ar {
+      font-family: "Noto Naskh Arabic", "Scheherazade New", "Traditional Arabic", serif;
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--sunnah-green-dark);
+    }
+    .book-range {
+      text-align: right;
+      min-width: 115px;
+      padding-left: 12px;
+      border-left: 1px solid var(--border-soft);
+    }
+    .range-label {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--text-muted);
+    }
+    .range-nums {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    @media (max-width: 720px) {
+      .book-card {
+        grid-template-columns: 44px 1fr;
+      }
+      .book-range {
+        grid-column: 1 / -1;
+        border-left: none;
+        border-top: 1px solid var(--border-soft);
+        padding-left: 0;
+        padding-top: 8px;
+        text-align: left;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body data-theme="dark">
+  <div id="header">
+    <div class="header-inner">
+      <div class="brand-title">Sunnah.com — Ṣaḥīḥ al-Bukhārī (Annotated with Itḥāf al-Qārī)</div>
+      <div class="top-links">
+        <a href="https://www.drusama.com">DrUsama.com</a>
+        <a href="https://quran.com">Qur'an</a>
+        <a href="https://sunnah.com">Sunnah.com</a>
+        <button type="button" class="theme-btn" id="themeToggle">Toggle Light/Dark</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="crumbs">
+    <a href="https://www.drusama.com">Home</a> &raquo; Ṣaḥīḥ al-Bukhārī &raquo; All Books (1–97)
+  </div>
+
+  <div class="page-shell" id="top">
+    <div class="book_info">
+      <div class="collection-summary">
+        <div class="book_page_english_name">Sahih al-Bukhari — Annotated Books Index</div>
+        <p>
+          Compiled by Imam Muḥammad al-Bukhārī (d. 256 AH / 870 CE), containing 97 books (<em>kutub</em>)
+          with hover-tooltip commentary from <em>Itḥāf al-Qārī bi-Ikhtiṣār Fatḥ al-Bārī</em>. Select any book
+          below to open its annotated page.
+        </p>
+        <span class="meta-pill">97 Books · Hadiths 1–7563</span>
+      </div>
+      <div class="collection-ar-box">
+        <div class="book_page_arabic_name arabic" dir="rtl">صحيح البخاري</div>
+        <div style="font-size: 12.5px; color: var(--text-muted);">إتحاف القاري باختصار فتح الباري</div>
+      </div>
+    </div>
+
+    <div class="filter-bar">
+      <input type="text" id="bookFilter" class="filter-input" placeholder="Filter by book number, English title, Arabic title, or hadith number…" aria-label="Filter books">
+      <div class="filter-count" id="filterCount">Showing 97 of 97 books</div>
+    </div>
+
+    <div class="books-list" id="booksList">
+        <a class="book-card" href="https://www.drusama.com/bukhari_book01_annotated.html" data-book="1" data-en="revelation" data-ar="كتاب بدء الوحى">
+          <div class="book-num">1</div>
+          <div class="book-titles">
+            <div class="book-title-en">Revelation</div>
+            <div class="book-title-ar" dir="rtl">كتاب بدء الوحى</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1 – 7</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book02_annotated.html" data-book="2" data-en="belief" data-ar="كتاب الإيمان">
+          <div class="book-num">2</div>
+          <div class="book-titles">
+            <div class="book-title-en">Belief</div>
+            <div class="book-title-ar" dir="rtl">كتاب الإيمان</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">8 – 58</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book03_annotated.html" data-book="3" data-en="knowledge" data-ar="كتاب العلم">
+          <div class="book-num">3</div>
+          <div class="book-titles">
+            <div class="book-title-en">Knowledge</div>
+            <div class="book-title-ar" dir="rtl">كتاب العلم</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">59 – 134</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book04_annotated.html" data-book="4" data-en="ablutions (wudu&#x27;)" data-ar="كتاب الوضوء">
+          <div class="book-num">4</div>
+          <div class="book-titles">
+            <div class="book-title-en">Ablutions (Wudu&#x27;)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الوضوء</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">135 – 247</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book05_annotated.html" data-book="5" data-en="bathing (ghusl)" data-ar="كتاب الغسل">
+          <div class="book-num">5</div>
+          <div class="book-titles">
+            <div class="book-title-en">Bathing (Ghusl)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الغسل</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">248 – 293</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book06_annotated.html" data-book="6" data-en="menstrual periods" data-ar="كتاب الحيض">
+          <div class="book-num">6</div>
+          <div class="book-titles">
+            <div class="book-title-en">Menstrual Periods</div>
+            <div class="book-title-ar" dir="rtl">كتاب الحيض</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">294 – 333</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book07_annotated.html" data-book="7" data-en="rubbing hands and feet with dust (tayammum)" data-ar="كتاب التيمم">
+          <div class="book-num">7</div>
+          <div class="book-titles">
+            <div class="book-title-en">Rubbing hands and feet with dust (Tayammum)</div>
+            <div class="book-title-ar" dir="rtl">كتاب التيمم</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">334 – 348</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book08_annotated.html" data-book="8" data-en="prayers (salat)" data-ar="كتاب الصلاة">
+          <div class="book-num">8</div>
+          <div class="book-titles">
+            <div class="book-title-en">Prayers (Salat)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الصلاة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">349 – 520</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book09_annotated.html" data-book="9" data-en="times of the prayers" data-ar="كتاب مواقيت الصلاة">
+          <div class="book-num">9</div>
+          <div class="book-titles">
+            <div class="book-title-en">Times of the Prayers</div>
+            <div class="book-title-ar" dir="rtl">كتاب مواقيت الصلاة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">521 – 602</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book10_annotated.html" data-book="10" data-en="call to prayers (adhaan)" data-ar="كتاب الأذان">
+          <div class="book-num">10</div>
+          <div class="book-titles">
+            <div class="book-title-en">Call to Prayers (Adhaan)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الأذان</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">603 – 875</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book11_annotated.html" data-book="11" data-en="friday prayer" data-ar="كتاب الجمعة">
+          <div class="book-num">11</div>
+          <div class="book-titles">
+            <div class="book-title-en">Friday Prayer</div>
+            <div class="book-title-ar" dir="rtl">كتاب الجمعة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">876 – 941</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book12_annotated.html" data-book="12" data-en="fear prayer" data-ar="كتاب صلاة الخوف">
+          <div class="book-num">12</div>
+          <div class="book-titles">
+            <div class="book-title-en">Fear Prayer</div>
+            <div class="book-title-ar" dir="rtl">كتاب صلاة الخوف</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">942 – 947</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book13_annotated.html" data-book="13" data-en="the two festivals (eids)" data-ar="كتاب العيدين">
+          <div class="book-num">13</div>
+          <div class="book-titles">
+            <div class="book-title-en">The Two Festivals (Eids)</div>
+            <div class="book-title-ar" dir="rtl">كتاب العيدين</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">948 – 989</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book14_annotated.html" data-book="14" data-en="witr prayer" data-ar="كتاب الوتر">
+          <div class="book-num">14</div>
+          <div class="book-titles">
+            <div class="book-title-en">Witr Prayer</div>
+            <div class="book-title-ar" dir="rtl">كتاب الوتر</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">990 – 1004</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book15_annotated.html" data-book="15" data-en="invoking allah for rain (istisqaa)" data-ar="كتاب الاستسقاء">
+          <div class="book-num">15</div>
+          <div class="book-titles">
+            <div class="book-title-en">Invoking Allah for Rain (Istisqaa)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الاستسقاء</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1005 – 1039</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book16_annotated.html" data-book="16" data-en="eclipses" data-ar="كتاب الكسوف">
+          <div class="book-num">16</div>
+          <div class="book-titles">
+            <div class="book-title-en">Eclipses</div>
+            <div class="book-title-ar" dir="rtl">كتاب الكسوف</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1040 – 1065</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book17_annotated.html" data-book="17" data-en="prostration during recital of qur&#x27;an" data-ar="كتاب سجود القرآن">
+          <div class="book-num">17</div>
+          <div class="book-titles">
+            <div class="book-title-en">Prostration During Recital of Qur&#x27;an</div>
+            <div class="book-title-ar" dir="rtl">كتاب سجود القرآن</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1067 – 1079</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book18_annotated.html" data-book="18" data-en="shortening the prayers (at-taqseer)" data-ar="كتاب التقصير">
+          <div class="book-num">18</div>
+          <div class="book-titles">
+            <div class="book-title-en">Shortening the Prayers (At-Taqseer)</div>
+            <div class="book-title-ar" dir="rtl">كتاب التقصير</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1080 – 1119</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book19_annotated.html" data-book="19" data-en="prayer at night (tahajjud)" data-ar="كتاب التهجد">
+          <div class="book-num">19</div>
+          <div class="book-titles">
+            <div class="book-title-en">Prayer at Night (Tahajjud)</div>
+            <div class="book-title-ar" dir="rtl">كتاب التهجد</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1120 – 1187</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book20_annotated.html" data-book="20" data-en="virtues of prayer at masjid makkah and madinah" data-ar="كتاب فضل الصلاة فى مسجد مكة والمدينة">
+          <div class="book-num">20</div>
+          <div class="book-titles">
+            <div class="book-title-en">Virtues of Prayer at Masjid Makkah and Madinah</div>
+            <div class="book-title-ar" dir="rtl">كتاب فضل الصلاة فى مسجد مكة والمدينة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1188 – 1197</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book21_annotated.html" data-book="21" data-en="actions while praying" data-ar="كتاب العمل فى الصلاة">
+          <div class="book-num">21</div>
+          <div class="book-titles">
+            <div class="book-title-en">Actions while Praying</div>
+            <div class="book-title-ar" dir="rtl">كتاب العمل فى الصلاة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1198 – 1223</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book22_annotated.html" data-book="22" data-en="forgetfulness in prayer" data-ar="كتاب السهو">
+          <div class="book-num">22</div>
+          <div class="book-titles">
+            <div class="book-title-en">Forgetfulness in Prayer</div>
+            <div class="book-title-ar" dir="rtl">كتاب السهو</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1224 – 1236</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book23_annotated.html" data-book="23" data-en="funerals (al-janaa&#x27;iz)" data-ar="كتاب الجنائز">
+          <div class="book-num">23</div>
+          <div class="book-titles">
+            <div class="book-title-en">Funerals (Al-Janaa&#x27;iz)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الجنائز</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1237 – 1394</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book24_annotated.html" data-book="24" data-en="obligatory charity tax (zakat)" data-ar="كتاب الزكاة">
+          <div class="book-num">24</div>
+          <div class="book-titles">
+            <div class="book-title-en">Obligatory Charity Tax (Zakat)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الزكاة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1395 – 1512</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book25_annotated.html" data-book="25" data-en="hajj (pilgrimage)" data-ar="كتاب الحج">
+          <div class="book-num">25</div>
+          <div class="book-titles">
+            <div class="book-title-en">Hajj (Pilgrimage)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الحج</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1513 – 1771</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book26_annotated.html" data-book="26" data-en="`umrah (minor pilgrimage)" data-ar="كتاب العمرة">
+          <div class="book-num">26</div>
+          <div class="book-titles">
+            <div class="book-title-en">`Umrah (Minor pilgrimage)</div>
+            <div class="book-title-ar" dir="rtl">كتاب العمرة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1773 – 1805</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book27_annotated.html" data-book="27" data-en="pilgrims prevented from completing the pilgrimage" data-ar="كتاب المحصر">
+          <div class="book-num">27</div>
+          <div class="book-titles">
+            <div class="book-title-en">Pilgrims Prevented from Completing the Pilgrimage</div>
+            <div class="book-title-ar" dir="rtl">كتاب المحصر</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1806 – 1820</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book28_annotated.html" data-book="28" data-en="penalty of hunting while on pilgrimage" data-ar="كتاب جزاء الصيد">
+          <div class="book-num">28</div>
+          <div class="book-titles">
+            <div class="book-title-en">Penalty of Hunting while on Pilgrimage</div>
+            <div class="book-title-ar" dir="rtl">كتاب جزاء الصيد</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1821 – 1866</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book29_annotated.html" data-book="29" data-en="virtues of madinah" data-ar="كتاب فضائل المدينة">
+          <div class="book-num">29</div>
+          <div class="book-titles">
+            <div class="book-title-en">Virtues of Madinah</div>
+            <div class="book-title-ar" dir="rtl">كتاب فضائل المدينة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1867 – 1890</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book30_annotated.html" data-book="30" data-en="fasting" data-ar="كتاب الصوم">
+          <div class="book-num">30</div>
+          <div class="book-titles">
+            <div class="book-title-en">Fasting</div>
+            <div class="book-title-ar" dir="rtl">كتاب الصوم</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">1891 – 2007</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book31_annotated.html" data-book="31" data-en="praying at night in ramadaan (taraweeh)" data-ar="كتاب صلاة التراويح">
+          <div class="book-num">31</div>
+          <div class="book-titles">
+            <div class="book-title-en">Praying at Night in Ramadaan (Taraweeh)</div>
+            <div class="book-title-ar" dir="rtl">كتاب صلاة التراويح</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2008 – 2013</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book32_annotated.html" data-book="32" data-en="virtues of the night of qadr" data-ar="كتاب فضل ليلة القدر">
+          <div class="book-num">32</div>
+          <div class="book-titles">
+            <div class="book-title-en">Virtues of the Night of Qadr</div>
+            <div class="book-title-ar" dir="rtl">كتاب فضل ليلة القدر</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2014 – 2024</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book33_annotated.html" data-book="33" data-en="retiring to a mosque for remembrance of allah (i&#x27;tikaf)" data-ar="كتاب الاعتكاف">
+          <div class="book-num">33</div>
+          <div class="book-titles">
+            <div class="book-title-en">Retiring to a Mosque for Remembrance of Allah (I&#x27;tikaf)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الاعتكاف</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2025 – 2046</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book34_annotated.html" data-book="34" data-en="sales and trade" data-ar="كتاب البيوع">
+          <div class="book-num">34</div>
+          <div class="book-titles">
+            <div class="book-title-en">Sales and Trade</div>
+            <div class="book-title-ar" dir="rtl">كتاب البيوع</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2047 – 2238</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book35_annotated.html" data-book="35" data-en="sales in which a price is paid for goods to be delivered later (as-salam)" data-ar="كتاب السلم">
+          <div class="book-num">35</div>
+          <div class="book-titles">
+            <div class="book-title-en">Sales in which a Price is paid for Goods to be Delivered Later (As-Salam)</div>
+            <div class="book-title-ar" dir="rtl">كتاب السلم</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2239 – 2256</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book36_annotated.html" data-book="36" data-en="shuf&#x27;a" data-ar="كتاب الشفعة">
+          <div class="book-num">36</div>
+          <div class="book-titles">
+            <div class="book-title-en">Shuf&#x27;a</div>
+            <div class="book-title-ar" dir="rtl">كتاب الشفعة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2257 – 2259</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book37_annotated.html" data-book="37" data-en="hiring" data-ar="كتاب الإجارة">
+          <div class="book-num">37</div>
+          <div class="book-titles">
+            <div class="book-title-en">Hiring</div>
+            <div class="book-title-ar" dir="rtl">كتاب الإجارة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2260 – 2285</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book38_annotated.html" data-book="38" data-en="transferance of a debt from one person to another (al-hawaala)" data-ar="كتاب الحوالات">
+          <div class="book-num">38</div>
+          <div class="book-titles">
+            <div class="book-title-en">Transferance of a Debt from One Person to Another (Al-Hawaala)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الحوالات</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2287 – 2289</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book39_annotated.html" data-book="39" data-en="kafalah" data-ar="كتاب الكفالة">
+          <div class="book-num">39</div>
+          <div class="book-titles">
+            <div class="book-title-en">Kafalah</div>
+            <div class="book-title-ar" dir="rtl">كتاب الكفالة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2290 – 2298</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book40_annotated.html" data-book="40" data-en="representation, authorization, business by proxy" data-ar="كتاب الوكالة">
+          <div class="book-num">40</div>
+          <div class="book-titles">
+            <div class="book-title-en">Representation, Authorization, Business by Proxy</div>
+            <div class="book-title-ar" dir="rtl">كتاب الوكالة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2299 – 2319</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book41_annotated.html" data-book="41" data-en="agriculture" data-ar="كتاب المزارعة">
+          <div class="book-num">41</div>
+          <div class="book-titles">
+            <div class="book-title-en">Agriculture</div>
+            <div class="book-title-ar" dir="rtl">كتاب المزارعة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2320 – 2350</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book42_annotated.html" data-book="42" data-en="distribution of water" data-ar="كتاب المساقاة">
+          <div class="book-num">42</div>
+          <div class="book-titles">
+            <div class="book-title-en">Distribution of Water</div>
+            <div class="book-title-ar" dir="rtl">كتاب المساقاة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2351 – 2383</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book43_annotated.html" data-book="43" data-en="loans, payment of loans, freezing of property, bankruptcy" data-ar="كتاب فى الاستقراض">
+          <div class="book-num">43</div>
+          <div class="book-titles">
+            <div class="book-title-en">Loans, Payment of Loans, Freezing of Property, Bankruptcy</div>
+            <div class="book-title-ar" dir="rtl">كتاب فى الاستقراض</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2385 – 2409</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book44_annotated.html" data-book="44" data-en="khusoomaat" data-ar="كتاب الخصومات">
+          <div class="book-num">44</div>
+          <div class="book-titles">
+            <div class="book-title-en">Khusoomaat</div>
+            <div class="book-title-ar" dir="rtl">كتاب الخصومات</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2410 – 2425</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book45_annotated.html" data-book="45" data-en="lost things picked up by someone (luqatah)" data-ar="كتاب فى اللقطة">
+          <div class="book-num">45</div>
+          <div class="book-titles">
+            <div class="book-title-en">Lost Things Picked up by Someone (Luqatah)</div>
+            <div class="book-title-ar" dir="rtl">كتاب فى اللقطة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2426 – 2439</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book46_annotated.html" data-book="46" data-en="oppressions" data-ar="كتاب المظالم">
+          <div class="book-num">46</div>
+          <div class="book-titles">
+            <div class="book-title-en">Oppressions</div>
+            <div class="book-title-ar" dir="rtl">كتاب المظالم</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2440 – 2482</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book47_annotated.html" data-book="47" data-en="partnership" data-ar="كتاب الشركة">
+          <div class="book-num">47</div>
+          <div class="book-titles">
+            <div class="book-title-en">Partnership</div>
+            <div class="book-title-ar" dir="rtl">كتاب الشركة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2483 – 2507</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book48_annotated.html" data-book="48" data-en="mortgaging" data-ar="كتاب الرهن">
+          <div class="book-num">48</div>
+          <div class="book-titles">
+            <div class="book-title-en">Mortgaging</div>
+            <div class="book-title-ar" dir="rtl">كتاب الرهن</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2508 – 2515</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book49_annotated.html" data-book="49" data-en="manumission of slaves" data-ar="كتاب العتق">
+          <div class="book-num">49</div>
+          <div class="book-titles">
+            <div class="book-title-en">Manumission of Slaves</div>
+            <div class="book-title-ar" dir="rtl">كتاب العتق</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2517 – 2559</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book50_annotated.html" data-book="50" data-en="makaatib" data-ar="كتاب المكاتب">
+          <div class="book-num">50</div>
+          <div class="book-titles">
+            <div class="book-title-en">Makaatib</div>
+            <div class="book-title-ar" dir="rtl">كتاب المكاتب</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2560 – 2565</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book51_annotated.html" data-book="51" data-en="gifts" data-ar="كتاب الهبة وفضلها والتحريض عليها">
+          <div class="book-num">51</div>
+          <div class="book-titles">
+            <div class="book-title-en">Gifts</div>
+            <div class="book-title-ar" dir="rtl">كتاب الهبة وفضلها والتحريض عليها</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2566 – 2636</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book52_annotated.html" data-book="52" data-en="witnesses" data-ar="كتاب الشهادات">
+          <div class="book-num">52</div>
+          <div class="book-titles">
+            <div class="book-title-en">Witnesses</div>
+            <div class="book-title-ar" dir="rtl">كتاب الشهادات</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2637 – 2689</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book53_annotated.html" data-book="53" data-en="peacemaking" data-ar="كتاب الصلح">
+          <div class="book-num">53</div>
+          <div class="book-titles">
+            <div class="book-title-en">Peacemaking</div>
+            <div class="book-title-ar" dir="rtl">كتاب الصلح</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2690 – 2710</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book54_annotated.html" data-book="54" data-en="conditions" data-ar="كتاب الشروط">
+          <div class="book-num">54</div>
+          <div class="book-titles">
+            <div class="book-title-en">Conditions</div>
+            <div class="book-title-ar" dir="rtl">كتاب الشروط</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2711 – 2737</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book55_annotated.html" data-book="55" data-en="wills and testaments (wasaayaa)" data-ar="كتاب الوصايا">
+          <div class="book-num">55</div>
+          <div class="book-titles">
+            <div class="book-title-en">Wills and Testaments (Wasaayaa)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الوصايا</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2738 – 2781</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book56_annotated.html" data-book="56" data-en="fighting for the cause of allah (jihaad)" data-ar="كتاب الجهاد والسير">
+          <div class="book-num">56</div>
+          <div class="book-titles">
+            <div class="book-title-en">Fighting for the Cause of Allah (Jihaad)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الجهاد والسير</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">2782 – 3090</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book57_annotated.html" data-book="57" data-en="one-fifth of booty to the cause of allah (khumus)" data-ar="كتاب فرض الخمس">
+          <div class="book-num">57</div>
+          <div class="book-titles">
+            <div class="book-title-en">One-fifth of Booty to the Cause of Allah (Khumus)</div>
+            <div class="book-title-ar" dir="rtl">كتاب فرض الخمس</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">3091 – 3155</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book58_annotated.html" data-book="58" data-en="jizyah and mawaada&#x27;ah" data-ar="كتاب الجزية والموادعة">
+          <div class="book-num">58</div>
+          <div class="book-titles">
+            <div class="book-title-en">Jizyah and Mawaada&#x27;ah</div>
+            <div class="book-title-ar" dir="rtl">كتاب الجزية والموادعة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">3156 – 3189</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book59_annotated.html" data-book="59" data-en="beginning of creation" data-ar="كتاب بدء الخلق">
+          <div class="book-num">59</div>
+          <div class="book-titles">
+            <div class="book-title-en">Beginning of Creation</div>
+            <div class="book-title-ar" dir="rtl">كتاب بدء الخلق</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">3190 – 3325</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book60_annotated.html" data-book="60" data-en="prophets" data-ar="كتاب أحاديث الأنبياء">
+          <div class="book-num">60</div>
+          <div class="book-titles">
+            <div class="book-title-en">Prophets</div>
+            <div class="book-title-ar" dir="rtl">كتاب أحاديث الأنبياء</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">3326 – 3488</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book61_annotated.html" data-book="61" data-en="virtues and merits of the prophet (pbuh) and his companions" data-ar="كتاب المناقب">
+          <div class="book-num">61</div>
+          <div class="book-titles">
+            <div class="book-title-en">Virtues and Merits of the Prophet (pbuh) and his Companions</div>
+            <div class="book-title-ar" dir="rtl">كتاب المناقب</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">3489 – 3648</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book62_annotated.html" data-book="62" data-en="companions of the prophet" data-ar="كتاب فضائل أصحاب النبى صلى الله عليه وسلم">
+          <div class="book-num">62</div>
+          <div class="book-titles">
+            <div class="book-title-en">Companions of the Prophet</div>
+            <div class="book-title-ar" dir="rtl">كتاب فضائل أصحاب النبى صلى الله عليه وسلم</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">3649 – 3775</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book63_annotated.html" data-book="63" data-en="merits of the helpers in madinah (ansaar)" data-ar="كتاب مناقب الأنصار">
+          <div class="book-num">63</div>
+          <div class="book-titles">
+            <div class="book-title-en">Merits of the Helpers in Madinah (Ansaar)</div>
+            <div class="book-title-ar" dir="rtl">كتاب مناقب الأنصار</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">3776 – 3948</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book64_annotated.html" data-book="64" data-en="military expeditions led by the prophet (pbuh) (al-maghaazi)" data-ar="كتاب المغازى">
+          <div class="book-num">64</div>
+          <div class="book-titles">
+            <div class="book-title-en">Military Expeditions led by the Prophet (pbuh) (Al-Maghaazi)</div>
+            <div class="book-title-ar" dir="rtl">كتاب المغازى</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">3949 – 4473</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book65_annotated.html" data-book="65" data-en="prophetic commentary on the qur&#x27;an (tafseer of the prophet (pbuh))" data-ar="كتاب التفسير">
+          <div class="book-num">65</div>
+          <div class="book-titles">
+            <div class="book-title-en">Prophetic Commentary on the Qur&#x27;an (Tafseer of the Prophet (pbuh))</div>
+            <div class="book-title-ar" dir="rtl">كتاب التفسير</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">4474 – 4977</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book66_annotated.html" data-book="66" data-en="virtues of the qur&#x27;an" data-ar="كتاب فضائل القرآن">
+          <div class="book-num">66</div>
+          <div class="book-titles">
+            <div class="book-title-en">Virtues of the Qur&#x27;an</div>
+            <div class="book-title-ar" dir="rtl">كتاب فضائل القرآن</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">4978 – 5062</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book67_annotated.html" data-book="67" data-en="wedlock, marriage (nikaah)" data-ar="كتاب النكاح">
+          <div class="book-num">67</div>
+          <div class="book-titles">
+            <div class="book-title-en">Wedlock, Marriage (Nikaah)</div>
+            <div class="book-title-ar" dir="rtl">كتاب النكاح</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5063 – 5250</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book68_annotated.html" data-book="68" data-en="divorce" data-ar="كتاب الطلاق">
+          <div class="book-num">68</div>
+          <div class="book-titles">
+            <div class="book-title-en">Divorce</div>
+            <div class="book-title-ar" dir="rtl">كتاب الطلاق</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5251 – 5350</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book69_annotated.html" data-book="69" data-en="supporting the family" data-ar="كتاب النفقات">
+          <div class="book-num">69</div>
+          <div class="book-titles">
+            <div class="book-title-en">Supporting the Family</div>
+            <div class="book-title-ar" dir="rtl">كتاب النفقات</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5351 – 5372</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book70_annotated.html" data-book="70" data-en="food, meals" data-ar="كتاب الأطعمة">
+          <div class="book-num">70</div>
+          <div class="book-titles">
+            <div class="book-title-en">Food, Meals</div>
+            <div class="book-title-ar" dir="rtl">كتاب الأطعمة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5373 – 5466</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book71_annotated.html" data-book="71" data-en="sacrifice on occasion of birth (`aqiqa)" data-ar="كتاب العقيقة">
+          <div class="book-num">71</div>
+          <div class="book-titles">
+            <div class="book-title-en">Sacrifice on Occasion of Birth (`Aqiqa)</div>
+            <div class="book-title-ar" dir="rtl">كتاب العقيقة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5467 – 5474</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book72_annotated.html" data-book="72" data-en="hunting, slaughtering" data-ar="كتاب الذبائح والصيد">
+          <div class="book-num">72</div>
+          <div class="book-titles">
+            <div class="book-title-en">Hunting, Slaughtering</div>
+            <div class="book-title-ar" dir="rtl">كتاب الذبائح والصيد</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5475 – 5544</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book73_annotated.html" data-book="73" data-en="al-adha festival sacrifice (adaahi)" data-ar="كتاب الأضاحي">
+          <div class="book-num">73</div>
+          <div class="book-titles">
+            <div class="book-title-en">Al-Adha Festival Sacrifice (Adaahi)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الأضاحي</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5545 – 5574</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book74_annotated.html" data-book="74" data-en="drinks" data-ar="كتاب الأشربة">
+          <div class="book-num">74</div>
+          <div class="book-titles">
+            <div class="book-title-en">Drinks</div>
+            <div class="book-title-ar" dir="rtl">كتاب الأشربة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5575 – 5639</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book75_annotated.html" data-book="75" data-en="patients" data-ar="كتاب المرضى">
+          <div class="book-num">75</div>
+          <div class="book-titles">
+            <div class="book-title-en">Patients</div>
+            <div class="book-title-ar" dir="rtl">كتاب المرضى</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5640 – 5677</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book76_annotated.html" data-book="76" data-en="medicine" data-ar="كتاب الطب">
+          <div class="book-num">76</div>
+          <div class="book-titles">
+            <div class="book-title-en">Medicine</div>
+            <div class="book-title-ar" dir="rtl">كتاب الطب</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5678 – 5782</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book77_annotated.html" data-book="77" data-en="dress" data-ar="كتاب اللباس">
+          <div class="book-num">77</div>
+          <div class="book-titles">
+            <div class="book-title-en">Dress</div>
+            <div class="book-title-ar" dir="rtl">كتاب اللباس</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5783 – 5969</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book78_annotated.html" data-book="78" data-en="good manners and form (al-adab)" data-ar="كتاب الأدب">
+          <div class="book-num">78</div>
+          <div class="book-titles">
+            <div class="book-title-en">Good Manners and Form (Al-Adab)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الأدب</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">5970 – 6226</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book79_annotated.html" data-book="79" data-en="asking permission" data-ar="كتاب الاستئذان">
+          <div class="book-num">79</div>
+          <div class="book-titles">
+            <div class="book-title-en">Asking Permission</div>
+            <div class="book-title-ar" dir="rtl">كتاب الاستئذان</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6227 – 6303</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book80_annotated.html" data-book="80" data-en="invocations" data-ar="كتاب الدعوات">
+          <div class="book-num">80</div>
+          <div class="book-titles">
+            <div class="book-title-en">Invocations</div>
+            <div class="book-title-ar" dir="rtl">كتاب الدعوات</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6304 – 6411</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book81_annotated.html" data-book="81" data-en="to make the heart tender (ar-riqaq)" data-ar="كتاب الرقاق">
+          <div class="book-num">81</div>
+          <div class="book-titles">
+            <div class="book-title-en">To make the Heart Tender (Ar-Riqaq)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الرقاق</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6412 – 6593</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book82_annotated.html" data-book="82" data-en="divine will (al-qadar)" data-ar="كتاب القدر">
+          <div class="book-num">82</div>
+          <div class="book-titles">
+            <div class="book-title-en">Divine Will (Al-Qadar)</div>
+            <div class="book-title-ar" dir="rtl">كتاب القدر</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6594 – 6620</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book83_annotated.html" data-book="83" data-en="oaths and vows" data-ar="كتاب الأيمان والنذور">
+          <div class="book-num">83</div>
+          <div class="book-titles">
+            <div class="book-title-en">Oaths and Vows</div>
+            <div class="book-title-ar" dir="rtl">كتاب الأيمان والنذور</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6621 – 6707</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book84_annotated.html" data-book="84" data-en="expiation for unfulfilled oaths" data-ar="كتاب كفارات الأيمان">
+          <div class="book-num">84</div>
+          <div class="book-titles">
+            <div class="book-title-en">Expiation for Unfulfilled Oaths</div>
+            <div class="book-title-ar" dir="rtl">كتاب كفارات الأيمان</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6708 – 6722</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book85_annotated.html" data-book="85" data-en="laws of inheritance (al-faraa&#x27;id)" data-ar="كتاب الفرائض">
+          <div class="book-num">85</div>
+          <div class="book-titles">
+            <div class="book-title-en">Laws of Inheritance (Al-Faraa&#x27;id)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الفرائض</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6723 – 6771</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book86_annotated.html" data-book="86" data-en="limits and punishments set by allah (hudood)" data-ar="كتاب الحدود">
+          <div class="book-num">86</div>
+          <div class="book-titles">
+            <div class="book-title-en">Limits and Punishments set by Allah (Hudood)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الحدود</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6772 – 6859</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book87_annotated.html" data-book="87" data-en="blood money (ad-diyat)" data-ar="كتاب الديات">
+          <div class="book-num">87</div>
+          <div class="book-titles">
+            <div class="book-title-en">Blood Money (Ad-Diyat)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الديات</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6861 – 6917</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book88_annotated.html" data-book="88" data-en="apostates" data-ar="كتاب استتابة المرتدين والمعاندين وقتالهم">
+          <div class="book-num">88</div>
+          <div class="book-titles">
+            <div class="book-title-en">Apostates</div>
+            <div class="book-title-ar" dir="rtl">كتاب استتابة المرتدين والمعاندين وقتالهم</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6918 – 6939</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book89_annotated.html" data-book="89" data-en="(statements made under) coercion" data-ar="كتاب الإكراه">
+          <div class="book-num">89</div>
+          <div class="book-titles">
+            <div class="book-title-en">(Statements made under) Coercion</div>
+            <div class="book-title-ar" dir="rtl">كتاب الإكراه</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6940 – 6952</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book90_annotated.html" data-book="90" data-en="tricks" data-ar="كتاب الحيل">
+          <div class="book-num">90</div>
+          <div class="book-titles">
+            <div class="book-title-en">Tricks</div>
+            <div class="book-title-ar" dir="rtl">كتاب الحيل</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6953 – 6981</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book91_annotated.html" data-book="91" data-en="interpretation of dreams" data-ar="كتاب التعبير">
+          <div class="book-num">91</div>
+          <div class="book-titles">
+            <div class="book-title-en">Interpretation of Dreams</div>
+            <div class="book-title-ar" dir="rtl">كتاب التعبير</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">6982 – 7047</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book92_annotated.html" data-book="92" data-en="afflictions and the end of the world" data-ar="كتاب الفتن">
+          <div class="book-num">92</div>
+          <div class="book-titles">
+            <div class="book-title-en">Afflictions and the End of the World</div>
+            <div class="book-title-ar" dir="rtl">كتاب الفتن</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">7048 – 7136</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book93_annotated.html" data-book="93" data-en="judgments (ahkaam)" data-ar="كتاب الأحكام">
+          <div class="book-num">93</div>
+          <div class="book-titles">
+            <div class="book-title-en">Judgments (Ahkaam)</div>
+            <div class="book-title-ar" dir="rtl">كتاب الأحكام</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">7137 – 7225</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book94_annotated.html" data-book="94" data-en="wishes" data-ar="كتاب التمنى">
+          <div class="book-num">94</div>
+          <div class="book-titles">
+            <div class="book-title-en">Wishes</div>
+            <div class="book-title-ar" dir="rtl">كتاب التمنى</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">7226 – 7245</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book95_annotated.html" data-book="95" data-en="accepting information given by a truthful person" data-ar="كتاب أخبار الآحاد">
+          <div class="book-num">95</div>
+          <div class="book-titles">
+            <div class="book-title-en">Accepting Information Given by a Truthful Person</div>
+            <div class="book-title-ar" dir="rtl">كتاب أخبار الآحاد</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">7246 – 7267</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book96_annotated.html" data-book="96" data-en="holding fast to the qur&#x27;an and sunnah" data-ar="كتاب الاعتصام بالكتاب والسنة">
+          <div class="book-num">96</div>
+          <div class="book-titles">
+            <div class="book-title-en">Holding Fast to the Qur&#x27;an and Sunnah</div>
+            <div class="book-title-ar" dir="rtl">كتاب الاعتصام بالكتاب والسنة</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">7268 – 7370</span>
+          </div>
+        </a>
+        <a class="book-card" href="https://www.drusama.com/bukhari_book97_annotated.html" data-book="97" data-en="oneness, uniqueness of allah (tawheed)" data-ar="كتاب التوحيد">
+          <div class="book-num">97</div>
+          <div class="book-titles">
+            <div class="book-title-en">Oneness, Uniqueness of Allah (Tawheed)</div>
+            <div class="book-title-ar" dir="rtl">كتاب التوحيد</div>
+          </div>
+          <div class="book-range">
+            <span class="range-label">Hadiths</span>
+            <span class="range-nums">7371 – 7563</span>
+          </div>
+        </a>
+    </div>
+  </div>
+
+  <script>
+    (function() {
+      const themeBtn = document.getElementById("themeToggle");
+      themeBtn.addEventListener("click", () => {
+        const cur = document.body.getAttribute("data-theme");
+        document.body.setAttribute("data-theme", cur === "dark" ? "light" : "dark");
+      });
+
+      const filterInput = document.getElementById("bookFilter");
+      const filterCount = document.getElementById("filterCount");
+      const cards = Array.from(document.querySelectorAll("#booksList .book-card"));
+
+      filterInput.addEventListener("input", () => {
+        const q = filterInput.value.trim().toLowerCase();
+        let visible = 0;
+
+        cards.forEach((card) => {
+          const num = card.dataset.book || "";
+          const en = card.dataset.en || "";
+          const ar = card.dataset.ar || "";
+          const rangeText = card.querySelector(".range-nums").textContent.toLowerCase();
+          const match = !q || num === q || en.includes(q) || ar.includes(q) || rangeText.includes(q);
+          card.style.display = match ? "" : "none";
+          if (match) visible += 1;
+        });
+
+        filterCount.textContent = `Showing ${visible} of ${cards.length} books`;
+      });
+    })();
+  </script>
+</body>
+</html>
